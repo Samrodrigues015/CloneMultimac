@@ -1,0 +1,1 @@
+# Tema Multimac para WordPress
