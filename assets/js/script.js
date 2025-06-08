@@ -174,3 +174,33 @@ class ResponsiveNavigation {
 document.addEventListener("DOMContentLoaded", () => {
   new ResponsiveNavigation();
 });
+
+// Apenas se a tela for menor que 640px
+if (window.innerWidth <= 640) {
+  const logosContainer = document.querySelector('.partners-logos');
+  const h2 = logosContainer.querySelector('h2');
+  const images = Array.from(logosContainer.querySelectorAll('img'));
+  
+  // Cria container para o carrossel
+  const carousel = document.createElement('div');
+  carousel.className = 'logos-carousel';
+  
+  // Move as imagens para o novo container
+  images.forEach(img => carousel.appendChild(img));
+  
+  // Insere na página
+  logosContainer.appendChild(carousel);
+  
+  // Estilo inline para garantir funcionamento
+  carousel.style.overflowX = 'auto';
+  carousel.style.scrollSnapType = 'x mandatory';
+  carousel.style.display = 'flex';
+  carousel.style.gap = '15px';
+  carousel.style.paddingBottom = '15px';
+  
+  images.forEach(img => {
+    img.style.flex = '0 0 auto';
+    img.style.height = '60px';
+    img.style.scrollSnapAlign = 'start';
+  });
+}

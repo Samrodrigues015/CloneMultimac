@@ -164,214 +164,214 @@ get_header();
     </section>
 
     <!-- SEÇÃO DE SOLUÇÕES DESTACADAS -->
-    <section class="featured-solutions">
-      <div class="container solution-content">
-        <div class="section-header">
-          <span class="section-tag">
-            <i class="fa-solid fa-circle"></i>Soluções</span>
-          <h2>Maximize o potencial dos seus produtos com nossas soluções</h2>
-        </div>
+    <section class="solution-container">
+      <div class="section-header">
+        <span class="section-tag">
+          <i class="fa-solid fa-circle"></i>Soluções</span>
+        <h2>Maximize o potencial dos seus produtos com nossas soluções</h2>
+      </div>
 
-        <div class="solution-cards">
-          <!-- Card 1 -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucao1.png" alt="Soluções Visual Digital Signage" />
-            <div class="solution-content">
-              <h3>Soluções Visuais (Digital Signage)</h3>
-              <p>
-                Eleve a comunicação visual da sua marca, capte a atenção do
-                público e impulsione o seu negócio.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Card 2  -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/gestaoatendimento.png" alt="Gestão de Atendimento" />
-            <div class="solution-content">
-              <h3>Gestão de Atendimento</h3>
-              <p>
-                Melhore a experiência dos seus clientes com sistemas avançados
-                de gestão de filas.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-          <!-- Card 3  -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/bilheteria.png" alt="Gestão de Atendimento" />
-            <div class="solution-content">
-              <h3>Bilhética</h3>
-              <p>
-                Eleve a comunicação visual da sua marca, capte a atenção do
-                público e impulsione o seu negócio.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-          <!-- Card 4  -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucoesdocumentais.png" alt="Gestão de Atendimento" />
-            <div class="solution-content">
-              <h3>Soluções Documentais</h3>
-              <p>
-                Melhore a experiência dos seus clientes com sistemas avançados
-                de gestão de filas.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-          <!-- Card 5  -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/design.png" alt="Gestão de Atendimento" />
-            <div class="solution-content">
-              <h3>Design & Imagem Corporativa</h3>
-              <p>
-                Eleve a comunicação visual da sua marca, capte a atenção do
-                público e impulsione o seu negócio.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-          <!-- Card 6  -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/consultoria.png" alt="Gestão de Atendimento" />
-            <div class="solution-content">
-              <h3>Consultadoria</h3>
-              <p>
-                Melhore a experiência dos seus clientes com sistemas avançados
-                de gestão de filas.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-          <!-- Card 7  -->
-          <div class="solution-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/ciberseguranca.png" alt="Gestão de Atendimento" />
-            <div class="solution-content">
-              <h3>Cibersegurança</h3>
-              <p>
-                Eleve a comunicação visual da sua marca, capte a atenção do
-                público e impulsione o seu negócio.
-              </p>
-              <button href="#" class="discover-button">
-                Descubra mais <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
+      <div class="solution-cards">
+        <!-- Card 1 -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucao1.png" alt="Soluções Visual Digital Signage" />
+          <div class="solution-content">
+            <h3>Soluções Visuais (Digital Signage)</h3>
+            <p>
+              Eleve a comunicação visual da sua marca, capte a atenção do
+              público e impulsione o seu negócio.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
           </div>
         </div>
 
-        <!-- Botão contacto -->
-        <div class="news-button">
-          <button href="#" class="dark-button main-button-styles">
-            Conheça todas as soluções
-          </button>
+        <!-- Card 2  -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/gestaoatendimento.png" alt="Gestão de Atendimento" />
+          <div class="solution-content">
+            <h3>Gestão de Atendimento</h3>
+            <p>
+              Melhore a experiência dos seus clientes com sistemas avançados
+              de gestão de filas.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Card 3  -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/bilheteria.png" alt="Gestão de Atendimento" />
+          <div class="solution-content">
+            <h3>Bilhética</h3>
+            <p>
+              Eleve a comunicação visual da sua marca, capte a atenção do
+              público e impulsione o seu negócio.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Card 4  -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucoesdocumentais.png" alt="Gestão de Atendimento" />
+          <div class="solution-content">
+            <h3>Soluções Documentais</h3>
+            <p>
+              Melhore a experiência dos seus clientes com sistemas avançados
+              de gestão de filas.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Card 5  -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/design.png" alt="Gestão de Atendimento" />
+          <div class="solution-content">
+            <h3>Design & Imagem Corporativa</h3>
+            <p>
+              Eleve a comunicação visual da sua marca, capte a atenção do
+              público e impulsione o seu negócio.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Card 6  -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/consultoria.png" alt="Gestão de Atendimento" />
+          <div class="solution-content">
+            <h3>Consultadoria</h3>
+            <p>
+              Melhore a experiência dos seus clientes com sistemas avançados
+              de gestão de filas.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Card 7  -->
+        <div class="solution-card">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/ciberseguranca.png" alt="Gestão de Atendimento" />
+          <div class="solution-content">
+            <h3>Cibersegurança</h3>
+            <p>
+              Eleve a comunicação visual da sua marca, capte a atenção do
+              público e impulsione o seu negócio.
+            </p>
+            <button href="#" class="discover-button">
+              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
         </div>
       </div>
+
+      <!-- Botão contacto -->
+      <div class="news-button">
+        <button href="#" class="dark-button main-button-styles">
+          Conheça todas as soluções
+        </button>
+      </div>
+
     </section>
 
     <!-- SEÇÃO DE SOLUÇÕES TRANSFORMADORAS -->
     <section class="transformative-solutions">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">
-            <i class="fa-solid fa-circle"></i>
-            Soluções</span>
-          <h2>Soluções que estão a transformar negócios</h2>
-        </div>
+      <div class="section-header">
+        <span class="section-tag">
+          <i class="fa-solid fa-circle"></i>
+          Soluções</span>
+        <h2>Soluções que estão a transformar negócios</h2>
+      </div>
 
-        <div class="transform-grid">
-          <!-- Item 1 -->
-          <div class="transform-item">
+      <div class="transform-grid">
+        <!-- Item 1 -->
+        <div class="transform-item">
+          <div class="transform-wrapper">
             <h3>IT & Computing</h3>
             <p>
               Soluções de informática que suportam empresas modernas,
               combinando performance, durabilidade e segurança.
             </p>
-            <div class="item-icon">
-              <i class="fa-solid fa-circle-arrow-right"></i>
-            </div>
-            <div class="linha-laranja"></div>
           </div>
-          <!-- Item 2 -->
-          <div class="transform-item">
+          <div class="item-icon">
+            <i class="fa-solid fa-circle-arrow-right"></i>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="transform-item">
+          <div class="transform-wrapper">
             <h3>Videovigilância</h3>
             <p>
               Monitorize e proteja os seus espaços com tecnologia de ponta,
               garantindo a máxima segurança.
             </p>
-            <div class="item-icon">
-              <i class="fa-solid fa-circle-arrow-right"></i>
-            </div>
-            <div class="linha-laranja"></div>
           </div>
+          <div class="item-icon">
+            <i class="fa-solid fa-circle-arrow-right"></i>
+          </div>
+        </div>
 
-          <!-- Item 3  -->
-          <div class="transform-item">
+        <!-- Item 3  -->
+        <div class="transform-item">
+          <div class="transform-wrapper">
             <h3>Unibind</h3>
             <p>
               Apresente os seus documentos com um toque profissional e
               personalizado. Ideal para empresas que valorizam a imagem
               corporativa.
-            </p>
-            <div class="item-icon">
-              <i class="fa-solid fa-circle-arrow-right"></i>
-            </div>
-            <div class="linha-laranja"></div>
           </div>
+          </p>
+          <div class="item-icon">
+            <i class="fa-solid fa-circle-arrow-right"></i>
+          </div>
+        </div>
 
-          <!-- Item 4 -->
-          <div class="transform-item">
+        <!-- Item 4 -->
+        <div class="transform-item">
+          <div class="transform-wrapper">
             <h3>Videovigilância, controlo de acessos e cibersegurança</h3>
             <p>
               Monitorize e proteja os seus espaços físicos e digitais com
               soluções integradas e tecnologias de ponta, garantindo máxima
               segurança.
-            </p>
-            <div class="item-icon">
-              <i class="fa-solid fa-circle-arrow-right"></i>
-            </div>
-            <div class="linha-laranja"></div>
+          </div>
+          </p>
+          <div class="item-icon">
+            <i class="fa-solid fa-circle-arrow-right"></i>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SEÇÃO DE PARCEIROS -->
-    <section class="hero-section">
-      <div class="home-main-container">
+    <section class="home-main-container">
+      
         <div class="hero-content">
           <div class="partners-bg">
             <img src="<?php echo get_template_directory_uri(); ?>/assets/img/edificio.png" alt="Edifício corporativo" />
           </div>
         </div>
         <div class="partners-logos">
-          <h2 class="partners-left">
+          <h2>
             Trabalhamos com os melhores para oferecer o melhor
           </h2>
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/sharp.png" alt="Sharp" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/lexmark.png" alt="Lexmark" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/docvault.png" alt="Docvault" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/philips.png" alt="Philips" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/samsung.png" alt="Samsung" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/traulux.png" alt="Traulux" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/xopvision.png" alt="Xopvision" />
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/dell.png" alt="Dell" />
-
-        </div>
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/sharp.png" alt="Sharp" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/lexmark.png" alt="Lexmark" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/docvault.png" alt="Docvault" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/philips.png" alt="Philips" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/samsung.png" alt="Samsung" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/traulux.png" alt="Traulux" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/xopvision.png" alt="Xopvision" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/dell.png" alt="Dell" />
+        
       </div>
     </section>
 
@@ -396,7 +396,6 @@ get_header();
         </div>
         <div class="testimonial-content">
           <div class="testimonial-image">
-          
             <img src="<?php echo get_template_directory_uri(); ?>/assets/img/testemunha1.png" alt="Cliente satisfeito">
           </div>
           <div class="testimonial-text">
@@ -421,7 +420,8 @@ get_header();
         <div class="blog-text">
           <h2>Dicas e tendências em soluções tecnológicas</h2>
           <p>
-           Mantenha-se sempre atualizado com conteúdos exclusivos que fazem o seu negócio crescer. Explore dicas, tendências e as melhores práticas no nosso blog.
+            Mantenha-se sempre atualizado com conteúdos exclusivos que fazem o seu negócio crescer. Explore dicas,
+            tendências e as melhores práticas no nosso blog.
           </p>
         </div>
 

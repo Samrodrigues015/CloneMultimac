@@ -177,12 +177,32 @@ if ( defined( 'JETPACK__VERSION' ) ) {
 }
 
 function multimac_enqueue_assets() {
-    // CSS
-    wp_enqueue_style('multimac-header', get_template_directory_uri() . '/assets/css/header.css');
-    wp_enqueue_style('multimac-styles', get_template_directory_uri() . '/assets/css/styles.css');
-    wp_enqueue_style('font-awesome', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
-
-    // JS
-    wp_enqueue_script('multimac-script', get_template_directory_uri() . '/assets/js/script.js', array(), null, true);
+    // Versão do tema para cache busting
+    $theme_version = wp_get_theme()->get('Version');
+    
+    // 1. CSS Principal
+    wp_enqueue_style('multimac-main-style', get_template_directory_uri() . '/assets/css/home.css', array(), $theme_version);
+    
+    // 2. Componentes (header/footer)
+    wp_enqueue_style('multimac-header', get_template_directory_uri() . '/assets/css/header.css', array(), $theme_version);
+    wp_enqueue_style('multimac-footer', get_template_directory_uri() . '/assets/css/footer.css', array('multimac-main-style'), $theme_version);
+    
+    // 3. Font Awesome (com fallback)
+    wp_enqueue_style('font-awesome', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css', array(), '6.4.0');
+    
+    // 4. JavaScript principal (carregado no footer)
+    wp_enqueue_script('multimac-main-js', get_template_directory_uri() . '/assets/js/script.js', array('jquery'), $theme_version, true);
+    
+    // 5. Recursos específicos da página de serviços
+    if (is_page_template('pagina-servico.php')) {
+        wp_enqueue_style('multimac-servico-css', get_template_directory_uri() . '/assets/css/servico.css', array('multimac-main-style'), $theme_version);
+        wp_enqueue_script('multimac-servico-js', get_template_directory_uri() . '/assets/js/servico.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+    }
+    
+    // 6. Localização para scripts (se necessário)
+    wp_localize_script('multimac-main-js', 'multimacData', array(
+        'ajax_url' => admin_url('admin-ajax.php'),
+        'home_url' => home_url('/')
+    ));
 }
-add_action('wp_enqueue_scripts', 'multimac_enqueue_assets');
+add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);
