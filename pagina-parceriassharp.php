@@ -9,11 +9,11 @@ get_header();
             <div class="sharp-hero-content">
                 <div class="sharp-hero-images">
                     <div class="main-printer-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%281%29-ZOC2d9tltEUkWXXJ3yGkKjX1RFwEZu.png" alt="Impressora Sharp" class="printer-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/pecas.png" alt="Impressora Sharp" class="printer-image">
                     </div>
                     <div class="interface-images">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2-9NiYGpqSul7cCc1GaADNotGUCw16uU.png" alt="Interface Sharp 1" class="interface-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-yQah1wuNPCmW377QJiIstBDAUkydhl.png" alt="Interface Sharp 2" class="interface-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/impressora1.png" alt="Interface Sharp 1" class="interface-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/impressora1.png" alt="Interface Sharp 2" class="interface-image">
                     </div>
                 </div>
                 <div class="sharp-hero-text">
@@ -30,7 +30,7 @@ get_header();
         <div class="container">
             <div class="highlight-content">
                 <div class="highlight-image">
-                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4-ZZGawkGphQ7hAamNIg8mlaJZmESMb4.png" alt="Equipa trabalhando com impressora Sharp" class="highlight-img">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/impressora2.png" alt="Equipa trabalhando com impressora Sharp" class="highlight-img">
                 </div>
                 <div class="highlight-text">
                     <p>Juntos, impulsionamos a eficiência e a produtividade do seu negócio. Descubra como a parceria Sharp + Multimac está a liderar a transformação digital no setor empresarial.</p>
@@ -53,7 +53,7 @@ get_header();
                     <p>Saiba como a transformação digital na Multimac está a mudar o panorama empresarial.</p>
                 </div>
                 <div class="quality-image">
-                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-C7KpZ4yC2aUki3GlUzHiAn1NdYzdnP.png" alt="Profissional utilizando equipamento Sharp">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/profissionalusandoimpressora.png" alt="Profissional utilizando equipamento Sharp">
                 </div>
             </div>
         </div>
@@ -98,7 +98,7 @@ get_header();
     <a href="/impressoras-multifuncoes" class="solution-card-link">
         <div class="solution-card">
             <div class="solution-image">
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%282%29-QZ0YK3jhMeVOolidcLkMbztHkwJNMo.png" alt="Impressoras e Multifunções" class="solution-main-image">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/impressorabranca.png" alt="Impressoras e Multifunções" class="solution-main-image">
                 <div class="solution-icon">
                     <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Icon%20Container-aBGnIArHFrkEDV0f1B43yvo4mGPygO.png" alt="Icon" class="solution-icon-img">
                 </div>
@@ -112,7 +112,7 @@ get_header();
     <a href="/monitores-profissionais" class="solution-card-link">
         <div class="solution-card">
             <div class="solution-image">
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%287%29-3vwqcKRlKsQQbi0Wek83ZhqBIB2Z2t.png" alt="Monitores Profissionais" class="solution-main-image">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/mulherpainel.png" alt="Monitores Profissionais" class="solution-main-image">
                 <div class="solution-icon">
                     <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Icon%20Container-aBGnIArHFrkEDV0f1B43yvo4mGPygO.png" alt="Icon" class="solution-icon-img">
                 </div>
@@ -126,7 +126,7 @@ get_header();
     <a href="/gestao-documental" class="solution-card-link">
         <div class="solution-card">
             <div class="solution-image">
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%288%29-ee2XVGWeRHc24IM6qaNqWRQkE5le5n.png" alt="Soluções de Gestão Documental" class="solution-main-image">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/ficheiros.png" alt="Soluções de Gestão Documental" class="solution-main-image">
                 <div class="solution-icon">
                     <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Icon%20Container-aBGnIArHFrkEDV0f1B43yvo4mGPygO.png" alt="Icon" class="solution-icon-img">
                 </div>
@@ -152,7 +152,7 @@ get_header();
     <div class="container">
         <div class="partnerships-content">
             <div class="partnerships-handshake-image">
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%283%29-E49ONji5WRJyxk66ze6MSIxO1KzrgS.png" alt="Handshake over business documents">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/maos.png">
             </div>
             <div class="partnerships-right-column">
                 <div class="partnerships-text">
@@ -160,7 +160,7 @@ get_header();
                     <p>A parceria entre a Multimac e a Sharp já gerou resultados significativos para empresas em todo o país. O nosso compromisso com a excelência e a capacidade de oferecer soluções personalizadas conquistaram a confiança de centenas de clientes satisfeitos.</p>
                 </div>
                 <div class="partnerships-meeting-image">
-                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/unsplash_gMsnXqILjp4-nOppvJLwXLnUbHusWAGN04IGFXDaJt.png" alt="Business meeting with team">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/reuniao.png" alt="Business meeting with team">
                 </div>
             </div>
         </div>
@@ -176,7 +176,7 @@ get_header();
         </div>
         <div class="testimonial-content">
             <div class="testimonial-image">
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Image%20%284%29-LilFlhVRXWx9KD4WP3MGxYwybYGgHC.png" alt="Cliente satisfeito">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/testemunhas2.png" alt="Cliente satisfeito">
             </div>
             <div class="testimonial-text">
                 <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/%E2%80%9C-YfmLqnmG90Q4cPJXpV8ggKt24FjT3q.png" alt="Quote" class="testimonial-quote-icon">
@@ -245,10 +245,10 @@ get_header();
             <div class="learn-more-content">
                 <div class="learn-more-images">
                     <div class="main-office-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%285%29-c7TDaIdV96rlnnc9rGqYQJQ2ETdFjk.png" alt="Escritório moderno com equipa a trabalhar" class="office-workspace-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/escritorio.png" alt="Escritório moderno com equipa a trabalhar" class="office-workspace-image">
                     </div>
                     <div class="small-meeting-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Image%20%286%29-ER9dLNTjgRQphTx1dlH8pXgJqlGxD5.png" alt="Reunião de equipa colaborativa" class="team-meeting-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/mulherimpressora.png" alt="Reunião de equipa colaborativa" class="team-meeting-image">
                     </div>
                 </div>
                 <div class="learn-more-text">

@@ -10,9 +10,21 @@
  */
 
 ?>
-
-	<footer>
+<footer class="multimac-footer">
   <div class="container">
+    <!-- Logo and Social Media -->
+    <div class="logo-social">
+      <div class="logo">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/LOGO-footer.png" alt="Multimac Logo" width="200" height="50">
+      </div>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+
     <!-- Locations -->
     <div class="locations-grid">
       <div class="location">
@@ -51,21 +63,6 @@
       </div>
     </div>
 
-    <!-- Logo and Social Media -->
-    <div class="logo-social">
-      <div class="logo">
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/LOGO-footer.png" alt="Multimac Logo" width="200" height="50">
-      </div>
-
-      <div class="social-icons">
-  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-  <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-  <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-</div>
-
-    </div>
-
     <!-- Navigation Sections -->
     <div class="nav-sections">
       <div class="nav-section"><h3>Produtos</h3></div>
@@ -74,6 +71,9 @@
       <div class="nav-section"><h3>Notícias</h3></div>
       <div class="nav-section"><h3>Suporte Técnico</h3></div>
     </div>
+
+    <!-- Divider (only visible on mobile) -->
+    <div class="footer-divider"></div>
 
     <!-- Legal Links -->
     <div class="legal-links">
