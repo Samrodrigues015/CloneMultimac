@@ -26,21 +26,21 @@ get_header();
           </div>
         </div>
         <div class="hero-image">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img1.png" alt="Soluções tecnológicas para empresas" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/img1.png" alt="Soluções tecnológicas para empresas" />
           <div class="floating-container">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img2.png" alt="Soluções tecnológicas para empresas" />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/img2.png" alt="Soluções tecnológicas para empresas" />
           </div>
         </div>
       </div>
       <!-- carrossel empresas -->
 
       <div class="carrossel-container">
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/inovinter.png" alt="inovinter" />
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/galp.png" alt="galp" />
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/Natura.png" alt="natura" />
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/Legrand.png" alt="legrandlogo" />
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/Colegio_Prancheta.png" alt="prancheta" />
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/InterContinental-logo.png" alt="intercontinental" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/inovinter.png" alt="inovinter" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/galp.png" alt="galp" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Natura.png" alt="natura" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Legrand.png" alt="legrandlogo" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Colegio_Prancheta.png" alt="prancheta" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/InterContinental-logo.png" alt="intercontinental" />
       </div>
     </section>
 
@@ -53,7 +53,7 @@ get_header();
             <!-- Card 1 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucoesvisuais.png" alt="Impressoras Digital Signage" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/solucoesvisuais.png" alt="Impressoras Digital Signage" />
               </div>
               <div class="product-info">
                 <h3>Soluções Visuais (Digital Signage)</h3>
@@ -64,7 +64,7 @@ get_header();
             <!-- Card 2 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/imprenssora.png" alt="Impressoras Multifunções" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/imprenssora.png" alt="Impressoras Multifunções" />
               </div>
               <div class="product-info">
                 <h3>Impressoras e Multifunções</h3>
@@ -75,7 +75,7 @@ get_header();
             <!-- Card 3 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/sistemacontrolo.png" alt="PDV e Sistemas de Controle" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/sistemacontrolo.png" alt="PDV e Sistemas de Controle" />
               </div>
               <div class="product-info">
                 <h3>P.O.S e Sistemas de Controlo</h3>
@@ -86,7 +86,7 @@ get_header();
             <!-- Card 4 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/gavetainteligente.png" alt="Gestão de Dados" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/gavetainteligente.png" alt="Gestão de Dados" />
               </div>
               <div class="product-info">
                 <h3>Gaveta Inteligente de Dinheiro</h3>
@@ -96,7 +96,7 @@ get_header();
             <!-- Card 5 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/energiarenovavel.png" alt="Gestão de Dados" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/energiarenovavel.png" alt="Gestão de Dados" />
               </div>
               <div class="product-info">
                 <h3>Energias Renováveis</h3>
@@ -106,7 +106,7 @@ get_header();
             <!-- Card 6 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/videovigilancia.png" alt="Gestão de Dados" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/videovigilancia.png" alt="Gestão de Dados" />
               </div>
               <div class="product-info">
                 <h3>Videovigilância</h3>
@@ -116,7 +116,7 @@ get_header();
             <!-- Card 7 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/controlodeacesso.png" alt="Gestão de Dados" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/controlodeacesso.png" alt="Gestão de Dados" />
               </div>
               <div class="product-info">
                 <h3>Controlo de acessos</h3>
@@ -126,7 +126,7 @@ get_header();
             <!-- Card 8 -->
             <div class="product-card">
               <div class="card-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/encadernacao.png" alt="Gestão de Dados" />
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/encadernacao.png" alt="Gestão de Dados" />
               </div>
               <div class="product-info">
                 <h3>Encadernação e Personalização</h3>
@@ -149,14 +149,14 @@ get_header();
       <div class="stats-cards">
         <!-- Card de Equipamentos -->
         <div class="stats-card stats-card-one">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/icone-computer.png" alt="" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/icone-computer.png" alt="" />
           <span class="stats-title">+12.000</span>
           <span>Equipamentos instalados</span>
         </div>
 
         <!-- Card de Certificações -->
         <div class="stats-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/certificacoes.png" alt="" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/certificacoes.png" alt="" />
           <span class="stats-title">Certificações ISO</span>
           <span>9001 | 14001 | 27001</span>
         </div>
@@ -174,7 +174,7 @@ get_header();
       <div class="solution-cards">
         <!-- Card 1 -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucao1.png" alt="Soluções Visual Digital Signage" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/solucao1.png" alt="Soluções Visual Digital Signage" />
           <div class="solution-content">
             <h3>Soluções Visuais (Digital Signage)</h3>
             <p>
@@ -189,7 +189,7 @@ get_header();
 
         <!-- Card 2  -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/gestaoatendimento.png" alt="Gestão de Atendimento" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/gestaoatendimento.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Gestão de Atendimento</h3>
             <p>
@@ -203,7 +203,7 @@ get_header();
         </div>
         <!-- Card 3  -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/bilheteria.png" alt="Gestão de Atendimento" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/bilheteria.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Bilhética</h3>
             <p>
@@ -217,7 +217,7 @@ get_header();
         </div>
         <!-- Card 4  -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/solucoesdocumentais.png" alt="Gestão de Atendimento" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/solucoesdocumentais.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Soluções Documentais</h3>
             <p>
@@ -231,7 +231,7 @@ get_header();
         </div>
         <!-- Card 5  -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/design.png" alt="Gestão de Atendimento" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/design.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Design & Imagem Corporativa</h3>
             <p>
@@ -245,7 +245,7 @@ get_header();
         </div>
         <!-- Card 6  -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/consultoria.png" alt="Gestão de Atendimento" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/consultoria.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Consultadoria</h3>
             <p>
@@ -259,7 +259,7 @@ get_header();
         </div>
         <!-- Card 7  -->
         <div class="solution-card">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/ciberseguranca.png" alt="Gestão de Atendimento" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/ciberseguranca.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Cibersegurança</h3>
             <p>
@@ -356,21 +356,21 @@ get_header();
       
         <div class="hero-content">
           <div class="partners-bg">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/edificio.png" alt="Edifício corporativo" />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/edificio.png" alt="Edifício corporativo" />
           </div>
         </div>
         <div class="partners-logos">
           <h2>
             Trabalhamos com os melhores para oferecer o melhor
           </h2>
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/sharp.png" alt="Sharp" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/lexmark.png" alt="Lexmark" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/docvault.png" alt="Docvault" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/philips.png" alt="Philips" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/samsung.png" alt="Samsung" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/traulux.png" alt="Traulux" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/xopvision.png" alt="Xopvision" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/dell.png" alt="Dell" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/sharp.png" alt="Sharp" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/lexmark.png" alt="Lexmark" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/docvault.png" alt="Docvault" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/philips.png" alt="Philips" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/samsung.png" alt="Samsung" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/traulux.png" alt="Traulux" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/xopvision.png" alt="Xopvision" />
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/dell.png" alt="Dell" />
         
       </div>
     </section>
@@ -396,10 +396,10 @@ get_header();
         </div>
         <div class="testimonial-content">
           <div class="testimonial-image">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/testemunha1.png" alt="Cliente satisfeito">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/testemunha1.png" alt="Cliente satisfeito">
           </div>
           <div class="testimonial-text">
-            <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/aspas.svg" alt="icone-aspas"></div>
+            <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/aspas.svg" alt="icone-aspas"></div>
             <blockquote>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
               dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
@@ -428,7 +428,7 @@ get_header();
         <div class="blog-cards">
           <!-- Card 1 -->
           <div href="#" class="blog-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/tendencias.png" alt="Artigo sobre Inteligência Artificial" />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/tendencias.png" alt="Artigo sobre Inteligência Artificial" />
             <div class="blog-content">
               <div>
                 <h3>Como a Videovigilância reduz custos operacionais</h3>
@@ -442,7 +442,7 @@ get_header();
 
           <!-- Card 2 -->
           <div href="#" class="blog-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/tendencias.png" alt="Artigo sobre Cibersegurança" />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/tendencias.png" alt="Artigo sobre Cibersegurança" />
             <div class="blog-content">
               <div>
                 <h3>Como a Videovigilância reduz custos operacionais</h3>
@@ -454,7 +454,7 @@ get_header();
 
           <!-- Card 3 -->
           <div href="#" class="blog-card">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/tendencias.png" alt="Artigo sobre Transformação Digital" />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/tendencias.png" alt="Artigo sobre Transformação Digital" />
             <div class="blog-content">
               <div>
                 <h3>Como a Videovigilância reduz custos operacionais</h3>

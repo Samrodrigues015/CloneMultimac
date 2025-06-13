@@ -215,10 +215,20 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-artigos-css', get_template_directory_uri() . '/assets/css/artigos.css', array('multimac-main-style'), $theme_version);
 		wp_enqueue_script('multimac-artigos-js', get_template_directory_uri() . '/assets/js/artigos.js', array('jquery', 'multimac-main-js'), $theme_version, true);
 	}
-	// 8. Recursos específicos da página de artigos
+	// 8. Recursos específicos da página parcerias sharp
 	if (is_page_template('pagina-parceriassharp.php')) {
 		wp_enqueue_style('multimac-parceriassharp-css', get_template_directory_uri() . '/assets/css/parceriassharp.css', array('multimac-main-style'), $theme_version);
 		wp_enqueue_script('multimac-parceriassharp-js', get_template_directory_uri() . '/assets/js/parceriassharp.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+	}
+	// 9. Recursos específicos da página de suporte tecnico
+	if (is_page_template('pagina-suporte.php')) {
+		wp_enqueue_style('multimac-suporte-css', get_template_directory_uri() . '/assets/css/suporte.css', array('multimac-main-style'), $theme_version);
+		wp_enqueue_script('multimac-suporte-js', get_template_directory_uri() . '/assets/js/suporte.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+	}
+	// 10. Recursos específicos da página de erro
+	if (is_page_template('pagina-erro.php')) {
+		wp_enqueue_style('multimac-erro-css', get_template_directory_uri() . '/assets/css/erro.css', array('multimac-main-style'), $theme_version);
+		
 	}
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);
