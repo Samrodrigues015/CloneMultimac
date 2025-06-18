@@ -188,6 +188,7 @@ function multimac_enqueue_assets()
 
 	// 1. CSS Principal
 	wp_enqueue_style('multimac-main-style', get_template_directory_uri() . '/assets/css/home.css', array(), $theme_version);
+	wp_enqueue_script('multimac-home-js', get_template_directory_uri() . '/assets/js/navigation.js', array('jquery', 'multimac-main-js'), $theme_version, true);
 
 	// 2. Componentes (header/footer)
 	wp_enqueue_style('multimac-header', get_template_directory_uri() . '/assets/css/header.css', array(), $theme_version);
@@ -202,7 +203,7 @@ function multimac_enqueue_assets()
 	// 5. Recursos específicos da página de serviços
 	if (is_page_template('pagina-servico.php')) {
 		wp_enqueue_style('multimac-servico-css', get_template_directory_uri() . '/assets/css/servico.css', array('multimac-main-style'), $theme_version);
-		wp_enqueue_script('multimac-servico-js', get_template_directory_uri() . '/assets/js/servico.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+		wp_enqueue_script('multimac-servico-js', get_template_directory_uri() . '/assets/js/navigation.js', array('jquery', 'multimac-main-js'), $theme_version, true);
 	}
 
 	// 6. Recursos específicos da página de notícias
@@ -228,6 +229,11 @@ function multimac_enqueue_assets()
 	// 10. Recursos específicos da página de erro
 	if (is_page_template('pagina-erro.php')) {
 		wp_enqueue_style('multimac-erro-css', get_template_directory_uri() . '/assets/css/erro.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 11. Recursos específicos da página gavetas de dinheiro
+	if (is_page_template('pagina-gavetasdedinheiro.php')) {
+		wp_enqueue_style('multimac-gavetasdedinheiro-css', get_template_directory_uri() . '/assets/css/gavetasdedinheiro.css', array('multimac-main-style'), $theme_version);
 		
 	}
 }

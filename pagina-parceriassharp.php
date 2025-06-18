@@ -170,10 +170,9 @@ get_header();
 <!-- Testimonial Section -->
 <section class="testimonial">
     <div class="container">
-        <div class="testimonial-header">
-            <div class="testimonial-bullet"></div>
-            <h3 class="testimonial-title">Testemunhos</h3>
-        </div>
+       <span class="section-tag">
+                    <i class="fa-solid fa-circle"></i>
+                    Testemunhos</span>
         <div class="testimonial-content">
             <div class="testimonial-image">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-parcerias/testemunhas2.png" alt="Cliente satisfeito">

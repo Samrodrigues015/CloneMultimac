@@ -15,7 +15,7 @@
     <!-- Logo and Social Media -->
     <div class="logo-social">
       <div class="logo">
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/LOGO-footer.png" alt="Multimac Logo" width="200" height="50">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/LOGO-footer.png" alt="Multimac Logo" width="200" height="50">
       </div>
       <div class="social-icons">
         <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>

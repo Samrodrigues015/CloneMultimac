@@ -29,7 +29,7 @@
   <div class="header-container">
     <div class="logo-container">
       <a href="<?php echo esc_url(home_url('/')); ?>">
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/logomultimac.png" alt="Multimac Logo" class="logo" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/logomultimac.png" alt="Multimac Logo" class="logo" />
       </a>
     </div>
 
@@ -93,7 +93,7 @@
     </button>
 
     <div class="years-badge">
-      <img src="<?php echo get_template_directory_uri(); ?>/assets/img/47anos.png" alt="47 anos" />
+      <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/47anos.png" alt="47 anos" />
     </div>
   </div>
 </header>

@@ -37,7 +37,6 @@ img {
   display: flex;
   align-items: center;
   gap: 40px;
-  min-height: 400px;
 }
 
 .sharp-hero-images {
@@ -110,8 +109,7 @@ img {
   border-radius: 20px;
   padding: 40px;
   text-align: center;
-  max-width: 1000px;
-  margin: 0 auto;
+  
 }
 
 .highlight-image {
@@ -156,7 +154,7 @@ img {
 
 /* Partnership Quality Section */
 .partnership-quality {
-  padding: 60px 0;
+  padding: 30px 0;
 }
 
 .partnership-quality h2 {
@@ -189,7 +187,7 @@ img {
 
 /* Feature Boxes */
 .feature-boxes {
-  padding: 50px 0;
+  padding: 30px 0;
 }
 
 .features-grid {
@@ -237,7 +235,7 @@ img {
 
 /* Sharp Solutions Section */
 .sharp-solutions {
-  padding: 60px 0;
+  padding: 40px 0;
 }
 
 .sharp-solutions h2 {
@@ -283,6 +281,7 @@ img {
   display: flex;
   flex-direction: column;
   height: 100%;
+  align-items: center;
 }
 
 .solution-card-content {
@@ -294,13 +293,13 @@ img {
 
 .solution-image {
   position: relative;
-  height: 200px;
+  height: auto;
   overflow: hidden;
   border-radius: 16px 16px 0 0;
 }
 
 .solution-main-image {
-  width: 100%;
+  width: 90%;
   height: 100%;
   object-fit: cover;
   border-radius: 16px 16px 0 0;
@@ -397,7 +396,7 @@ img {
 
 .partnerships-handshake-image img {
   width: 100%;
-  height: auto;
+  height: 650px;
   display: block;
   border-radius: 24px;
   object-fit: cover;
@@ -453,16 +452,36 @@ img {
 
 @media (max-width: 768px) {
   .partnerships-right-column {
+    order: -1;
     gap: 20px;
   }
 
   .partnerships-text h2 {
     font-size: 24px;
+    text-align: center;
   }
 
   .partnerships-text p {
     font-size: 15px;
+    text-align: center;
   }
+   .partnerships-handshake-image img {
+    height: 350px; 
+    width: 100%;
+  }
+  .partnerships-meeting-image {
+  display: none;
+
+}
+.partnership-quality h2 {
+  font-size: 28px;
+  text-align: center;
+}
+
+.quality-text p {
+  font-size: 15px;
+  text-align: center;
+}
 }
 
 /* Testimonial Section */
@@ -484,11 +503,19 @@ img {
   border-radius: 50%;
 }
 
-.testimonial-title {
-  font-size: 18px;
-  font-weight: 600;
-  color: #333;
-  margin: 0;
+.section-tag {
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: #fff;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.section-tag i {
+  font-size: 0.8em;
+  color: #dc6339;
+  text-align: center;
+  padding: 5px;
 }
 
 .testimonial-content {
@@ -501,6 +528,8 @@ img {
   overflow: hidden;
   min-height: 200px;
   position: relative;
+  width: 100%;
+  max-width: none;
 }
 
 .testimonial-image {
@@ -597,7 +626,7 @@ img {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 25px;
-  max-width: 900px;
+  max-width: 100%;
   margin: 0 auto;
 }
 
@@ -669,8 +698,7 @@ img {
 
 /* Learn More Section - Exact Match */
 .learn-more {
-  padding: 60px 0;
-  background-color: #f5f5f5;
+  padding: 40px 0;
 }
 
 .learn-more-content {
@@ -695,7 +723,7 @@ img {
 
 .office-workspace-image {
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
   border-radius: 12px;
   display: block;
@@ -780,7 +808,6 @@ img {
 /* Contact Form Section - Exact Match */
 .contact-form-sharp {
   padding: 80px 0;
-  background-color: #f5f5f5;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -790,7 +817,7 @@ img {
   background: linear-gradient(135deg, #2d1b69 0%, #4a1548 50%, #8b2635 100%);
   border-radius: 30px;
   padding: 60px;
-  max-width: 1000px;
+  max-width: 1200px;
   width: 100%;
   margin: 0 auto;
   color: white;
@@ -891,6 +918,10 @@ img {
 }
 
 @media (max-width: 768px) {
+  .sharp-hero-images {
+  display: none;
+  
+}
   .contact-content {
     grid-template-columns: 1fr;
     gap: 40px;

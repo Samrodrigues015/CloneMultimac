@@ -97,3 +97,41 @@
 		}
 	}
 }() );
+ // Show desktop button only on desktop
+        function updateXopvisionLayout() {
+            const desktopButton = document.getElementById('xopvisionDesktopButton');
+            if (window.innerWidth > 768) {
+                desktopButton.style.display = 'block';
+            } else {
+                desktopButton.style.display = 'none';
+                initXopvisionMobileScroll();
+            }
+        }
+
+        // Initialize mobile scroll indicators
+        function initXopvisionMobileScroll() {
+            if (window.innerWidth <= 768) {
+                const grid = document.getElementById('xopvisionIndustriesGrid');
+                const dots = document.querySelectorAll('.xopvision-scroll-dot');
+                
+                grid.addEventListener('scroll', function() {
+                    const scrollLeft = grid.scrollLeft;
+                    const cardWidth = 300; // 280px + 20px gap
+                    const activeIndex = Math.round(scrollLeft / cardWidth);
+                    
+                    dots.forEach((dot, index) => {
+                        if (index === activeIndex) {
+                            dot.classList.add('active');
+                        } else {
+                            dot.classList.remove('active');
+                        }
+                    });
+                });
+            }
+        }
+
+        // Initialize on load
+        updateXopvisionLayout();
+
+        // Handle window resize
+        window.addEventListener('resize', updateXopvisionLayout);

@@ -4,7 +4,7 @@
     margin: 0 auto;
     padding: 60px 20px;
     text-align: center;
-    background-color: #f8f8f8;
+    background-color: #f2f2f2;
     min-height: 80vh;
     display: flex;
     flex-direction: column;
@@ -68,7 +68,7 @@
 
 .action-list li::before {
     content: "• ";
-    color: #E67E22;
+    color: #dc6339;
     font-weight: bold;
     margin-right: 8px;
 }
@@ -80,7 +80,7 @@
 }
 
 .action-list a:hover {
-    color: #E67E22;
+    color: #dc6339;
 }
 
 .error-footer {
