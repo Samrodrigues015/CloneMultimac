@@ -203,13 +203,13 @@ function multimac_enqueue_assets()
 	// 5. Recursos específicos da página de serviços
 	if (is_page_template('pagina-servico.php')) {
 		wp_enqueue_style('multimac-servico-css', get_template_directory_uri() . '/assets/css/servico.css', array('multimac-main-style'), $theme_version);
-		wp_enqueue_script('multimac-servico-js', get_template_directory_uri() . '/assets/js/navigation.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+
 	}
 
 	// 6. Recursos específicos da página de notícias
 	if (is_page_template('pagina-noticias.php')) {
 		wp_enqueue_style('multimac-noticias-css', get_template_directory_uri() . '/assets/css/noticias.css', array('multimac-main-style'), $theme_version);
-		wp_enqueue_script('multimac-noticias-js', get_template_directory_uri() . '/assets/js/noticias.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+		
 	}
 	// 7. Recursos específicos da página de artigos
 	if (is_page_template('pagina-artigos.php')) {
@@ -234,6 +234,11 @@ function multimac_enqueue_assets()
 	// 11. Recursos específicos da página gavetas de dinheiro
 	if (is_page_template('pagina-gavetasdedinheiro.php')) {
 		wp_enqueue_style('multimac-gavetasdedinheiro-css', get_template_directory_uri() . '/assets/css/gavetasdedinheiro.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 12. Recursos específicos da página design
+	if (is_page_template('pagina-design.php')) {
+		wp_enqueue_style('multimac-design-css', get_template_directory_uri() . '/assets/css/design.css', array('multimac-main-style'), $theme_version);
 		
 	}
 }
