@@ -115,7 +115,6 @@ main section {
 .years-badge img {
   width: 100%;
   height: auto;
-  /* Mantém proporção */
   display: block;
 }
 

@@ -10,7 +10,7 @@
 }
 
 body {
-  font-family: "Inter", sans-serif;
+  font-family: "Arial", sans-serif;
   color: #333;
   line-height: 1.6;
   background-color: #f2f2f2;
@@ -122,6 +122,7 @@ section {
 
 .hero-section {
   padding: 0px 0px 0px 0px !important;
+  margin-top: 50px;
 }
 .hero-image {
   width: 100%;
@@ -135,7 +136,7 @@ section {
   overflow: hidden;
 }
 .hero-image img {
-   filter: brightness(0.6);
+  filter: brightness(0.6);
 }
 .main-img {
   width: 1200px;
@@ -284,6 +285,7 @@ section {
 .testimonial-image img {
   width: 100%;
   border-radius: 20px;
+  height: auto;
 }
 
 .testimonial-text {
@@ -799,7 +801,6 @@ cite strong {
     display: none !important;
   }
 
-
   .mobile-container {
     padding: 15px;
   }
@@ -1075,12 +1076,12 @@ cite strong {
     text-align: center;
     gap: 30px;
   }
-  
+
   .content-block {
     max-width: 100%;
     padding: 0;
   }
-  
+
   .action-buttons {
     justify-content: center;
   }
@@ -1090,11 +1091,11 @@ cite strong {
   .main-title {
     font-size: 2rem;
   }
-  
+
   .description-paragraph {
     font-size: 1rem;
   }
-  
+
   .btn-style {
     padding: 10px 20px;
     font-size: 0.9rem;
