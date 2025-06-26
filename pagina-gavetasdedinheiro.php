@@ -34,7 +34,7 @@ get_header();
     <div class="benefits-v2-features">
       <div class="benefit-card">
         <div class="benefit-icon">
-          <img src="img_gavetas-de-dinheiro/icon_segunranca.png" alt="">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img_gavetas-de-dinheiro/icon_segunranca.png" alt="">
         </div>
         <div>
           <h3>Segurança Total e Eliminação de Desvios</h3>
@@ -70,7 +70,7 @@ get_header();
       </div>
       <div class="benefit-card">
         <div class="benefit-icon">
-          <img src="img_gavetas-de-dinheiro/icon_design.png" alt="">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img_gavetas-de-dinheiro/icon_design.png" alt="">
         </div>
         <div>
           <h3>Design Moderno e Tecnologia Inovadora</h3>

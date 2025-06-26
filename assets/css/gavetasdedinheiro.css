@@ -171,7 +171,7 @@ body {
 */
 .benefits-v2 {
   padding: 3.5rem 0 3rem 0;
-  font-family: "Inter", sans-serif;
+  font-family: "Arial", sans-serif;
 }
 
 .benefits-v2-grid {
@@ -226,23 +226,6 @@ body {
   cursor: pointer;
   position: relative;
 }
-
-.benefit-card:hover {
-  box-shadow: 0 8px 36px rgba(244, 121, 58, 0.14),
-    0 2px 8px rgba(30, 30, 30, 0.06);
-  transform: translateY(-7px) scale(1.027);
-  border-bottom: 2.5px solid #f4793a;
-  background: #fff;
-  z-index: 2;
-}
-
-.benefit-card:hover .benefit-icon img {
-  filter: brightness(0) saturate(100%) invert(61%) sepia(68%) saturate(758%)
-    hue-rotate(-15deg) brightness(1.04);
-  /* Isto faz o ícone ficar laranja. Para SVG monocromático, fica perfeito. */
-  transition: filter 0.18s;
-}
-
 /* Efeito suave nos ícones também no normal */
 .benefit-icon img {
   transition: filter 0.22s;
@@ -268,7 +251,7 @@ body {
 }
 
 .benefit-card b {
-  color: #ff5c2b;
+  color: #dc6339;
   font-weight: 600;
 }
 
@@ -299,7 +282,7 @@ body {
   position: relative;
   width: 420px;
   height: 170px;
-  background: #df6a40;
+  background: #dc6339;
   border-radius: 20px;
   color: #fff;
   font-family: "Inter", sans-serif;
@@ -312,7 +295,7 @@ body {
 }
 
 .cta-big-btn:hover {
-  background: #e95e10;
+  background: #dc6339;
 }
 
 .cta-big-btn .cta-arrow {
@@ -411,7 +394,7 @@ body {
   position: relative;
   width: 420px;
   height: 170px;
-  background: #df6a40;
+  background: #dc6339;
   border-radius: 20px;
   color: #fff;
   font-family: "Inter", sans-serif;
@@ -424,7 +407,7 @@ body {
 }
 
 .cta-big-btn:hover {
-  background: #e95e10;
+  background: #dc6339;
 }
 
 .cta-big-btn .cta-arrow {
@@ -513,7 +496,6 @@ body {
 }
 
 .testimonial-v2 {
-  background: #f8f8f8;
   padding: 3.5rem 0 2.5rem 0;
   font-family: "Inter", sans-serif;
 }
@@ -628,10 +610,9 @@ body {
 }
 
 /*SETORES*/
-/* SETORES */
 .sectors {
   padding: 4rem 0;
-  background-color: #f9f9f9;
+  background-color: #f2f2f2;
   text-align: center;
 }
 
@@ -649,7 +630,7 @@ body {
 
 .sector-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 2rem;
 }
 
@@ -664,23 +645,6 @@ body {
   cursor: pointer;
   position: relative;
   border: 2px solid transparent;
-}
-
-/* Efeito de hover nos cartões */
-.sector-card:hover {
-  box-shadow: 0 10px 36px rgba(244, 121, 58, 0.13),
-    0 2px 8px rgba(30, 30, 30, 0.06);
-  transform: translateY(-7px) scale(1.022);
-  border: 2px solid #f4793a;
-  z-index: 2;
-  background: #fff7f3;
-}
-
-/*  brilho/laranja */
-.sector-card:hover .sector-img {
-  filter: brightness(1.1) saturate(1.5) drop-shadow(0 0 6px #f4793a55);
-  transform: scale(1.055) rotate(-2deg);
-  transition: filter 0.22s, transform 0.18s;
 }
 
 .sector-img {
@@ -708,7 +672,7 @@ body {
   max-width: 1100px;
   margin: 0 auto;
   padding: 2.5rem 0 1.5rem 0;
-  background: #f9f9f9;
+  background: #f2f2f2;
 }
 
 .modernize-row {
@@ -759,7 +723,7 @@ body {
   margin-top: 1.5rem;
 }
 .modernize-btn-wrapper .btn.btn-primary {
-  background: #f4793a;
+  background: #dc6339;
   color: #fff;
   border: none;
   padding: 0.85rem 2.2rem;

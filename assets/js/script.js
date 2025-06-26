@@ -1,43 +1,46 @@
 document.addEventListener("DOMContentLoaded", function () {
+  // ===== Menu Mobile Básico =====
   const menuToggle = document.querySelector(".mobile-menu-toggle");
   const navMenu = document.querySelector(".nav-menu");
 
-  menuToggle.addEventListener("click", function () {
-    navMenu.classList.toggle("active");
-    this.classList.toggle("active");
-  });
+  if (menuToggle && navMenu) {
+    menuToggle.addEventListener("click", function () {
+      navMenu.classList.toggle("active");
+      this.classList.toggle("active");
+    });
 
-  // Fechar submenu ao clicar fora
-  document.addEventListener("click", function (e) {
-    if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
-      navMenu.classList.remove("active");
-      menuToggle.classList.remove("active");
-    }
-  });
+    document.addEventListener("click", function (e) {
+      if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+        navMenu.classList.remove("active");
+        menuToggle.classList.remove("active");
+      }
+    });
+  }
 
-  // Adicionar toggle para submenus em mobile
+  // ===== Dropdowns Mobile =====
   const dropdowns = document.querySelectorAll(".dropdown");
   dropdowns.forEach((dropdown) => {
     const link = dropdown.querySelector("a");
-    link.addEventListener("click", function (e) {
-      if (window.innerWidth <= 992) {
+    if (link && window.innerWidth <= 992) {
+      link.addEventListener("click", function (e) {
         e.preventDefault();
         this.parentNode.classList.toggle("open");
-      }
-    });
+      });
+    }
   });
 });
 
+// ===== Navegação Responsiva Avançada =====
 class ResponsiveNavigation {
   constructor() {
     this.menuToggle = document.querySelector(".menu-toggle");
     this.nav = document.querySelector(".nav");
-    this.dropdownItems = document.querySelectorAll(
-      ".nav__item:has(.mega-dropdown)"
-    );
-    this.isDesktop = window.innerWidth >= 1024;
-
-    this.init();
+    this.dropdownItems = document.querySelectorAll(".nav__item:has(.mega-dropdown)");
+    
+    if (this.menuToggle && this.nav) {
+      this.isDesktop = window.innerWidth >= 1024;
+      this.init();
+    }
   }
 
   init() {
@@ -46,28 +49,19 @@ class ResponsiveNavigation {
   }
 
   bindEvents() {
-    // Mobile menu toggle
-    this.menuToggle?.addEventListener("click", () => this.toggleMobileMenu());
+    this.menuToggle.addEventListener("click", () => this.toggleMobileMenu());
 
-    // Dropdown toggles
     this.dropdownItems.forEach((item) => {
       const link = item.querySelector(".nav__link");
       const dropdown = item.querySelector(".mega-dropdown");
 
       if (link && dropdown) {
-        link.addEventListener("click", (e) =>
-          this.handleDropdownClick(e, item)
-        );
+        link.addEventListener("click", (e) => this.handleDropdownClick(e, item));
       }
     });
 
-    // Close menu when clicking outside
     document.addEventListener("click", (e) => this.handleOutsideClick(e));
-
-    // Handle window resize
     window.addEventListener("resize", () => this.handleResize());
-
-    // Handle escape key
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         this.closeAllDropdowns();
@@ -77,13 +71,7 @@ class ResponsiveNavigation {
   }
 
   toggleMobileMenu() {
-    const isOpen = this.nav.classList.contains("active");
-
-    if (isOpen) {
-      this.closeMobileMenu();
-    } else {
-      this.openMobileMenu();
-    }
+    this.nav.classList.contains("active") ? this.closeMobileMenu() : this.openMobileMenu();
   }
 
   openMobileMenu() {
@@ -109,40 +97,22 @@ class ResponsiveNavigation {
   }
 
   toggleDropdown(item) {
-    const isActive = item.classList.contains("active");
-    const dropdown = item.querySelector(".mega-dropdown");
-    const link = item.querySelector(".nav__link");
-
-    // Close all other dropdowns
-    this.dropdownItems.forEach((otherItem) => {
-      if (otherItem !== item) {
-        this.closeDropdown(otherItem);
-      }
-    });
-
-    if (isActive) {
-      this.closeDropdown(item);
-    } else {
-      this.openDropdown(item);
-    }
+    item.classList.contains("active") ? this.closeDropdown(item) : this.openDropdown(item);
   }
 
   openDropdown(item) {
-    const dropdown = item.querySelector(".mega-dropdown");
-    const link = item.querySelector(".nav__link");
-
+    this.closeAllDropdowns();
     item.classList.add("active");
-    dropdown.classList.add("active");
-    link.setAttribute("aria-expanded", "true");
+    item.querySelector(".mega-dropdown").classList.add("active");
+    item.querySelector(".nav__link").setAttribute("aria-expanded", "true");
   }
 
   closeDropdown(item) {
-    const dropdown = item.querySelector(".mega-dropdown");
-    const link = item.querySelector(".nav__link");
-
     item.classList.remove("active");
-    dropdown.classList.remove("active");
-    link.setAttribute("aria-expanded", "false");
+    const dropdown = item.querySelector(".mega-dropdown");
+    if (dropdown) dropdown.classList.remove("active");
+    const link = item.querySelector(".nav__link");
+    if (link) link.setAttribute("aria-expanded", "false");
   }
 
   closeAllDropdowns() {
@@ -160,47 +130,142 @@ class ResponsiveNavigation {
     this.isDesktop = window.innerWidth >= 1024;
 
     if (this.isDesktop && !wasDesktop) {
-      // Switched to desktop
       this.closeMobileMenu();
       this.closeAllDropdowns();
     } else if (!this.isDesktop && wasDesktop) {
-      // Switched to mobile
       this.closeAllDropdowns();
     }
   }
 }
 
-// Initialize when DOM is loaded
 document.addEventListener("DOMContentLoaded", () => {
-  new ResponsiveNavigation();
+  if (document.querySelector('.menu-toggle') && document.querySelector('.nav')) {
+    new ResponsiveNavigation();
+  }
 });
 
-// Apenas se a tela for menor que 640px
+// ===== Carrossel de Logos =====
 if (window.innerWidth <= 640) {
   const logosContainer = document.querySelector('.partners-logos');
-  const h2 = logosContainer.querySelector('h2');
-  const images = Array.from(logosContainer.querySelectorAll('img'));
-  
-  // Cria container para o carrossel
-  const carousel = document.createElement('div');
-  carousel.className = 'logos-carousel';
-  
-  // Move as imagens para o novo container
-  images.forEach(img => carousel.appendChild(img));
-  
-  // Insere na página
-  logosContainer.appendChild(carousel);
-  
-  // Estilo inline para garantir funcionamento
-  carousel.style.overflowX = 'auto';
-  carousel.style.scrollSnapType = 'x mandatory';
-  carousel.style.display = 'flex';
-  carousel.style.gap = '15px';
-  carousel.style.paddingBottom = '15px';
-  
-  images.forEach(img => {
-    img.style.flex = '0 0 auto';
-    img.style.height = '60px';
-    img.style.scrollSnapAlign = 'start';
-  });
+  if (logosContainer) {
+    const images = Array.from(logosContainer.querySelectorAll('img'));
+    if (images.length > 0) {
+      const carousel = document.createElement('div');
+      carousel.className = 'logos-carousel';
+      
+      images.forEach(img => carousel.appendChild(img));
+      logosContainer.appendChild(carousel);
+      
+      carousel.style.overflowX = 'auto';
+      carousel.style.scrollSnapType = 'x mandatory';
+      carousel.style.display = 'flex';
+      carousel.style.gap = '15px';
+      carousel.style.paddingBottom = '15px';
+      
+      images.forEach(img => {
+        img.style.flex = '0 0 auto';
+        img.style.height = '60px';
+        img.style.scrollSnapAlign = 'start';
+      });
+    }
+  }
 }
+
+// ===== Navegação do WordPress =====
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    const siteNavigation = document.getElementById("site-navigation");
+    if (!siteNavigation) return;
+
+    const button = siteNavigation.querySelector("button");
+    if (!button) return;
+
+    const menu = siteNavigation.querySelector("ul");
+    if (!menu) {
+      button.style.display = "none";
+      return;
+    }
+
+    if (!menu.classList.contains("nav-menu")) {
+      menu.classList.add("nav-menu");
+    }
+
+    button.addEventListener("click", function () {
+      siteNavigation.classList.toggle("toggled");
+      button.setAttribute(
+        "aria-expanded",
+        button.getAttribute("aria-expanded") === "true" ? "false" : "true"
+      );
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!siteNavigation.contains(event.target)) {
+        siteNavigation.classList.remove("toggled");
+        button.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    const links = menu.querySelectorAll("a");
+    const linksWithChildren = menu.querySelectorAll(".menu-item-has-children > a, .page_item_has_children > a");
+
+    links.forEach(link => {
+      link.addEventListener("focus", toggleFocus, true);
+      link.addEventListener("blur", toggleFocus, true);
+    });
+
+    linksWithChildren.forEach(link => {
+      link.addEventListener("touchstart", toggleFocus, false);
+    });
+
+    function toggleFocus(event) {
+      if (event.type === "focus" || event.type === "blur") {
+        let self = this;
+        while (self && !self.classList.contains("nav-menu")) {
+          if (self.tagName.toLowerCase() === "li") {
+            self.classList.toggle("focus");
+          }
+          self = self.parentNode;
+        }
+      }
+
+      if (event.type === "touchstart") {
+        const menuItem = this.parentNode;
+        event.preventDefault();
+        if (menuItem && menuItem.parentNode) {
+          menuItem.parentNode.querySelectorAll("li").forEach(link => {
+            if (menuItem !== link) link.classList.remove("focus");
+          });
+          menuItem.classList.toggle("focus");
+        }
+      }
+    }
+
+    // ===== Xopvision Layout =====
+    function initXopvisionMobileScroll() {
+      if (window.innerWidth <= 768) {
+        const grid = document.getElementById("xopvisionIndustriesGrid");
+        const dots = document.querySelectorAll(".xopvision-scroll-dot");
+        if (!grid || !dots.length) return;
+
+        grid.addEventListener("scroll", function () {
+          const scrollLeft = grid.scrollLeft;
+          const cardWidth = grid.firstElementChild?.offsetWidth || 300;
+          const activeIndex = Math.round(scrollLeft / cardWidth);
+
+          dots.forEach((dot, index) => {
+            dot.classList.toggle("active", index === activeIndex);
+          });
+        });
+      }
+    }
+
+    function updateXopvisionLayout() {
+      if (document.getElementById("xopvisionIndustriesGrid")) {
+        initXopvisionMobileScroll();
+      }
+    }
+
+    updateXopvisionLayout();
+    window.addEventListener("resize", updateXopvisionLayout);
+  });
+})();

@@ -146,8 +146,6 @@ function multimac_theme_scripts()
 	wp_enqueue_style('multimac-theme-style', get_stylesheet_uri(), array(), _S_VERSION);
 	wp_style_add_data('multimac-theme-style', 'rtl', 'replace');
 
-	wp_enqueue_script('multimac-theme-navigation', get_template_directory_uri() . '/js/navigation.js', array(), _S_VERSION, true);
-
 	if (is_singular() && comments_open() && get_option('thread_comments')) {
 		wp_enqueue_script('comment-reply');
 	}
@@ -188,7 +186,8 @@ function multimac_enqueue_assets()
 
 	// 1. CSS Principal
 	wp_enqueue_style('multimac-main-style', get_template_directory_uri() . '/assets/css/home.css', array(), $theme_version);
-	wp_enqueue_script('multimac-home-js', get_template_directory_uri() . '/assets/js/navigation.js', array('jquery', 'multimac-main-js'), $theme_version, true);
+	wp_enqueue_script('multimac-main-js', get_template_directory_uri() . '/assets/js/script.js', array('jquery'), $theme_version, true);
+
 
 	// 2. Componentes (header/footer)
 	wp_enqueue_style('multimac-header', get_template_directory_uri() . '/assets/css/header.css', array(), $theme_version);
@@ -196,9 +195,6 @@ function multimac_enqueue_assets()
 
 	// 3. Font Awesome (com fallback)
 	wp_enqueue_style('font-awesome', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css', array(), '6.4.0');
-
-	// 4. JavaScript principal (carregado no footer)
-	wp_enqueue_script('multimac-main-js', get_template_directory_uri() . '/assets/js/script.js', array('jquery'), $theme_version, true);
 
 	// 5. Recursos específicos da página de serviços
 	if (is_page_template('pagina-servico.php')) {
@@ -238,7 +234,7 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-design-css', get_template_directory_uri() . '/assets/css/design.css', array('multimac-main-style'), $theme_version);
 		
 	}
-	// 12. Recursos específicos da página design
+	// 12. Recursos específicos da página produtos
 	if (is_page_template('pagina-produtos.php')) {
 		wp_enqueue_style('multimac-produtos-css', get_template_directory_uri() . '/assets/css/produtos.css', array('multimac-main-style'), $theme_version);
 		
