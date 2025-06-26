@@ -234,9 +234,19 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-design-css', get_template_directory_uri() . '/assets/css/design.css', array('multimac-main-style'), $theme_version);
 		
 	}
-	// 13. Recursos específicos da página controlo
+	// 13. Recursos específicos da página controlo de acesso
 	if (is_page_template('pagina-controlo.php')) {
 		wp_enqueue_style('multimac-controlo-css', get_template_directory_uri() . '/assets/css/controlo.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 14. Recursos específicos da página soluções visuais
+	if (is_page_template('pagina-solucoes.php')) {
+		wp_enqueue_style('multimac-solucoes-css', get_template_directory_uri() . '/assets/css/solucoes.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 15. Recursos específicos da página TI & Computing
+	if (is_page_template('pagina-computing.php')) {
+		wp_enqueue_style('multimac-computing-css', get_template_directory_uri() . '/assets/css/computing.css', array('multimac-main-style'), $theme_version);
 		
 	}
 }
