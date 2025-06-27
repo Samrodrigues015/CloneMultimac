@@ -772,9 +772,9 @@ img {
     gap: 30px;
   }
    .hero-content-computing {
-    flex-direction: column; /* Empilha os itens verticalmente */
-    gap: 30px; /* Reduz o espaçamento entre seções */
-    text-align: center; /* Centraliza o texto */
+    flex-direction: column; 
+    gap: 30px; 
+    text-align: center;
   }
 
   .hero-left h1 {

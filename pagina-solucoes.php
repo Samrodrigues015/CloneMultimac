@@ -18,7 +18,7 @@ get_header();
                 </div>
                 <div class="hero-right">
                     <div class="hero-image-container">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%289%29-3fUy1KUN7a5r9vsB8mw9NQqjokKtPd.png" alt="Soluções Visuais - Display digital interativo em ambiente de retalho">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/solucoesvisuais.png" alt="Soluções Visuais - Display digital interativo em ambiente de retalho">
                         <div class="hero-info-badge">
                             <span>Inovação</span>
                             <span>Tecnologia</span>
@@ -37,7 +37,7 @@ get_header();
             <p class="features-subtitle">As Soluções Visuais Multimac são projetadas para entregar um desempenho superior e confiável. Veja o que diferencia os nossos produtos:</p>
             
             <div class="features-image">
-                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2810%29-0HTeNiXDceQLSOvNH12LSWxM3KQNw9.png" alt="Tecnologia de comunicação visual - Apresentação com display interativo">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/mulhergrafico.png" alt="Tecnologia de comunicação visual - Apresentação com display interativo">
             </div>
 
             <div class="features-grid">
@@ -124,7 +124,7 @@ get_header();
             <div class="spaces-grid">
                 <div class="space-card">
                     <div class="space-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2814%29-3CJqauISKAQsUMQzDzqsng6PMt65Io.png" alt="Retalho - Mulheres fazendo compras">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/retalho.png" alt="Retalho - Mulheres fazendo compras">
                     </div>
                     <div class="space-content">
                         <h3>Retalho</h3>
@@ -134,7 +134,7 @@ get_header();
 
                 <div class="space-card">
                     <div class="space-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2815%29-K5HmbfU8uS3zzF8KcwKjsrZYWUq57l.png" alt="Restauração - Display interativo para produtos">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/restauracao.png" alt="Restauração - Display interativo para produtos">
                     </div>
                     <div class="space-content">
                         <h3>Restauração</h3>
@@ -144,7 +144,7 @@ get_header();
 
                 <div class="space-card">
                     <div class="space-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2816%29-KdaeAhVew8WIvjuLRDfqQBkoWVqx7R.png" alt="Corporativo - Reunião de negócios com display">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/corporativa.png" alt="Corporativo - Reunião de negócios com display">
                     </div>
                     <div class="space-content">
                         <h3>Corporativo</h3>
@@ -154,7 +154,7 @@ get_header();
 
                 <div class="space-card">
                     <div class="space-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2817%29-lH6ZK4XFpGig7QYDIzN0iHddKOsula.png" alt="Educação - Sala de aula com apresentação">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/educacao.png" alt="Educação - Sala de aula com apresentação">
                     </div>
                     <div class="space-content">
                         <h3>Educação</h3>
@@ -164,7 +164,7 @@ get_header();
 
                 <div class="space-card">
                     <div class="space-image">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2818%29-4G2UCtbk9JEmDQvq6FLlYytsV9Dz6E.png" alt="Saúde - Profissionais de saúde usando display médico">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/saude.png" alt="Saúde - Profissionais de saúde usando display médico">
                     </div>
                     <div class="space-content">
                         <h3>Saúde</h3>
@@ -183,7 +183,7 @@ get_header();
                     Testemunhas</span>
             <div class="testimonial-content-solucoes">
                 <div class="testimonial-image-solucoes">
-                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Image%20%2811%29-4vZwS3189Osq8AqlTVkOoALjcJmv48.png" alt="Joana Martins - Cliente satisfeita">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/testemunhasolucoesvisuais.png" alt="Joana Martins - Cliente satisfeita">
                 </div>
                 <div class="testimonial-text-card">
                     <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="currentColor" class="testimonial-quote-icon">
@@ -296,7 +296,7 @@ get_header();
                 </div>
                 <div class="solutions-images">
                     <div class="solution-image-large">
-                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2812%29-FpbJa9kNhuvXAnVVwakLnKf50nkwCC.png" alt="Soluções Complementares - Ambiente de restauração com sistema POS">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/ferramentassolucoes.png" alt="Soluções Complementares - Ambiente de restauração com sistema POS">
                     </div>
                 </div>
             </div>

@@ -10,7 +10,7 @@ get_header();
           <div class="hero-content-computing">
            <div class="hero-right">
               <div class="hero-image-container">
-                  <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-ftiuVzyXar3b6kfWG3AgPkslvkLejE.png" alt="TI & Computing equipamentos">
+                  <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/ticomputing.png" alt="TI & Computing equipamentos">
               </div>
           </div>
           <div class="hero-left">
@@ -195,7 +195,7 @@ get_header();
           <div class="solutions-grid">
               <div class="solution-card">
                   <div class="solution-image">
-                      <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%286%29-ONmHXfYWjtOdh1VzqVF6olrUDLDrJm.png" alt="Empresas e Negócios - Profissionais trabalhando com tecnologia">
+                      <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/empresanegocios.png" alt="Empresas e Negócios - Profissionais trabalhando com tecnologia">
                   </div>
                   <div class="solution-content">
                       <h3>Empresas e Negócios</h3>
@@ -212,7 +212,7 @@ get_header();
 
               <div class="solution-card">
                   <div class="solution-image">
-                      <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%289%29-yYsWD2td57g6ZWMXR4SQZKOIXVWibr.png" alt="Educação - Estudantes colaborando com tecnologia">
+                      <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/educacao.png" alt="Educação - Estudantes colaborando com tecnologia">
                   </div>
                   <div class="solution-content">
                       <h3>Educação</h3>
@@ -229,7 +229,7 @@ get_header();
 
               <div class="solution-card">
                   <div class="solution-image">
-                      <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image%20%2810%29-4darEPJfLxHSTrusNTOrmD1N6O9DnA.png" alt="Criadores de Conteúdo - Profissional criativo trabalhando com design">
+                      <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/criadoresdeconteudo.png" alt="Criadores de Conteúdo - Profissional criativo trabalhando com design">
                   </div>
                   <div class="solution-content">
                       <h3>Criadores de Conteúdo</h3>
@@ -342,7 +342,7 @@ get_header();
               </div>
               <div class="solutions-images">
                   <div class="solution-image-large">
-                      <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ChatGPT%20Image%2020_06_2025%2C%2015_52_23-N48alVIrQxCAfmmp8hTBq3BfTmvADt.png" alt="Soluções Integradas - Ambiente de restaurante com sistemas POS e gestão">
+                      <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/ferramentascomputing.png" alt="Soluções Integradas - Ambiente de restaurante com sistemas POS e gestão">
                   </div>
               </div>
           </div>
