@@ -249,9 +249,14 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-computing-css', get_template_directory_uri() . '/assets/css/computing.css', array('multimac-main-style'), $theme_version);
 		
 	}
-	// 16. Recursos específicos da página TI & Computing
+	// 16. Recursos específicos da página Bilheteria
 	if (is_page_template('pagina-bilhetica.php')) {
 		wp_enqueue_style('multimac-bilhetica-css', get_template_directory_uri() . '/assets/css/bilhetica.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 17. Recursos específicos da página Pos Software
+	if (is_page_template('pagina-software.php')) {
+		wp_enqueue_style('multimac-software-css', get_template_directory_uri() . '/assets/css/software.css', array('multimac-main-style'), $theme_version);
 		
 	}
 }
