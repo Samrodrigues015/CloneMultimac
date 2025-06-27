@@ -249,5 +249,10 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-computing-css', get_template_directory_uri() . '/assets/css/computing.css', array('multimac-main-style'), $theme_version);
 		
 	}
+	// 16. Recursos específicos da página TI & Computing
+	if (is_page_template('pagina-bilhetica.php')) {
+		wp_enqueue_style('multimac-bilhetica-css', get_template_directory_uri() . '/assets/css/bilhetica.css', array('multimac-main-style'), $theme_version);
+		
+	}
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);
