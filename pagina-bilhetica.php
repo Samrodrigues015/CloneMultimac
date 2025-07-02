@@ -5,7 +5,7 @@ get_header();
 
 <main>
   <!-- Hero Section - Updated to match the image exactly -->
-    <div class="hero-image">
+    <div class="hero-image-bilheteria">
         <!-- Imagem de fundo -->
         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/background-bilheteria.png" alt="Background XOPVision" class="main-img">
 

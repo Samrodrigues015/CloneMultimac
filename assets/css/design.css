@@ -120,36 +120,17 @@ section {
 
 /* Hero Section - Seção principal da página */
 
-.hero-section {
-  padding: 0px 0px 0px 0px !important;
-  margin-top: 50px;
-}
-.hero-image {
+.hero-image-design {
   width: 100%;
   max-width: 1200px;
-  height: 90vh;
-  margin: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  margin: 0 auto;
   position: relative;
-  overflow: hidden;
-}
-.hero-image img {
-  filter: brightness(0.6);
-}
-.main-img {
-  width: 1200px;
-  height: 100%;
-  object-fit: contain;
-  position: relative;
-  z-index: 1;
 }
 
 /* Container de texto centralizado */
 .hero-text {
   position: absolute;
-  bottom: 60px;
+  bottom: 43px;
   left: 43px;
   color: white;
   z-index: 2;
@@ -169,19 +150,17 @@ section {
 /* Containers das imagens flutuantes */
 .floating-container {
   position: absolute;
-  bottom: 0px;
+  bottom: 10px;
   right: 0px;
   max-width: 385px;
   width: 32%;
-  height: 43%;
-  z-index: 2;
+  height: 42%;
+  padding: 40px;
   border-radius: 15px;
+  background: #dc6339;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 20px;
-  background: #dc6339;
-  padding: 30px;
+  justify-content: space-between;
 }
 
 .floating-container p {
@@ -194,21 +173,17 @@ section {
   left: 0px;
   width: 11%;
   height: 26%;
-  z-index: 2;
   border-radius: 12%;
+  background: #1e1e1e;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  justify-content: center;
-  background: #1e1e1e;
-  padding: 10px;
-  box-sizing: border-box;
 }
 
 .floating-container-two span {
   text-align: center;
   color: #fff;
 }
-
 /* Why Choose Section - Benefícios em grid */
 .container img {
   display: block;
@@ -772,7 +747,7 @@ cite strong {
 
 /* Tablet adjustments */
 @media (min-width: 768px) and (max-width: 1200px) {
-  .hero-image {
+  .hero-image-design {
     display: none !important;
   }
   .content-wrapper {
@@ -794,7 +769,7 @@ cite strong {
 
 /* Mobile adjustments */
 @media (max-width: 767px) {
-  .hero-image {
+  .hero-image-design {
     display: none !important;
   }
   .cta-card {

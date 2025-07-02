@@ -5,9 +5,9 @@ get_header();
 
 <main class="main-section">
 
-    <div class="hero-image">
+    <div class="hero-image-service">
         <!-- Imagem de fundo -->
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/banner-servicos.png" alt="Background XOPVision" class="main-img">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/banner-servicos.png" alt="Background XOPVision">
 
 
         <div class="hero-text">

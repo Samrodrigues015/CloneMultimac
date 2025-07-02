@@ -259,5 +259,15 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-software-css', get_template_directory_uri() . '/assets/css/software.css', array('multimac-main-style'), $theme_version);
 		
 	}
+	// 17. Recursos específicos da página Produtos
+	if (is_page_template('pagina-produtos.php')) {
+		wp_enqueue_style('multimac-produtos-css', get_template_directory_uri() . '/assets/css/produtos.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 18. Recursos específicos da página gestão de atendimentos
+	if (is_page_template('pagina-gestao.php')) {
+		wp_enqueue_style('multimac-gestao-css', get_template_directory_uri() . '/assets/css/gestao.css', array('multimac-main-style'), $theme_version);
+		
+	}
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);

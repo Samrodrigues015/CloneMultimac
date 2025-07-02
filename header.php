@@ -43,7 +43,7 @@
     <nav class="nav" id="main-navigation" role="navigation" aria-label="Main navigation">
       <div class="nav__container">
         <ul class="nav__list">
-          <li class="nav__item"><a href="#" class="nav__link nav__link--active">Home</a></li>
+          <li class="nav__item"><a href="http://localhost/wordpress/wordpress/" class="nav__link nav__link--active">Home</a></li>
           <li class="nav__item">
             <a href="#" class="nav__link" aria-expanded="false" aria-haspopup="true">
               Produtos
