@@ -41,6 +41,9 @@
     </button>
 
     <nav class="nav" id="main-navigation" role="navigation" aria-label="Main navigation">
+      <div class="mobile-menu-image">
+  <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/logomobile.png" alt="Imagem topo menu mobile">
+</div>
       <div class="nav__container">
         <ul class="nav__list">
           <li class="nav__item"><a href="http://localhost/wordpress/wordpress/" class="nav__link nav__link--active">Home</a></li>

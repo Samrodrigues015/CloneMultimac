@@ -330,6 +330,9 @@ img {
   .xopvision-industries-title {
     font-size: 36px;
   }
+  .hero-image-bilheteria {
+    display: none !important;
+  }
 }
 
 
