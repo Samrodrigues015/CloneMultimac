@@ -284,5 +284,16 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-videovigilancia-css', get_template_directory_uri() . '/assets/css/videovigilancia.css', array('multimac-main-style'), $theme_version);
 		
 	}
+
+	// 22. Recursos específicos da página Unibind
+	if (is_page_template('pagina-unibind.php')) {
+		wp_enqueue_style('multimac-unibind-css', get_template_directory_uri() . '/assets/css/unibind.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 23. Recursos específicos da página Consultadoria
+	if (is_page_template('pagina-consultadoria.php')) {
+		wp_enqueue_style('multimac-consultadoria-css', get_template_directory_uri() . '/assets/css/consultadoria.css', array('multimac-main-style'), $theme_version);
+		
+	}
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);

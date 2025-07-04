@@ -77,31 +77,33 @@ img {
   padding: 12px 24px;
   border-radius: 30px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 400;
   border: none;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .hero-cta-primary:hover {
-  background-color: #dc6339;
+  background-color: #e2e2e2;
+  color: #333;
   transform: translateY(-2px);
 }
 
 .hero-cta-secondary {
-  background-color: #f0f0f0;
+  background-color: #e2e2e2;
   color: #333;
   padding: 12px 24px;
   border-radius: 30px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 400;
   border: none;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .hero-cta-secondary:hover {
-  background-color: #e0e0e0;
+  background-color: #dc6339;
+  color: white;
   transform: translateY(-2px);
 }
 
@@ -758,15 +760,15 @@ img {
   }
 
   .hero-info-badge {
-    height: auto;
+    height: 40%;
     width: 30%;
     min-width: 100px;
     max-width: 120px;
     padding: 10px 5px;
     right: 0;
-    top: 130px;
+    top: 150px;
     transform: none;
-    bottom: -15px;
+    bottom: 0px;
     font-size: 0.8em;
   }
 
