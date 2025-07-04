@@ -274,9 +274,14 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-paineis-css', get_template_directory_uri() . '/assets/css/paineis.css', array('multimac-main-style'), $theme_version);
 		
 	}
-	// 10. Recursos específicos da página Sistemas de Alarme
+	// 20. Recursos específicos da página Sistemas de Alarme
 	if (is_page_template('pagina-alarme.php')) {
 		wp_enqueue_style('multimac-alarme-css', get_template_directory_uri() . '/assets/css/alarme.css', array('multimac-main-style'), $theme_version);
+		
+	}
+	// 21. Recursos específicos da página Video Vigilância
+	if (is_page_template('pagina-videovigilancia.php')) {
+		wp_enqueue_style('multimac-videovigilancia-css', get_template_directory_uri() . '/assets/css/videovigilancia.css', array('multimac-main-style'), $theme_version);
 		
 	}
 }
