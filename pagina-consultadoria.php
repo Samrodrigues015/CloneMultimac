@@ -74,7 +74,7 @@ get_header();
                 <!-- Cartão de Funcionalidade 1 -->
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <img src="images/icon1.svg" alt="">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-consultadoria/icon1.svg" alt="">
                     </div>
                     <div class="feature-content">
                         <h3>Diagnóstico Personalizado</h3>
@@ -333,7 +333,6 @@ get_header();
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-consultadoria/image6.png" alt="Cliente satisfeito" />
         </div>
         <div class="testimonial-text">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-consultadoria/“.png" alt="Quote" class="testimonial-quote-icon" />
           <div class="testimonial-quote">
             <p>
               Graças à consultadoria da Duainfra, conseguimos reduzir os custos operacionais em 20% e melhorar significativamente a eficiência dos nossos processos. O acompanhamento da equipa foi fundamental para o sucesso.

@@ -295,5 +295,10 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-consultadoria-css', get_template_directory_uri() . '/assets/css/consultadoria.css', array('multimac-main-style'), $theme_version);
 		
 	}
+	// 24. Recursos específicos da página Soluções de Documentais
+	if (is_page_template('pagina-solucoesdocumentais.php')) {
+		wp_enqueue_style('multimac-solucoesdocumentais-css', get_template_directory_uri() . '/assets/css/solucoesdocumentais.css', array('multimac-main-style'), $theme_version);
+		
+	}
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);

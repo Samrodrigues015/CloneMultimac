@@ -42,7 +42,6 @@ img {
   overflow: hidden;
 }
 
-
 /* Background image fills container */
 .hero-bg-image {
   width: 100%;
@@ -75,7 +74,7 @@ img {
   height: 220px;
   overflow: hidden;
   position: absolute;
-  bottom: 0px; 
+  bottom: 0px;
   left: 0px;
   pointer-events: auto;
   transition: transform 0.3s ease;
@@ -143,7 +142,6 @@ img {
     display: none !important;
   }
 }
-
 
 .mobile-container {
   display: block;
@@ -282,27 +280,26 @@ img {
   font-size: 16px;
   color: #555;
   line-height: 1.6;
-  padding-top: 10px; 
+  padding-top: 10px;
 }
 
 .features-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  column-gap: 80px; 
+  column-gap: 80px;
 }
 
 .feature-card {
   display: flex;
-  flex-direction: row; 
-  align-items: start; 
+  flex-direction: row;
+  align-items: start;
   padding: 40px 0;
-  border-bottom: 1px solid #DC6339; 
+  border-bottom: 1px solid #dc6339;
 }
-
 
 .feature-icon {
   margin-right: 25px;
-  flex-shrink: 0; 
+  flex-shrink: 0;
 }
 
 .feature-icon svg {
@@ -318,7 +315,7 @@ img {
 }
 
 .feature-content ul {
-  list-style-type: none; 
+  list-style-type: none;
 }
 
 .feature-content li,
@@ -336,7 +333,7 @@ img {
 
 .feature-content ul li::before {
   content: "•";
-  color: #DC6339; 
+  color: #dc6339;
   font-weight: bold;
   position: absolute;
   left: 0;
@@ -348,14 +345,13 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  
 }
 
 .cta-button-why {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: #DC6339;
+  background-color: #dc6339;
   color: #ffffff;
   padding: 50px 40px;
   border-radius: 12px;
@@ -367,7 +363,7 @@ img {
 }
 
 .cta-button-why:hover {
-  background-color: #c7562f; 
+  background-color: #c7562f;
 }
 
 .cta-button-why svg {
@@ -522,8 +518,6 @@ img {
   margin: 0;
 }
 
-
-
 /* Business Solutions Section */
 .business-solutions {
   padding: 80px 0;
@@ -613,9 +607,6 @@ img {
   color: #1a1a1a;
   font-weight: 700;
 }
-
-
-
 
 /* Testimonial Section */
 .testimonial {
@@ -748,7 +739,6 @@ img {
   border-bottom: none;
 }
 
-
 .solution-icon {
   width: 50px;
   height: 50px;
@@ -835,21 +825,13 @@ img {
   position: absolute;
   top: 60%;
   left: 10%;
-  transform: translateX(-30%);
   width: 30%;
+  transform: translateX(-30%);
   height: auto;
   border-radius: 20px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
-.image-secondary:hover {
-  transform: translateX(-30%) translateY(-9px);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
-}
-
-
-
 
 /* Final CTA */
 .final-cta {
@@ -926,10 +908,8 @@ img {
   transform: translateY(-2px);
 }
 
-
 /* Responsive Design */
 @media (max-width: 768px) {
-
   .consulting-features-grid {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -954,8 +934,6 @@ img {
     gap: 40px;
   }
 
-
-
   .solutions-content {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -975,7 +953,7 @@ img {
   .mobile-container {
     display: block;
   }
-   /* --- Secção Why Choose --- */
+  /* --- Secção Why Choose --- */
   .why-choose-header {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -992,9 +970,9 @@ img {
     padding: 30px 0;
   }
   .cta-button-why {
-  display: none;
-}
-.final-cta-content {
+    display: none;
+  }
+  .final-cta-content {
     grid-template-columns: 1fr;
   }
 

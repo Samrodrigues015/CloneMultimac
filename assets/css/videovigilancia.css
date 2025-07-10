@@ -627,6 +627,11 @@ a {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+  .sectors-header-flex {
+    flex-direction: column;
+    align-items: center; 
+    gap: 20px; 
+  }
 }
 
 @media (max-width: 600px) {

@@ -938,11 +938,13 @@ cite strong {
 }
 
 .cta-button:hover {
-  background-color: #dc6339;
+  background-color: #e2e2e2;
+  color: #333;
+  transform: translateY(-2px);
 }
 
 .secondary-text {
-  background-color: #f2f2f2;
+  background-color: #e2e2e2;
   color: black;
   border: none;
   padding: 15px 30px;
@@ -956,7 +958,9 @@ cite strong {
   max-width: 280px;
 }
 .secundary-text:hover {
-  background-color: #f2f2f2;
+  background-color: #dc6339;
+  color: white;
+  transform: translateY(-2px);
 }
 /* Responsive Design - Adaptação para diferentes telas */
 @media (min-width: 768px) {

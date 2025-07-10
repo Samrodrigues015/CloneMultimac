@@ -269,3 +269,13 @@ if (window.innerWidth <= 640) {
     window.addEventListener("resize", updateXopvisionLayout);
   });
 })();
+
+ // ===== Soluções Documentais =====
+ document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.tech-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const item = header.closest('.tech-item');
+      item.classList.toggle('active');
+    });
+  });
+});
