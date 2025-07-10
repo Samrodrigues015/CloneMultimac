@@ -185,41 +185,6 @@ get_header();
         </div>
     </section>
 
-    <!-- Testimonial Section -->
-    <section class="testimonial">
-        <div class="container">
-            <div class="testimonial-header">
-                <span class="testimonial-bullet"></span>
-                <h3 class="testimonial-title">Testemunhos</h3>
-            </div>
-            <div class="testimonial-content-controlo">
-                <div class="testimonial-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-controlo/testemunhos.png" alt="Retrato de Ana Ribeiro">
-                </div>
-                <div class="testimonial-text">
-                    <div class="testimonial-quote-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="77" height="63" viewBox="0 0 77 63" fill="none">
-                            <path
-                                d="M42.9122 33.4225L42.9122 63L76.6475 63L76.6475 35.7887L60.5132 -9.89525e-07L42.9122 -2.06901e-06L56.4797 33.4225L42.9122 33.4225ZM0.00979198 33.4225L0.00978829 63L33.745 63L33.745 35.7887L17.6108 -3.62076e-06L0.00979614 -4.70025e-06L13.5772 33.4225L0.00979198 33.4225Z"
-                                fill="#FFF5F5" fill-opacity="0.5" />
-                        </svg>
-                    </div>
-                    <div class="testimonial-quote">
-                        <blockquote>
-                            Com o sistema de controlo de acessos da Multimac, conseguimos gerir a segurança do nosso
-                            escritório de forma eficiente, garantindo que apenas pessoas autorizadas têm acesso às áreas
-                            restritas. O processo de gestão de horários tornou-se muito mais prático!
-                        </blockquote>
-                    </div>
-                    <div class="testimonial-client-info">
-                        <h4>Ana Ribeiro</h4>
-                        <p>Gerente de Recursos Humanos</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
 
   <!-- Consulting Services Table -->
   <section class="consulting-services-table">

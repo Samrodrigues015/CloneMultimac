@@ -279,3 +279,21 @@ if (window.innerWidth <= 640) {
     });
   });
 });
+// ===== Cibersegurança =====
+function toggleFaq(element) {
+      const item = element.parentElement;
+      const answer = item.querySelector('.faq-answer');
+      const isOpen = item.classList.contains('open');
+
+      // Fecha todos os itens
+      document.querySelectorAll('.faq-item').forEach(el => {
+        el.classList.remove('open');
+        el.querySelector('.faq-answer').classList.remove('active');
+      });
+
+      // Se o item clicado estava fechado, abre ele
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.classList.add('active');
+      }
+    }

@@ -615,11 +615,14 @@ img {
 }
 
 .testimonial-header {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 8px;
   justify-content: center;
   margin-bottom: 30px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 10px 20px;
 }
 
 .testimonial-bullet {
