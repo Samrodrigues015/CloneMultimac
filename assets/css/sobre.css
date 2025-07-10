@@ -1087,48 +1087,45 @@ img {
   }
 
   .main-areas {
-    background-color: #f5f5f5;
+    background-color: #f2f2f2;
     max-width: 480px;
-    padding: 20px;
     align-items: center;
   }
 
-  .main-areas h2 {
-    font-size: 28px;
-    line-height: 1.2;
-    margin-top: 30px;
-    margin-bottom: 40px;
+  .areas-carousel-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
   }
 
   .areas-grid {
     display: flex;
-    height: 313px;
+    flex-wrap: nowrap;
+    gap: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    scroll-snap-type: x mandatory;
   }
 
   .area-card {
+    flex: 0 0 auto;
     width: 276px;
-    height: auto;
-    min-height: 400px;
-    align-items: center;
-
+    scroll-snap-align: start;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
   }
 
   .area-card h3 {
-    width: 240px;
-    height: auto;
-    font-size: 26px;
-    line-height: 1.1;
+    font-size: 20px;
+    width: 100%;
   }
 
   .area-card p {
-    width: 220px;
-    height: 85px;
-    font-size: 18px;
-  }
-
-  .areas-footer {
-    text-align: center;
-    font-size: 18px;
+    font-size: 16px;
+    width: 100%;
+    height: auto;
   }
 
   .diferencial-section,

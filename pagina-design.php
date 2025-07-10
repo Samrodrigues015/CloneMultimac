@@ -257,55 +257,8 @@ get_header();
         <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
     </div>
 
-    <!-- Quote Form Section - Formulário de orçamento -->
-    <section class="quote-form-section" id="orcamento">
-        <div class="container">
-            <div class="quote-content">
-                <div class="quote-text">
-                    <h2>Dê um novo rosto ao seu negócio. Peça já o seu orçamento</h2>
-                    <p>Fale connosco para criar ou modernizar a imagem da sua empresa. Desde o logotipo até campanhas digitais, a nossa equipa de designers está pronta para ajudá-lo a destacar-se no mercado.</p>
-                    <p>Garantimos total privacidade e uma resposta dentro de 24 horas úteis.</p>
-                </div>
-                <div class="quote-form">
-                    <form>
-                        <!-- Campo Nome -->
-                        <div class="form-group">
-                            <span>Nome Completo</span>
-                            <input type="text" placeholder="" required>
-                        </div>
-
-                        <!-- Campo Email -->
-                        <div class="form-group">
-                            <span>E-mail</span>
-                            <input type="email" placeholder="" required>
-                        </div>
-
-                        <!-- Campo Telefone -->
-                        <div class="form-group">
-                            <span>Telefone</span>
-                            <input type="tel" placeholder="" required>
-                        </div>
-
-                        <!-- Campo Empresa -->
-                        <div class="form-group">
-                            <span>Tipo de Negócio</span>
-                            <input type="text" placeholder="" required>
-                        </div>
-
-                        <!-- Campo Mensagem -->
-                        <div class="form-group">
-                            <span>Mensagem</span>
-                            <textarea placeholder="" rows="4"></textarea>
-                        </div>
-
-                        <!-- Botão Submit -->
-                        <button type="submit" class="btn btn-primary">Receber Orçamento</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-
-    </section>
+    <!-- Contact Form Section -->
+   <?php get_template_part('template-parts/card-formulario'); ?>
 
     <!-- FAQ Section --->
     <section class="design-transformation-section">

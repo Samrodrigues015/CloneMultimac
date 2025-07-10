@@ -251,6 +251,7 @@ a {
   box-shadow: 0 8px 32px rgba(20, 20, 40, 0.1);
   overflow: hidden;
   min-height: 320px;
+  min-width: 900px;
   margin-top: 0;
 }
 

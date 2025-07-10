@@ -391,6 +391,9 @@ get_header();
     </div>
   </section>
 
+   <!-- Contact Form Section -->
+   <?php get_template_part('template-parts/card-formulario'); ?>
+
 
   <!-- Protect Future Section -->
   <section class="protect-future">

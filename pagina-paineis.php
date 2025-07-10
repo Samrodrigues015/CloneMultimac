@@ -232,51 +232,7 @@ get_header();
     </section>
 
     <!-- Contact Form Section -->
-    <section class="contact-form-sharp">
-        <div class="container">
-            <div class="contact-form-container">
-                <div class="contact-content">
-                    <div class="contact-text">
-                        <h2>Peça Já o Seu Orçamento e Transforme a Sua Energia</h2>
-                        <p>Está na hora de adotar uma solução que poupa dinheiro e ajuda o planeta. Fale com a nossa equipa de especialistas e receba uma proposta personalizada para as suas necessidades de energia solar.</p>
-                        <p class="privacy-note">Garantimos total privacidade e uma resposta dentro de 24 horas úteis.</p>
-                    </div>
-                    <form class="contact-form">
-                        <div class="contact-form-field">
-                            <label for="nome">Nome completo</label>
-                            <input type="text" id="nome" name="nome" placeholder="" required>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="email">E-mail</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="telefone">Telefone</label>
-                            <input type="tel" id="telefone" name="telefone" required>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="tipo-negocio">Tipo de Negócio</label>
-                            <select id="tipo-negocio" name="tipo-negocio" required>
-                                <option value="">Selecione o tipo</option>
-                                <option value="residencia">Residência</option>
-                                <option value="empresa">Empresa</option>
-                                <option value="agricultura">Agricultura</option>
-                                <option value="industria">Indústria</option>
-                                <option value="outro">Outro</option>
-                            </select>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="mensagem">Mensagem</label>
-                            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-                        </div>
-                        <button type="submit" class="contact-button">
-                            Enviar Solicitação
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+    <?php get_template_part('template-parts/card-formulario'); ?>
 
     <!-- Final CTA Section -->
     <section class="solar-final-cta">

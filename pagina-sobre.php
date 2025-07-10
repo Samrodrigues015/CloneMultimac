@@ -128,10 +128,12 @@ get_header();
   </section>
 
   <!-- Main Areas Section -->
-  <section class="main-areas">
-    <div class="container">
-      <h2>As nossas principais áreas de atuação incluem</h2>
+ <section class="main-areas">
+  <div class="container">
+    <h2>As nossas principais áreas de atuação incluem</h2>
 
+    <!-- Wrapper do carrossel para mobile -->
+    <div class="areas-carousel-wrapper">
       <div class="areas-grid">
         <div class="area-card">
           <div class="area-icon">
@@ -167,7 +169,7 @@ get_header();
 
         <div class="area-card">
           <div class="area-icon">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon7.png" alt="Ícone Cibersegurança e Segurança da Informação" width="32" height="32" />
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon8.png" alt="Ícone Cibersegurança e Segurança da Informação" width="32" height="32" />
           </div>
           <h3>Cibersegurança e Segurança da Informação</h3>
           <p>Proteção avançada para redes, dispositivos e a nuvem, garantindo a segurança dos dados empresariais contra ameaças do século XXI.</p>
@@ -181,12 +183,14 @@ get_header();
           <p>Serviços de consultoria especializada, desenvolvimento digital e formação para potenciar resultados empresariais.</p>
         </div>
       </div>
-
-      <div class="areas-footer">
-        <h3>Ao longo dos anos, colaborámos com uma ampla diversidade de setores, desde a saúde e educação até ao comércio, serviços e transporte, oferecendo sempre soluções que impulsionam a produtividade e a eficiência operacional.</h3>
-      </div>
     </div>
-  </section>
+
+    <div class="areas-footer">
+      <h3>Ao longo dos anos, colaborámos com uma ampla diversidade de setores, desde a saúde e educação até ao comércio, serviços e transporte, oferecendo sempre soluções que impulsionam a produtividade e a eficiência operacional.</h3>
+    </div>
+  </div>
+</section>
+
 
   <!-- Diferencial Section -->
   <section class="diferencial-section">
@@ -210,7 +214,7 @@ get_header();
               <span class="iso-desc">Gestão da Qualidade</span>
             </div>
             <div class="iso-badge">
-              <img class="iso-img" src="icons/iso-27001.png" alt="iso27001">
+              <img class="iso-img" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/iso-27001.png" alt="iso27001">
               <span class="iso-desc">Segurança da Informação</span>
             </div>
             <div class="iso-badge">
@@ -366,6 +370,7 @@ get_header();
       </div>
     </div>
   </section>
+  <?php get_template_part('template-parts/card-formulario'); ?>
 </main>
 
 <?php get_footer(); ?>

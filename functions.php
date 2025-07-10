@@ -310,5 +310,12 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-sobre-css', get_template_directory_uri() . '/assets/css/sobre.css', array('multimac-main-style'), $theme_version);
 		
 	}
+	// CSS do formulário — carregado globalmente
+wp_enqueue_style(
+  'formulario-multimac-css',
+  get_template_directory_uri() . '/assets/css/formulario.css',
+  array(),
+  $theme_version
+);
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);

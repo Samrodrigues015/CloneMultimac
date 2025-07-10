@@ -367,20 +367,13 @@ body {
     border-radius: 8px;
   }
   .cta-big-btn {
-    width: 98vw;
-    min-width: 0;
-    height: 82px;
-    font-size: 0.98rem;
-    border-radius: 10px;
+    display: none;
   }
-  .cta-big-btn .cta-arrow {
+  .cta-arrow {
     width: 19px;
     height: 19px;
     top: 7px;
     right: 8px;
-  }
-  .cta-big-btn span {
-    margin-top: 14px;
   }
 }
 

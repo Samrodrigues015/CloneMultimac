@@ -260,38 +260,6 @@ get_header();
     </section>
 
     <!-- Contact Form Section -->
-<section class="contact-form-sharp">
-    <div class="container">
-        <div class="contact-form-container">
-            <div class="contact-content">
-                <div class="contact-text">
-                    <h2>Pronto para transformar o seu negócio?</h2>
-                    <p>Entre em contacto connosco para saber mais sobre as soluções Sharp e como a Multimac pode ajudar a sua empresa a atingir novos patamares de eficiência e produtividade.</p>
-                </div>
-                <form class="contact-form">
-                    <div class="contact-form-field">
-                        <label for="nome">Nome completo</label>
-                        <input type="text" id="nome" name="nome" placeholder="" required>
-                    </div>
-                    <div class="contact-form-field">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="contact-form-field">
-                        <label for="telefone">Telefone</label>
-                        <input type="tel" id="telefone" name="telefone" required>
-                    </div>
-                    <div class="contact-form-field">
-                        <label for="mensagem">Mensagem</label>
-                        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-                    </div>
-                    <button type="submit" class="contact-button">
-                        Pedir Mais Informações
-                    </button>
-                </form>
-            </div>
-        </div>
-    </div>
-</section>
+<?php get_template_part('template-parts/card-formulario'); ?>
 </main>
 <?php get_footer(); ?>

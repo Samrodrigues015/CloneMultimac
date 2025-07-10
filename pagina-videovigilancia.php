@@ -253,7 +253,9 @@ get_header();
             </div>
         </div>
     </section>
-
+    
+    <!-- Contact Form Section -->
+   <?php get_template_part('template-parts/card-formulario'); ?>
    
     <!-- Final CTA Section -->
     <section class="final-cta-video">

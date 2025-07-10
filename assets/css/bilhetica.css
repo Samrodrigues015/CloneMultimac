@@ -724,130 +724,6 @@ cite strong {
   display: none;
 }
 
-/* Contact Form Section - Updated to match the image */
-.contact-form-sharp {
-  padding: 80px 0;
-  background-color: #f2f2f2;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.contact-form-container {
-  background: linear-gradient(135deg, #2d1b69 0%, #4a1548 50%, #8b2635 100%);
-  border-radius: 30px;
-  padding: 60px;
-  max-width: 1000px;
-  width: 100%;
-  margin: 0 auto;
-  color: white;
-}
-
-.contact-content {
-  display: grid;
-  grid-template-columns: 1fr 400px;
-  gap: 80px;
-  align-items: flex-start;
-  width: 100%;
-}
-
-.contact-text {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-
-.contact-text h2 {
-  font-size: 48px;
-  font-weight: bold;
-  margin-bottom: 30px;
-  line-height: 1.1;
-  color: white;
-}
-
-.contact-text p {
-  font-size: 18px;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.9);
-  margin: 0 0 20px 0;
-}
-
-.privacy-note {
-  font-size: 16px !important;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.8);
-  margin-bottom: 0 !important;
-}
-
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  width: 100%;
-}
-
-.contact-form-field {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-}
-
-.contact-form input,
-.contact-form textarea,
-.contact-form select {
-  padding: 15px;
-  border: none;
-  border-radius: 8px;
-  font-size: 16px;
-  background-color: white;
-  color: #333;
-  transition: box-shadow 0.3s ease;
-  width: 100%;
-  box-sizing: border-box;
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus,
-.contact-form select:focus {
-  outline: none;
-  box-shadow: 0 0 0 3px rgba(232, 93, 36, 0.3);
-}
-
-.contact-form textarea {
-  resize: vertical;
-  min-height: 100px;
-  font-family: inherit;
-}
-
-.contact-form select {
-  cursor: pointer;
-  color: #666;
-}
-
-.contact-form select option:first-child {
-  color: #999;
-}
-
-.contact-button {
-  background-color: #dc6339;
-  color: white;
-  padding: 15px 40px;
-  border: none;
-  border-radius: 25px;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  width: 100%;
-  margin-top: 10px;
-}
-
-.contact-button:hover {
-  background-color: #dc6339;
-  transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(232, 93, 36, 0.3);
-}
-
 /* Final CTA Section - Updated to match the image */
 .final-cta {
   padding: 80px 0;
@@ -1042,24 +918,6 @@ cite strong {
     font-size: 16px;
   }
 
-  .contact-content {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .contact-form-container {
-    padding: 40px 30px;
-    margin: 0 15px;
-  }
-
-  .contact-text {
-    text-align: center;
-  }
-
-  .contact-text h2 {
-    font-size: 32px;
-  }
-
   .features-grid-new {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -1100,15 +958,6 @@ cite strong {
   .feature-item,
   .tech-item {
     padding: 20px;
-  }
-
-
-  .contact-form-container {
-    padding: 30px 20px;
-  }
-
-  .contact-text h2 {
-    font-size: 28px;
   }
 
   .final-cta-buttons {

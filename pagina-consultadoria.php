@@ -311,7 +311,8 @@ get_header();
       </div>
     </div>
   </section>
-
+ <!-- Contact Form Section -->
+   <?php get_template_part('template-parts/card-formulario'); ?>
   <!-- Complementary Solutions Section -->
   <section class="complementary-solutions">
     <div class="container">

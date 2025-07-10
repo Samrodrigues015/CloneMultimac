@@ -161,7 +161,8 @@ get_header();
     </div>
   </div>
 </section>
-
+  <!-- Formulario de Contacto -->
+<?php get_template_part('template-parts/card-formulario'); ?>
 <!-- MODERNIZE -->
 <section class="modernize-grid">
   <div class="modernize-row">

@@ -242,56 +242,9 @@ get_header();
             </div>
         </div>
     </section>
-    <!-- Form Section -->
-    <section class="contact-form-sharp">
-        <div class="container">
-            <div class="contact-form-container">
-                <div class="contact-content">
-                    <div class="contact-text">
-                        <h2>Peça já o seu orçamento e otimize a gestão de bilhetes</h2>
-                        <p>Descubra como a Multimac pode ajudar o seu negócio a melhorar a venda de bilhetes, controlar acessos e aumentar a satisfação dos clientes com uma plataforma completa e personalizada.</p>
-                        <p class="privacy-note">Garantimos total privacidade e uma resposta dentro de 24 horas úteis.</p>
-                    </div>
-                    <form class="contact-form">
-                        <div class="contact-form-field">
-                            <label for="nome">Nome completo</label>
-                            <input type="text" id="nome" name="nome" placeholder="" required>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="email">E-mail</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="telefone">Telefone</label>
-                            <input type="tel" id="telefone" name="telefone" required>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="tipo-negocio">Tipo de Negócio</label>
-                            <select id="tipo-negocio" name="tipo-negocio" required>
-                                <option value="">Selecione o tipo de negócio</option>
-                                <option value="tecnologia">Tecnologia</option>
-                                <option value="saude">Saúde</option>
-                                <option value="financeiro">Financeiro</option>
-                                <option value="educacao">Educação</option>
-                                <option value="comercio">Comércio</option>
-                                <option value="industria">Indústria</option>
-                                <option value="servicos">Serviços</option>
-                                <option value="outro">Outro</option>
-                            </select>
-                        </div>
-                        <div class="contact-form-field">
-                            <label for="mensagem">Mensagem</label>
-                            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-                        </div>
-                        <button type="submit" class="contact-button">
-                            Receber Orçamento
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
+    <!-- Contact Form Section -->
+   <?php get_template_part('template-parts/card-formulario'); ?>
+   
     <!-- Final CTA Section -->
     <section class="final-cta">
         <div class="container">

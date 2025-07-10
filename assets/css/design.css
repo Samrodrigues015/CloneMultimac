@@ -135,6 +135,7 @@ section {
   color: white;
   z-index: 2;
   width: 55%;
+  text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.5);
 }
 
 .hero-text h2 {
@@ -564,70 +565,6 @@ cite strong {
   }
 }
 
-/* Quote Form Section - Formulário de orçamento */
-.quote-form-section {
-  background: linear-gradient(135deg, #121054 0%, #690207 100%);
-  color: white;
-  padding: 80px 0;
-  border-radius: 30px;
-  padding: 100px;
-  max-width: 60%px;
-}
-
-.quote-content {
-  display: flex;
-  gap: 60px;
-  align-items: flex-start;
-}
-
-.quote-text {
-  margin-top: 25px;
-  flex: 1;
-}
-
-.quote-text h2 {
-  font-size: 32px;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
-
-.quote-text p {
-  margin-bottom: 20px;
-  opacity: 0.9;
-  line-height: 1.6;
-}
-
-.quote-form {
-  flex: 1;
-  border-radius: 15px;
-  padding: 40px;
-}
-
-.form-group {
-  margin-bottom: 20px;
-}
-
-.form-group input,
-.form-group textarea {
-  width: 100%;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  font-size: 16px;
-  transition: border-color 0.3s ease;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: #dc6339;
-}
-
-.form-group textarea {
-  resize: vertical;
-  min-height: 100px;
-}
-
 /* Show only on mobile and tablet */
 .mobile-container {
   display: block;
@@ -918,41 +855,6 @@ cite strong {
 
   .xopvision-scroll-dot.active {
     background-color: #dc6339;
-  }
-  .quote-form-section {
-    padding: 40px 20px;
-    border-radius: 15px;
-    max-width: 95%;
-  }
-
-  .quote-content {
-    flex-direction: column;
-    gap: 30px;
-  }
-
-  .quote-text {
-    margin-top: 0;
-  }
-
-  .quote-text h2 {
-    font-size: 24px;
-    text-align: center;
-  }
-
-  .quote-text p {
-    text-align: center;
-    font-size: 14px;
-  }
-
-  .quote-form {
-    padding: 25px;
-    width: 100%;
-  }
-
-  .form-group input,
-  .form-group textarea {
-    padding: 12px;
-    font-size: 14px;
   }
 }
 /* Container principal */

@@ -909,7 +909,7 @@ body {
 
   .testimonial-image {
     height: 300px;
-    order: 1;
+    order: 1 !important;
   }
 
   .testimonial-content {
