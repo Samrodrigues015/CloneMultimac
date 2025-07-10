@@ -248,7 +248,16 @@ get_header();
   </section>
 
    <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça Já o Seu Orçamento e Modernize o Seu Negócio',
+        'texto1' => 'Está na hora de dar ao seu negócio as ferramentas que ele merece. Preencha o formulário abaixo e descubra como os Terminais POS da Multimac podem transformar as suas operações.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
   <!-- Complementary Solutions Section -->
   <section class="complementary-solutions">

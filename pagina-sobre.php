@@ -370,7 +370,19 @@ get_header();
       </div>
     </div>
   </section>
-  <?php get_template_part('template-parts/card-formulario'); ?>
+  <!-- Formulario Section -->
+  <?php
+get_template_part('template-parts/card-formulario', null, array(
+  'titulo' => 'Junte-se à nossa história de sucesso!',
+  'texto1' => 'Quer descobrir como a Multimac pode transformar o seu negócio?
+Entre em contacto connosco e entenda por que somos líderes em soluções empresariais há mais de 45 anos',
+  'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+  'botao' => 'Receber Orçamento',
+  'select_label' => 'Setor da Empresa',
+  'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+));
+?>
+
 </main>
 
 <?php get_footer(); ?>

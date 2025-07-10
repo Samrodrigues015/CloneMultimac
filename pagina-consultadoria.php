@@ -311,8 +311,20 @@ get_header();
       </div>
     </div>
   </section>
+ 
  <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já a sua consultadoria personalizada',
+        'texto1' => 'Descubra como a Multimac pode transformar o seu negócio. Preencha o formulário e receba uma proposta personalizada.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Receber Orçamento',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
+
+
   <!-- Complementary Solutions Section -->
   <section class="complementary-solutions">
     <div class="container">

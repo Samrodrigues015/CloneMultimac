@@ -4,7 +4,7 @@ get_header();
 ?>
 
 <main>
-      <!-- Alarm Systems Hero Section -->
+    <!-- Alarm Systems Hero Section -->
     <section class="multimac-hero">
         <div class="container">
             <div class="multimac-hero-content">
@@ -34,7 +34,7 @@ get_header();
     </section>
 
 
-   <!-- Why Choose Section -->
+    <!-- Why Choose Section -->
     <section class="why-choose-section">
         <div class="container">
             <div class="why-choose-header">
@@ -51,8 +51,8 @@ get_header();
                 <div class="feature-card">
                     <div class="feature-icon">
                         <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none">
-<path d="M19.25 42H8.75C3.92525 42 0 38.0747 0 33.25V22.75C0 17.9253 3.92525 14 8.75 14H19.25C24.0747 14 28 17.9253 28 22.75V33.25C28 38.0747 24.0747 42 19.25 42ZM8.75 17.5C5.8555 17.5 3.5 19.8555 3.5 22.75V33.25C3.5 36.1445 5.8555 38.5 8.75 38.5H19.25C22.1445 38.5 24.5 36.1445 24.5 33.25V22.75C24.5 19.8555 22.1445 17.5 19.25 17.5H8.75ZM42 19.25C42 8.63625 33.3638 0 22.75 0C21.7822 0 21 0.784 21 1.75C21 2.716 21.7822 3.5 22.75 3.5C31.4352 3.5 38.5 10.5665 38.5 19.25C38.5 20.216 39.2822 21 40.25 21C41.2178 21 42 20.216 42 19.25ZM35 19.25C35 12.495 29.5033 7 22.75 7C21.7822 7 21 7.784 21 8.75C21 9.716 21.7822 10.5 22.75 10.5C27.5747 10.5 31.5 14.4253 31.5 19.25C31.5 20.216 32.2822 21 33.25 21C34.2178 21 35 20.216 35 19.25ZM8.75 21C7.784 21 7 21.784 7 22.75C7 23.716 7.784 24.5 8.75 24.5C9.716 24.5 10.5 23.716 10.5 22.75C10.5 21.784 9.716 21 8.75 21Z" fill="#DC6339"/>
-</svg>
+                            <path d="M19.25 42H8.75C3.92525 42 0 38.0747 0 33.25V22.75C0 17.9253 3.92525 14 8.75 14H19.25C24.0747 14 28 17.9253 28 22.75V33.25C28 38.0747 24.0747 42 19.25 42ZM8.75 17.5C5.8555 17.5 3.5 19.8555 3.5 22.75V33.25C3.5 36.1445 5.8555 38.5 8.75 38.5H19.25C22.1445 38.5 24.5 36.1445 24.5 33.25V22.75C24.5 19.8555 22.1445 17.5 19.25 17.5H8.75ZM42 19.25C42 8.63625 33.3638 0 22.75 0C21.7822 0 21 0.784 21 1.75C21 2.716 21.7822 3.5 22.75 3.5C31.4352 3.5 38.5 10.5665 38.5 19.25C38.5 20.216 39.2822 21 40.25 21C41.2178 21 42 20.216 42 19.25ZM35 19.25C35 12.495 29.5033 7 22.75 7C21.7822 7 21 7.784 21 8.75C21 9.716 21.7822 10.5 22.75 10.5C27.5747 10.5 31.5 14.4253 31.5 19.25C31.5 20.216 32.2822 21 33.25 21C34.2178 21 35 20.216 35 19.25ZM8.75 21C7.784 21 7 21.784 7 22.75C7 23.716 7.784 24.5 8.75 24.5C9.716 24.5 10.5 23.716 10.5 22.75C10.5 21.784 9.716 21 8.75 21Z" fill="#DC6339" />
+                        </svg>
                     </div>
                     <div class="feature-content">
                         <h3>Deteção de Intrusão em Tempo Real</h3>
@@ -139,9 +139,9 @@ get_header();
     <!-- Testimonial Section -->
     <section class="testimonial">
         <div class="container">
-             <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhos</span>
+            <span class="section-tag">
+                <i class="fa-solid fa-circle"></i>
+                Testemunhos</span>
             <div class="testimonial-content">
                 <div class="testimonial-image">
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/testemunhos.png" alt="Pedro Silva">
@@ -216,80 +216,90 @@ get_header();
     </section>
 
     <!-- Solutions for Different Needs -->
-  <section class="unibind-sectors">
-    <div class="container">
-        <!-- Título da Secção -->
-        <div class="unibind-sectors-title">
-            <h2>Soluções de Alarme Adaptadas para Cada Necessidade</h2>
-            <p>Os nossos sistemas de alarme são projetados para oferecer proteção eficiente e personalizada para
-                qualquer tipo de ambiente.</p>
+    <section class="unibind-sectors">
+        <div class="container">
+            <!-- Título da Secção -->
+            <div class="unibind-sectors-title">
+                <h2>Soluções de Alarme Adaptadas para Cada Necessidade</h2>
+                <p>Os nossos sistemas de alarme são projetados para oferecer proteção eficiente e personalizada para
+                    qualquer tipo de ambiente.</p>
+            </div>
+
+            <!-- Grelha com os cartões -->
+            <div class="unibind-sectors-grid">
+
+                <!-- Cartão 1: Residências -->
+                <div class="unibind-sector-card">
+                    <div class="unibind-sector-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/residencias.png" alt="Residências">
+                    </div>
+                    <div class="unibind-sector-content">
+                        <h3>Residências</h3>
+                        <ul class="sector-details">
+                            <li><strong>Cenário:</strong> Proteja a sua casa contra roubos e vandalismo, mesmo quando estiver fora.</li>
+                            <li><strong>Benefício:</strong> Notificações instantâneas no smartphone em caso de tentativa de intrusão.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cartão 2: Empresas -->
+                <div class="unibind-sector-card">
+                    <div class="unibind-sector-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/empresas.png" alt="Empresas">
+                    </div>
+                    <div class="unibind-sector-content">
+                        <h3>Empresas</h3>
+                        <ul class="sector-details">
+                            <li><strong>Cenário:</strong> Garanta a segurança de escritórios, escritórios e lojas durante e após o horário de funcionamento.</li>
+                            <li><strong>Benefício:</strong> Reduza perdas e proteja informações e bens valiosos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cartão 3: Comércios -->
+                <div class="unibind-sector-card">
+                    <div class="unibind-sector-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/comercios.png" alt="Comércios">
+                    </div>
+                    <div class="unibind-sector-content">
+                        <h3>Comércios</h3>
+                        <ul class="sector-details">
+                            <li><strong>Cenário:</strong> Proteja lojas contra furtos e vandalismo, garantindo uma resposta rápida a qualquer incidente.</li>
+                            <li><strong>Benefício:</strong> Sistemas que dissuadem intrusos com alarmes visuais e sonoros avançados.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cartão 4: Instalações Industriais -->
+                <div class="unibind-sector-card">
+                    <div class="unibind-sector-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/instalacoes.png" alt="Instalações Industriais">
+                    </div>
+                    <div class="unibind-sector-content">
+                        <h3>Instalações Industriais</h3>
+                        <ul class="sector-details">
+                            <li><strong>Cenário:</strong> Garanta a segurança de fábricas e zonas restritas com sistemas integrados de alarme e monitorização.</li>
+                            <li><strong>Benefício:</strong> Controlo total das áreas sensíveis e registo completo de acessos.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
         </div>
+    </section>
+     <!-- Formulario -->
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já o seu orçamento e garanta a sua segurança',
+        'texto1' => 'Proteja o que realmente importa com um sistema de alarme adaptado às suas necessidades. Preencha o formulário abaixo e receba uma proposta personalizada.
+',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
-        <!-- Grelha com os cartões -->
-        <div class="unibind-sectors-grid">
-
-            <!-- Cartão 1: Residências -->
-            <div class="unibind-sector-card">
-                <div class="unibind-sector-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/residencias.png" alt="Residências">
-                </div>
-                <div class="unibind-sector-content">
-                    <h3>Residências</h3>
-                    <ul class="sector-details">
-                        <li><strong>Cenário:</strong> Proteja a sua casa contra roubos e vandalismo, mesmo quando estiver fora.</li>
-                        <li><strong>Benefício:</strong> Notificações instantâneas no smartphone em caso de tentativa de intrusão.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Cartão 2: Empresas -->
-            <div class="unibind-sector-card">
-                <div class="unibind-sector-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/empresas.png" alt="Empresas">
-                </div>
-                <div class="unibind-sector-content">
-                    <h3>Empresas</h3>
-                    <ul class="sector-details">
-                        <li><strong>Cenário:</strong> Garanta a segurança de escritórios, escritórios e lojas durante e após o horário de funcionamento.</li>
-                        <li><strong>Benefício:</strong> Reduza perdas e proteja informações e bens valiosos.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Cartão 3: Comércios -->
-            <div class="unibind-sector-card">
-                <div class="unibind-sector-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/comercios.png" alt="Comércios">
-                </div>
-                <div class="unibind-sector-content">
-                    <h3>Comércios</h3>
-                    <ul class="sector-details">
-                        <li><strong>Cenário:</strong> Proteja lojas contra furtos e vandalismo, garantindo uma resposta rápida a qualquer incidente.</li>
-                        <li><strong>Benefício:</strong> Sistemas que dissuadem intrusos com alarmes visuais e sonoros avançados.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Cartão 4: Instalações Industriais -->
-            <div class="unibind-sector-card">
-                <div class="unibind-sector-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/instalacoes.png" alt="Instalações Industriais">
-                </div>
-                <div class="unibind-sector-content">
-                    <h3>Instalações Industriais</h3>
-                    <ul class="sector-details">
-                        <li><strong>Cenário:</strong> Garanta a segurança de fábricas e zonas restritas com sistemas integrados de alarme e monitorização.</li>
-                        <li><strong>Benefício:</strong> Controlo total das áreas sensíveis e registo completo de acessos.</li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
 
     <!-- Final CTA Section -->
     <section class="unibind-final-cta">

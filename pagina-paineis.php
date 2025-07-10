@@ -231,9 +231,17 @@ get_header();
         </div>
     </section>
 
-    <!-- Contact Form Section -->
-    <?php get_template_part('template-parts/card-formulario'); ?>
-
+   <!-- Contact Form Section -->
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça Já o Seu Orçamento e Transforme a Sua Energia',
+        'texto1' => 'Está na hora de adotar uma solução que poupa dinheiro e ajuda o planeta. Fale com a nossa equipa de especialistas e receba uma proposta personalizada para as suas necessidades de energia solar.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
     <!-- Final CTA Section -->
     <section class="solar-final-cta">
         <div class="container">

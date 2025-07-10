@@ -260,6 +260,16 @@ get_header();
     </section>
 
     <!-- Contact Form Section -->
-<?php get_template_part('template-parts/card-formulario'); ?>
+<?php
+get_template_part('template-parts/card-formulario', null, array(
+  'titulo' => 'Pronto para transformar o seu negócio?',
+  'texto1' => 'Entre em contacto connosco para saber mais sobre as soluções Sharp e como a Multimac pode ajudar a sua empresa a atingir novos patamares de eficiência e produtividade.',
+  'texto2' => 'Apoio garantido em menos de 24 horas úteis.',
+  'botao' => 'Pedir Mais Informações',
+  'select_label' => 'Setor da Empresa',
+  'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+));
+?>
+
 </main>
 <?php get_footer(); ?>

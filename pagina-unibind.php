@@ -235,8 +235,19 @@ get_header();
       </div>
     </div>
   </section>
-  <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+  
+   <!-- Formulario -->
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já o seu orçamento e dê vida aos seus documentos',
+        'texto1' => 'Fale connosco e descubra como as soluções de encadernação e personalização Unibind podem transformar os seus documentos. Preencha o formulário abaixo e receba uma proposta personalizada para as suas necessidades.
+',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
   <!-- Final CTA Section -->
   <section class="unibind-final-cta">

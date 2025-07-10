@@ -255,7 +255,16 @@ get_header();
     </section>
     
     <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já o seu orçamento e diga adeus aos erros de caixa',
+        'texto1' => 'Quer saber como as gavetas inteligentes de dinheiro podem transformar a gestão do numerário no seu negócio? Preencha o formulário abaixo e a nossa equipa entrará em contacto para oferecer uma solução personalizada.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
    
     <!-- Final CTA Section -->
     <section class="final-cta-video">

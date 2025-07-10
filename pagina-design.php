@@ -257,8 +257,17 @@ get_header();
         <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
     </div>
 
-    <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+   <!-- Contact Form Section -->
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Dê um novo rosto ao seu negócio. Peça já o seu orçamento',
+        'texto1' => 'Fale connosco para criar ou modernizar a imagem da sua empresa. Desde o logotipo até campanhas digitais, a nossa equipa de designers está pronta para ajudá-lo a destacar-se no mercado.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Receber Orçamento',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
     <!-- FAQ Section --->
     <section class="design-transformation-section">

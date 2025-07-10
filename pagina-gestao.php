@@ -242,8 +242,18 @@ get_header();
             </div>
         </div>
     </section>
-    <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+
+     <!-- Formulario -->
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
+        'texto1' => 'Quer saber como a Plataforma de Bilhética Multimac pode ajudar o seu negócio a vender bilhetes com mais eficiência? Preencha o formulário abaixo e a nossa equipa entrará em contacto com uma solução personalizada.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Receber Orçamento',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
    
     <!-- Final CTA Section -->
     <section class="final-cta">

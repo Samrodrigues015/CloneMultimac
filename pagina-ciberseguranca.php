@@ -392,7 +392,16 @@ get_header();
   </section>
 
    <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+   <?php
+get_template_part('template-parts/card-formulario', null, array(
+  'titulo' => 'Peça já o teu diagnóstico de segurança',
+  'texto1' => 'Queres saber como as soluções da Multimac podem proteger a tua empresa? Preenche o formulário abaixo e recebe uma análise personalizada.',
+  'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+  'botao' => 'Receber Orçamento',
+  'select_label' => 'Setor da Empresa',
+  'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+));
+?>
 
 
   <!-- Protect Future Section -->

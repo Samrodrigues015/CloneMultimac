@@ -1,8 +1,7 @@
-
 .form-section {
-  background: linear-gradient(135deg, #2d1b69 0%, #4a1548 50%, #8b2635 100%);
-  border-radius: 20px;
-  padding: 60px 40px;
+ background: linear-gradient(135deg, #2d1b69 0%, #4a1548 50%, #8b2635 100%);
+  border-radius: 30px;
+  padding: 80px 60px;
   color: white;
   display: flex;
   flex-wrap: wrap;
@@ -10,11 +9,8 @@
   align-items: flex-start;
   justify-content: space-between;
   margin: 50px auto;
-  max-width: 1200px; 
-  padding-left: 20px; 
-  padding-right: 20px;
+  max-width: 1200px;
   box-sizing: border-box;
-  border-radius: 25px;
 }
 
 .form-left {
@@ -24,7 +20,7 @@
 }
 
 .form-left h2 {
-  font-size: 50px;
+  font-size: 40px;
   max-width: 80%;
   font-weight: 700;
   margin-bottom: 20px;
@@ -32,7 +28,7 @@
 }
 
 .form-left p {
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.6;
   margin-bottom: 15px;
 }
@@ -71,18 +67,71 @@
 }
 
 .form-submit {
-  margin-top: 10px;
-  background: linear-gradient(to right, #dc6339);
+   margin-top: 10px;
+  background: linear-gradient(to right, #dc6339, #dc6339); /* mantém gradiente simples */
   color: white;
-  padding: 12px 24px;
+  padding: 12px 32px;
   font-size: 16px;
   font-weight: bold;
   border: none;
   border-radius: 30px;
   cursor: pointer;
   transition: background 0.3s ease;
+  display: inline-block;
+  width: auto;
 }
 
 .form-submit:hover {
   background: linear-gradient(to right, #dc6339);
+}
+@media (max-width: 991px) {
+  .form-section {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .form-left,
+  .form-right {
+    padding: 0;
+    width: 100%;
+  }
+
+  .form-left h2 {
+    font-size: 36px;
+    max-width: 100%;
+  }
+
+  .form-left p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-section {
+    padding: 30px 15px;
+    gap: 20px;
+  }
+
+  .form-left h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .form-left p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .form-right input,
+  .form-right select,
+  .form-right textarea {
+    font-size: 13px;
+    padding: 10px 14px;
+  }
+
+  .form-submit {
+    font-size: 15px;
+    padding: 10px 20px;
+  }
 }

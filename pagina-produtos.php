@@ -393,8 +393,20 @@
              </div>
          </div>
      </section>
+     <!-- Secção Formulario -->
+     <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Peça já o seu orçamento personalizado',
+            'texto1' => 'Quer saber como as impressoras e multifunções Sharp podem transformar o seu negócio?
+Preencha o formulário e receba uma solução ajustada às necessidades da sua empresa.
+',
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Pedir Orçamento',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
 
-     <?php get_template_part('template-parts/card-formulario'); ?>
 
      <!-- Secção de FAQ -->
      <section class="faq-section">

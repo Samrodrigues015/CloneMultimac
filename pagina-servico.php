@@ -195,7 +195,7 @@ get_header();
         <h1 class="xopvision-industries-title">
             O XOPVISION Digital Signage adapta-se a diferentes indústrias, fornecendo soluções personalizadas para cada tipo de negócio e ambiente.
         </h1>
-        
+
         <div class="xopvision-industries-grid" id="xopvisionIndustriesGrid">
             <div class="xopvision-industry-card">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/retalho-img.png" alt="Retalho - Digital Signage em loja" class="xopvision-industry-image">
@@ -272,8 +272,18 @@ get_header();
         <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
     </div>
 
-  <?php get_template_part('template-parts/card-formulario'); ?>
-
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já o seu orçamento personalizado',
+        'texto1' => 'Quer saber como a XOPVISION pode transformar o seu negócio?
+Preencha o formulário e receba uma solução ajustada às necessidades da sua empresa.
+',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Receber Orçamento',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
     <!-- FAQ Section - Perguntas frequentes -->
     <section class="faq-section">
         <div class="faq-tag">

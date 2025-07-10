@@ -287,8 +287,17 @@ get_header();
         </div>
     </section>
 
-   <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+    <!-- Contact Form Section -->
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça Já o seu orçamento personalizado',
+        'texto1' => 'Está na hora de modernizar a segurança e a gestão de horários da sua empresa. Fale com a nossa equipa e descubra como as nossas soluções podem transformar o seu negócio.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
     <!-- Final CTA Section -->
     <section class="final-cta-section">

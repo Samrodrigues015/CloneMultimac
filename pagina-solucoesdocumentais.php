@@ -302,8 +302,17 @@ get_header();
       </div>
     </div>
   </section>
-
-
+<!-- Formulario Section -->
+<?php
+get_template_part('template-parts/card-formulario', null, array(
+  'titulo' => 'Peça já o seu orçamento e otimize a gestão documental do seu negócio',
+  'texto1' => 'Está na hora de modernizar o seu ambiente de impressão e gestão documental. Fale com os especialistas da Multimac e descubra como podemos ajudá-lo a reduzir custos, aumentar a produtividade e proteger os seus dados.',
+  'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+  'botao' => 'Receber Orçamento',
+  'select_label' => 'Setor da Empresa',
+  'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+));
+?>
 
   <!-- Final CTA Section -->
   <section class="final-cta">

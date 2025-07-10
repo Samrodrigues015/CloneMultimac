@@ -3,8 +3,8 @@
 get_header();
 ?>
 
-  <main>
-     <!-- Hero Section -->
+<main>
+    <!-- Hero Section -->
     <section class="visual-solutions-hero">
         <div class="container">
             <div class="hero-content-solucoes">
@@ -35,84 +35,84 @@ get_header();
         <div class="container">
             <h2>Tecnologia que dá vida à sua comunicação</h2>
             <p class="features-subtitle">As Soluções Visuais Multimac são projetadas para entregar um desempenho superior e confiável. Veja o que diferencia os nossos produtos:</p>
-            
+
             <div class="features-image">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/mulhergrafico.png" alt="Tecnologia de comunicação visual - Apresentação com display interativo">
             </div>
 
             <div class="features-grid">
-    <div class="feature-item">
-        <div class="feature-content">
-            <h3>Resolução</h3>
-            <p>Displays Full HD ou 4K para imagens nítidas e vibrantes.</p>
-        </div>
-        <div class="feature-arrow">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-            </svg>
-        </div>
-    </div>
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <h3>Resolução</h3>
+                        <p>Displays Full HD ou 4K para imagens nítidas e vibrantes.</p>
+                    </div>
+                    <div class="feature-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                        </svg>
+                    </div>
+                </div>
 
-    <div class="feature-item">
-        <div class="feature-content">
-            <h3>Software de Gestão</h3>
-            <p>Atualize facilmente conteúdos de forma remota com uma interface intuitiva.</p>
-        </div>
-        <div class="feature-arrow">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-            </svg>
-        </div>
-    </div>
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <h3>Software de Gestão</h3>
+                        <p>Atualize facilmente conteúdos de forma remota com uma interface intuitiva.</p>
+                    </div>
+                    <div class="feature-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                        </svg>
+                    </div>
+                </div>
 
-    <div class="feature-item">
-        <div class="feature-content">
-            <h3>Tamanhos Disponíveis</h3>
-            <p>Desde 32" até 85", adaptando-se a diferentes necessidades.</p>
-        </div>
-        <div class="feature-arrow">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-            </svg>
-        </div>
-    </div>
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <h3>Tamanhos Disponíveis</h3>
+                        <p>Desde 32" até 85", adaptando-se a diferentes necessidades.</p>
+                    </div>
+                    <div class="feature-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                        </svg>
+                    </div>
+                </div>
 
-    <div class="feature-item">
-        <div class="feature-content">
-            <h3>Eficiência Energética</h3>
-            <p>Displays de baixo consumo com tecnologia LED.</p>
-        </div>
-        <div class="feature-arrow">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-            </svg>
-        </div>
-    </div>
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <h3>Eficiência Energética</h3>
+                        <p>Displays de baixo consumo com tecnologia LED.</p>
+                    </div>
+                    <div class="feature-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                        </svg>
+                    </div>
+                </div>
 
-    <div class="feature-item">
-        <div class="feature-content">
-            <h3>Conectividade</h3>
-            <p>Wi-Fi, HDMI, USB e opções para integração com sistemas de gestão de conteúdos (CMS).</p>
-        </div>
-        <div class="feature-arrow">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-            </svg>
-        </div>
-    </div>
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <h3>Conectividade</h3>
+                        <p>Wi-Fi, HDMI, USB e opções para integração com sistemas de gestão de conteúdos (CMS).</p>
+                    </div>
+                    <div class="feature-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                        </svg>
+                    </div>
+                </div>
 
-    <div class="feature-item">
-        <div class="feature-content">
-            <h3>Durabilidade</h3>
-            <p>Construção robusta para funcionamento contínuo em ambientes exigentes.</p>
-        </div>
-        <div class="feature-arrow">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-            </svg>
-        </div>
-    </div>
-</div>
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <h3>Durabilidade</h3>
+                        <p>Construção robusta para funcionamento contínuo em ambientes exigentes.</p>
+                    </div>
+                    <div class="feature-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -120,7 +120,7 @@ get_header();
     <section class="transform-spaces">
         <div class="container">
             <h2>Como as soluções visuais podem transformar o seu espaço</h2>
-            
+
             <div class="spaces-grid">
                 <div class="space-card">
                     <div class="space-image">
@@ -179,15 +179,15 @@ get_header();
     <section class="testimonial">
         <div class="container">
             <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhas</span>
+                <i class="fa-solid fa-circle"></i>
+                Testemunhas</span>
             <div class="testimonial-content-solucoes">
                 <div class="testimonial-image-solucoes">
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/testemunhasolucoesvisuais.png" alt="Joana Martins - Cliente satisfeita">
                 </div>
                 <div class="testimonial-text-card">
                     <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="currentColor" class="testimonial-quote-icon">
-                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z"/>
+                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
                     </svg>
                     <div class="testimonial-quote">
                         <blockquote>
@@ -204,15 +204,23 @@ get_header();
     </section>
 
     <!-- Contact Form Section -->
-    <?php get_template_part('template-parts/card-formulario'); ?>
-
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+        'titulo' => 'Peça já o seu orçamento e revolucione a comunicação visual do seu negócio',
+        'texto1' => 'Transforme a forma como comunica com os seus clientes. Preencha o formulário abaixo e receba uma proposta personalizada para o seu projeto.',
+        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+        'botao' => 'Enviar Solicitação',
+        'select_label' => 'Setor da Empresa',
+        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
     <!-- Complementary Solutions Section -->
     <section class="complementary-solutions">
         <div class="container">
             <div class="solutions-content">
                 <div class="solutions-text">
                     <h2>Combine as Soluções Visuais com Estas Ferramentas</h2>
-                
+
                     <div class="solution-item">
                         <div class="solution-content">
                             <h3>Gaveta Inteligente de Dinheiro</h3>
@@ -257,6 +265,6 @@ get_header();
             </div>
         </div>
     </section>
-    </main>
+</main>
 
 <?php get_footer(); ?>
