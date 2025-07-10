@@ -297,3 +297,23 @@ function toggleFaq(element) {
         answer.classList.add('active');
       }
     }
+
+    // ===== Cibersegurança =====
+     // FAQ Toggle functionality
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const faqItem = question.parentElement;
+        const answer = faqItem.querySelector('.faq-answer');
+        const toggle = question.querySelector('.faq-toggle svg');
+
+        faqItem.classList.toggle('active');
+
+        if (faqItem.classList.contains('active')) {
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          toggle.style.transform = 'rotate(45deg)';
+        } else {
+          answer.style.maxHeight = '0';
+          toggle.style.transform = 'rotate(0deg)';
+        }
+      });
+    });

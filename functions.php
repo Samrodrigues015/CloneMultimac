@@ -305,5 +305,10 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-ciberseguranca-css', get_template_directory_uri() . '/assets/css/ciberseguranca.css', array('multimac-main-style'), $theme_version);
 		
 	}
+	// 25. Recursos específicos da página Sobre Nós
+	if (is_page_template('pagina-sobre.php')) {
+		wp_enqueue_style('multimac-sobre-css', get_template_directory_uri() . '/assets/css/sobre.css', array('multimac-main-style'), $theme_version);
+		
+	}
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);
