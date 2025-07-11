@@ -30,68 +30,68 @@ img {
 
 /* Hero Section - Seção principal da página */
 .hero-image-bilheteria {
-      max-width: 1200px;
-      margin: 0 auto;
-      position: relative;
-    }
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
 
-    /* Container de texto centralizado */
-    .hero-text {
-      position: absolute;
-      bottom: 43px;
-      right: 40px;
-      color: white;
-      z-index: 2;
-      width: 55%;
-    }
+/* Container de texto centralizado */
+.hero-text {
+  position: absolute;
+  bottom: 43px;
+  right: 40px;
+  color: white;
+  z-index: 2;
+  width: 55%;
+}
 
-    .hero-text h2 {
-      font-size: 2.5rem;
-    }
+.hero-text h2 {
+  font-size: 2.5rem;
+}
 
-    .highlight {
-      font-size: 1.3rem;
-      font-weight: bold;
-      margin-top: 20px;
-    }
+.highlight {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
 
-    /* Containers das imagens flutuantes */
-    .floating-container {
-      position: absolute;
-      bottom: 10px;
-      left: 0px;
-      max-width: 385px;
-      width: 32%;
-      height: 42%;
-      padding: 40px;
-      border-radius: 15px;
-      background: #dc6339;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
+/* Containers das imagens flutuantes */
+.floating-container {
+  position: absolute;
+  bottom: 10px;
+  left: 0px;
+  max-width: 385px;
+  width: 32%;
+  height: 42%;
+  padding: 40px;
+  border-radius: 15px;
+  background: #dc6339;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
 
-    .floating-container p {
-      color: #fff;
-    }
+.floating-container p {
+  color: #fff;
+}
 
-    .floating-container-two {
-      position: absolute;
-      top: 0px;
-      right: 0px;
-      width: 11%;
-      height: 26%;
-      border-radius: 12%;
-      background: #1e1e1e;
-      box-sizing: border-box;
-      display: flex;
-      align-items: center;
-    }
+.floating-container-two {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width: 11%;
+  height: 26%;
+  border-radius: 12%;
+  background: #1e1e1e;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
 
-    .floating-container-two span {
-      text-align: center;
-      color: #fff;
-    }
+.floating-container-two span {
+  text-align: center;
+  color: #fff;
+}
 
 /* Show only on mobile and tablet */
 .mobile-container {
@@ -335,7 +335,6 @@ img {
   }
 }
 
-
 /* Updated Hero Section Styles */
 .quote-button {
   position: absolute;
@@ -526,111 +525,111 @@ cite strong {
 
 /* Technology Section - Updated to match the image */
 .technology-section {
-    padding: 80px 0;
-    background-color: #f2f2f2;
+  padding: 80px 0;
+  background-color: #f2f2f2;
 }
 
 .technology-section h2 {
-    font-size: 36px;
-    font-weight: 700;
-    color: #333;
-    margin-bottom: 20px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
 }
 
 .technology-subtitle {
-    max-width: 900px;
-    margin: 0 0 50px;
-    font-size: 18px;
-    color: #666;
-    line-height: 1.6;
+  max-width: 900px;
+  margin: 0 0 50px;
+  font-size: 18px;
+  color: #666;
+  line-height: 1.6;
 }
 
 .technology-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
 }
 
 .tech-item {
-    background-color: #f8f9fa;
-    border: 2px solid #dc6339;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-    transition: all 0.3s ease;
-    overflow: hidden;
+  background-color: #f8f9fa;
+  border: 2px solid #dc6339;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
 }
 
 .tech-content {
-    padding: 30px;
-    transition: all 0.3s ease;
+  padding: 30px;
+  transition: all 0.3s ease;
 }
 
 .tech-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
 .tech-icon {
-    width: 60px;
-    height: 60px;
-    background-color: #dc6339;
-    border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #dc6339;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
 }
 
 .tech-icon img {
-    width: 28px;
-    height: 28px;
+  width: 28px;
+  height: 28px;
 }
 
 .tech-item h3 {
-    font-size: 20px;
-    font-weight: 600;
-    color: #333;
-    margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
 }
 
 .tech-dropdown {
-    background-color: #f8f9fa;
-    color: black;
-    padding: 0 30px;
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease, padding 0.3s ease;
+  background-color: #f8f9fa;
+  color: black;
+  padding: 0 30px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
 }
 
 .tech-item:hover .tech-dropdown {
-    max-height: 300px;
-    padding: 30px;
+  max-height: 300px;
+  padding: 30px;
 }
 
 .tech-dropdown ul {
-    list-style-type: none;
-    padding: 0;
-    margin: 0;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
 }
 
 .tech-dropdown li {
-    margin-bottom: 10px;
-    position: relative;
-    padding-left: 20px;
-    line-height: 1.5;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 20px;
+  line-height: 1.5;
 }
 
 .tech-dropdown li:before {
-    content: "•";
-    position: absolute;
-    left: 0;
-    color: #dc6339;
-    font-weight: bold;
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #dc6339;
+  font-weight: bold;
 }
 
 .tech-dropdown p {
-    margin: 0;
-    line-height: 1.6;
+  margin: 0;
+  line-height: 1.6;
 }
 
 /* Business Solutions Section - Updated to match the image */
@@ -772,14 +771,14 @@ cite strong {
 }
 
 .btn-primary:hover {
-  background-color: #d54d1e;
+  background-color: #e2e2e2;
+  color: #333;
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(232, 93, 36, 0.3);
 }
 
 .btn-secondary {
   display: inline-block;
-  background-color: transparent;
+  background-color: #e2e2e2;
   color: #333;
   padding: 13px 25px;
   border-radius: 25px;
@@ -790,8 +789,8 @@ cite strong {
 }
 
 .btn-secondary:hover {
-  background-color: #f9f9f9;
-  color: black;
+  background-color: #dc6339;
+  color: white;
   transform: translateY(-2px);
 }
 
@@ -863,7 +862,6 @@ cite strong {
 }
 
 @media (max-width: 768px) {
-
   nav ul {
     flex-wrap: wrap;
     justify-content: center;
@@ -929,8 +927,8 @@ cite strong {
     margin-top: 20px;
   }
   .cta-button-cards {
-  display: none;
-}
+    display: none;
+  }
 }
 
 @media (max-width: 480px) {

@@ -9,7 +9,6 @@
 .container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
 }
 
 /* LOGO SECTION - Mobile */
@@ -156,11 +155,11 @@
   .multimac-footer {
     padding: 50px 0 30px;
   }
-  
+
   .container {
     padding: 0 40px;
   }
-  
+
   /* Locations Grid - 2 columns */
   .locations-grid {
     display: grid;
@@ -168,7 +167,7 @@
     gap: 40px;
     margin-bottom: 80px;
   }
-  
+
   /* Logo and Social - Side by side */
   .logo-social {
     flex-direction: row;
@@ -177,7 +176,7 @@
     padding: 50px 0;
     margin-bottom: 60px;
   }
-  
+
   /* Navigation - 2 columns */
   .nav-sections {
     display: grid;
@@ -185,12 +184,12 @@
     gap: 40px;
     margin-bottom: 60px;
   }
-  
+
   /* Hide mobile divider on larger screens */
   .footer-divider {
     display: none;
   }
-  
+
   /* Legal links horizontal with separators */
   .legal-links {
     flex-direction: row;
@@ -199,17 +198,17 @@
     gap: 0;
     text-align: center;
   }
-  
+
   .legal-links .separator {
     display: inline;
     margin: 0 15px;
     color: #666666;
   }
-  
+
   .legal-links a {
     margin: 5px 0;
   }
-  
+
   .copyright {
     text-align: center;
     font-size: 14px;
@@ -224,59 +223,59 @@
   .multimac-footer {
     padding: 60px 0 30px;
   }
-  
+
   /* Locations Grid - 3 columns */
   .locations-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 50px;
     margin-bottom: 100px;
   }
-  
+
   .location h3 {
     font-size: 22px;
     margin-bottom: 20px;
   }
-  
+
   .location p {
     font-size: 15px;
     margin: 10px 0;
   }
-  
+
   /* Logo and Social */
   .logo-social {
     padding: 60px 0;
     margin-bottom: 80px;
   }
-  
+
   .logo img {
     max-width: 250px;
   }
-  
+
   .social-icons {
     gap: 25px;
   }
-  
+
   .social-icons a {
     font-size: 28px;
     width: 45px;
     height: 45px;
   }
-  
+
   /* Navigation - 3 columns */
   .nav-sections {
     grid-template-columns: repeat(3, 1fr);
     gap: 50px;
     margin-bottom: 70px;
   }
-  
+
   .nav-section h3 {
     font-size: 20px;
   }
-  
+
   .legal-links a {
     font-size: 15px;
   }
-  
+
   .copyright {
     font-size: 15px;
     padding-top: 30px;
@@ -290,21 +289,21 @@
     grid-template-columns: repeat(5, 1fr);
     gap: 40px;
   }
-  
+
   .location h3 {
     font-size: 20px;
   }
-  
+
   .location p {
     font-size: 14px;
   }
-  
+
   /* Navigation - 5 columns (matches the desktop image) */
   .nav-sections {
     grid-template-columns: repeat(5, 1fr);
     gap: 40px;
   }
-  
+
   .nav-section h3 {
     font-size: 18px;
   }
@@ -315,7 +314,7 @@
   .locations-grid {
     gap: 60px;
   }
-  
+
   .nav-sections {
     gap: 60px;
   }
@@ -347,14 +346,14 @@
     background-color: transparent !important;
     color: #000000 !important;
   }
-  
+
   .location,
   .nav-section h3,
   .legal-links a,
   .copyright {
     color: #000000 !important;
   }
-  
+
   .social-icons {
     display: none;
   }

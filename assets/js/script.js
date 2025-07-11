@@ -331,40 +331,65 @@ document.querySelectorAll(".faq-question").forEach((question) => {
   });
 });
 
+// Script para Página Home - Produtos
 document.addEventListener("DOMContentLoaded", function () {
-  // ===== Produtos home =====
-  const button = document.querySelector(".product-section .main-button-styles");
-  const hiddenProducts = document.querySelectorAll(".product-card.hidden-product");
-  let expanded = false;
+  const toggleButton = document.querySelector(".news-button button");
+  const hiddenCards = document.querySelectorAll(".product-card.hidden-product");
+  let isExpanded = false;
 
-  if (button && hiddenProducts.length > 0) {
-    button.addEventListener("click", function () {
-      hiddenProducts.forEach((card) => {
-        card.style.display = expanded ? "none" : "flex";
+  // Garantir que os produtos ocultos estão escondidos no início
+  hiddenCards.forEach((card) => {
+    card.style.display = "none";
+  });
+
+  toggleButton.addEventListener("click", function () {
+    if (!isExpanded) {
+      // Mostrar os produtos ocultos
+      hiddenCards.forEach((card) => {
+        card.style.display = "flex";
       });
-
-      expanded = !expanded;
-      button.textContent = expanded
-        ? "Ver menos produtos"
-        : "Ver todos os produtos";
-    });
-  }
-
-  // ===== Soluções home =====
-  const solutionButton = document.querySelector(".solution-container .main-button-styles");
-  const hiddenSolutions = document.querySelectorAll(".solution-card.hidden-solution");
-  let expandedSolutions = false;
-
-  if (solutionButton && hiddenSolutions.length > 0) {
-    solutionButton.addEventListener("click", function () {
-      hiddenSolutions.forEach((card) => {
-        card.style.display = expandedSolutions ? "none" : "flex";
+      toggleButton.textContent = "Ver menos produtos";
+      isExpanded = true;
+    } else {
+      // Esconder novamente
+      hiddenCards.forEach((card) => {
+        card.style.display = "none";
       });
+      toggleButton.textContent = "Ver todos os produtos";
+      isExpanded = false;
+    }
+  });
+});
+// Script para Página Home - Soluções
+document.addEventListener("DOMContentLoaded", function () {
+  const toggleButtonSolutions = document.querySelector(
+    ".solution-container .news-button button"
+  );
+  const hiddenSolutionCards = document.querySelectorAll(
+    ".solution-card.hidden-solution"
+  );
+  let solutionsExpanded = false;
 
-      expandedSolutions = !expandedSolutions;
-      solutionButton.textContent = expandedSolutions
-        ? "Ver menos soluções"
-        : "Conheça todas as soluções";
-    });
-  }
+  // Garantir que os cards ocultos estão escondidos no início
+  hiddenSolutionCards.forEach((card) => {
+    card.style.display = "none";
+  });
+
+  toggleButtonSolutions.addEventListener("click", function () {
+    if (!solutionsExpanded) {
+      // Mostrar os cards
+      hiddenSolutionCards.forEach((card) => {
+        card.style.display = "flex";
+      });
+      toggleButtonSolutions.textContent = "Ver menos soluções";
+      solutionsExpanded = true;
+    } else {
+      // Esconder de novo
+      hiddenSolutionCards.forEach((card) => {
+        card.style.display = "none";
+      });
+      toggleButtonSolutions.textContent = "Conheça todas as soluções";
+      solutionsExpanded = false;
+    }
+  });
 });

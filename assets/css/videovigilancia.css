@@ -251,7 +251,7 @@ a {
   box-shadow: 0 8px 32px rgba(20, 20, 40, 0.1);
   overflow: hidden;
   min-height: 320px;
-  min-width: 900px;
+  min-width: 1100px;
   margin-top: 0;
 }
 
@@ -603,6 +603,9 @@ a {
 }
 
 @media (max-width: 768px) {
+  h1,h2, p{
+    text-align: center;
+  }
   .hero-content-videovigilancia {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -633,6 +636,52 @@ a {
     align-items: center; 
     gap: 20px; 
   }
+  .testimonial-content {
+    display: flex;
+    flex-direction: column;
+    min-width: auto;
+    min-height: auto;
+  }
+
+  .testimonial-image {
+    height: auto;
+    min-height: 200px;
+    border-radius: 40px 40px 0 0;
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .testimonial-image img {
+    height: auto;
+    border-radius: 40px 40px 0 0;
+  }
+
+  .testimonial-text {
+    padding: 32px 20px;
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .testimonial-quote-icon {
+    top: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .testimonial-quote blockquote {
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+  }
+
+  .testimonial-client-info h4 {
+    font-size: 1.1rem;
+  }
+
+  .testimonial-client-info p {
+    font-size: 0.95rem;
+  }
+
 }
 
 @media (max-width: 600px) {
@@ -649,13 +698,9 @@ a {
   .technology-subtitle,
   .why-choose-header p {
     font-size: 15px;
+    text-align: center;
   }
-  .testimonial-title {
-    font-size: 1.1rem;
-  }
-  .testimonial-quote blockquote {
-    font-size: 1rem;
-  }
+ 
   .sector-card-video h3 {
     font-size: 16px;
   }

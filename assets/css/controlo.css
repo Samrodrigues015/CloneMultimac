@@ -71,19 +71,20 @@ img {
   padding: 12px 24px;
   border-radius: 30px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 400;
   border: none;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .hero-cta-primary:hover {
-  background-color: #dc6339;
+  background-color: #e2e2e2;
+  color: #333;
   transform: translateY(-2px);
 }
 
 .hero-cta-secondary {
-  background-color: #f0f0f0;
+  background-color: #e2e2e2;
   color: #333;
   padding: 12px 24px;
   border-radius: 30px;
@@ -95,7 +96,8 @@ img {
 }
 
 .hero-cta-secondary:hover {
-  background-color: #e0e0e0;
+  background-color: #DC6339;
+  color: white;
   transform: translateY(-2px);
 }
 
@@ -540,7 +542,8 @@ img {
 }
 
 .final-cta-primary:hover {
-  background-color: #d54d1e;
+  background-color: #e2e2e2;
+  color: #333;
   transform: translateY(-2px);
 }
 
@@ -557,7 +560,8 @@ img {
 }
 
 .final-cta-secondary:hover {
-  background-color: #e0e0e0;
+  background-color: #DC6339;
+  color: white;
   transform: translateY(-2px);
 }
 

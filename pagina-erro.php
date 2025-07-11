@@ -35,18 +35,18 @@ get_header();
                     <h3>O que podes fazer:</h3>
                     <ul class="action-list">
                         <li>
-                            Voltar à <a href="<?php echo esc_url(home_url('/')); ?>">
+                            Voltar à <a href="<?php echo site_url(); ?>">
                                 página inicial
                             </a>
                         </li>
                         <li>
                             Consultar as nossas
-								<a href="<?php echo esc_url(home_url('/solucoes')); ?>">
+								<a href="<?php echo esc_url(home_url('/pagina-servico-e-solucoes')); ?>">
                                  soluções tecnológicas
                             </a>
                         </li>
                         <li>
-                            Falar directamente com a nossa <a href="<?php echo esc_url(home_url('/suporte')); ?>">
+                            Falar directamente com a nossa <a href="<?php echo esc_url(home_url('/pagina-suporte-tecnico')); ?>">
 								equipa de suporte
                         </li>
                     </ul>

@@ -46,53 +46,53 @@
 </div>
       <div class="nav__container">
         <ul class="nav__list">
-          <li class="nav__item"><a href="http://localhost/wordpress/wordpress/" class="nav__link nav__link--active">Home</a></li>
+          <li class="nav__item"><a href="<?php echo site_url(); ?>" class="nav__link nav__link--active">Home</a></li>
           <li class="nav__item">
-            <a href="#" class="nav__link" aria-expanded="false" aria-haspopup="true">
+            <a href="<?php echo site_url('/pagina-produtos'); ?>" class="nav__link" aria-expanded="false" aria-haspopup="true">
               Produtos
               <i class="fa-solid fa-chevron-down nav__dropdown-icon" aria-hidden="true"></i>
             </a>
             <div class="mega-dropdown" role="menu">
               <div class="mega-dropdown__grid">
                 <!-- Produtos listados -->
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-print mega-dropdown__icon"></i><span>Impressoras e Multifunções Sharp</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-sun mega-dropdown__icon"></i><span>Energias Renováveis</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-eye mega-dropdown__icon"></i><span>Soluções Visuais Multimac</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-video mega-dropdown__icon"></i><span>Videovigilância</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-desktop mega-dropdown__icon"></i><span>TI & Computing Multimac</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-id-card mega-dropdown__icon"></i><span>Controle de Acessos e Gestão de Assiduidades</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-cash-register mega-dropdown__icon"></i><span>POS - Software de Faturação Multimac</span></a>
+                <a href="pagina-produtos" class="mega-dropdown__item"><i class="fa-solid fa-print mega-dropdown__icon"></i><span>Impressoras e Multifunções Sharp</span></a>
+                <a href="pagina-paineis" class="mega-dropdown__item"><i class="fa-solid fa-sun mega-dropdown__icon"></i><span>Energias Renováveis</span></a>
+                <a href="pagina-solucoes-visuais" class="mega-dropdown__item"><i class="fa-solid fa-eye mega-dropdown__icon"></i><span>Soluções Visuais Multimac</span></a>
+                <a href="pagina-video-vigilancia" class="mega-dropdown__item"><i class="fa-solid fa-video mega-dropdown__icon"></i><span>Videovigilância</span></a>
+                <a href="pagina-ti-e-computing" class="mega-dropdown__item"><i class="fa-solid fa-desktop mega-dropdown__icon"></i><span>TI & Computing Multimac</span></a>
+                <a href="pagina-controlo-de-acessos" class="mega-dropdown__item"><i class="fa-solid fa-id-card mega-dropdown__icon"></i><span>Controle de Acessos e Gestão de Assiduidades</span></a>
+                <a href="pagina-pos-software" class="mega-dropdown__item"><i class="fa-solid fa-cash-register mega-dropdown__icon"></i><span>POS - Software de Faturação Multimac</span></a>
                 <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-shield-alt mega-dropdown__icon"></i><span>Intrusão</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-money-bill mega-dropdown__icon"></i><span>Gavetas Inteligentes de Dinheiro</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-tag mega-dropdown__icon"></i><span>Peleman - Encadernação e Personalização</span></a>
+                <a href="pagina-gavetas-de-dinheiro" class="mega-dropdown__item"><i class="fa-solid fa-money-bill mega-dropdown__icon"></i><span>Gavetas Inteligentes de Dinheiro</span></a>
+                <a href="pagina-unibind" class="mega-dropdown__item"><i class="fa-solid fa-tag mega-dropdown__icon"></i><span>Peleman - Encadernação e Personalização</span></a>
               </div>
             </div>
           </li>
           <li class="nav__item">
-            <a href="#" class="nav__link" aria-expanded="false" aria-haspopup="true">
+            <a href="pagina-servico-e-solucoes" class="nav__link" aria-expanded="false" aria-haspopup="true">
               Serviços e Soluções
               <i class="fa-solid fa-chevron-down nav__dropdown-icon" aria-hidden="true"></i>
             </a>
             <div class="mega-dropdown" role="menu">
               <div class="mega-dropdown__grid">
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-cogs mega-dropdown__icon"></i><span>Manutenção e Suporte Técnico</span></a>
-                <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-cloud mega-dropdown__icon"></i><span>Soluções Cloud</span></a>
+                <a href="pagina-suporte-tecnico" class="mega-dropdown__item"><i class="fa-solid fa-cogs mega-dropdown__icon"></i><span>Manutenção e Suporte Técnico</span></a>
+                <a href="pagina-servico-e-solucoes" class="mega-dropdown__item"><i class="fa-solid fa-cloud mega-dropdown__icon"></i><span>Soluções Cloud</span></a>
                 <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-network-wired mega-dropdown__icon"></i><span>Infraestrutura de Rede</span></a>
                 <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-lock mega-dropdown__icon"></i><span>Segurança de Dados</span></a>
                 <a href="#" class="mega-dropdown__item"><i class="fa-solid fa-file-alt mega-dropdown__icon"></i><span>Gestão Documental</span></a>
               </div>
             </div>
           </li>
-          <li class="nav__item"><a href="#" class="nav__link">Sobre nós</a></li>
-          <li class="nav__item"><a href="#" class="nav__link">Notícias</a></li>
-          <li class="nav__item mobile-assistence"><a href="#" class="nav__link">Assistência Técnica</a></li>
+          <li class="nav__item"><a href="pagina-sobre-nos" class="nav__link">Sobre nós</a></li>
+          <li class="nav__item"><a href="pagina-noticias" class="nav__link">Notícias</a></li>
+          <li class="nav__item mobile-assistence"><a href="pagina-suporte-tecnico" class="nav__link">Assistência Técnica</a></li>
         </ul>
       </div>
     </nav>
 
     <button class="secondary-button main-button-styles botao-assistencia-tecnica">
-      <i class="fa-solid fa-headset"></i>
-      <span>Assistência Técnica</span>
+     <a href="pagina-suporte-tecnico"> <i class="fa-solid fa-headset"></i> 
+      <span>Assistência Técnica</span></a>
     </button>
 
     <div class="years-badge">

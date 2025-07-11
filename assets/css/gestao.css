@@ -1,4 +1,4 @@
-/* Reset and base styles */
+    /* Reset and base styles */
 * {
   margin: 0;
   padding: 0;
@@ -341,31 +341,51 @@ img {
 
 .testimonial-content {
   border-radius: 20px;
-  padding: 0;
   display: flex;
-  align-items: center;
-  color: white;
+  flex-wrap: wrap;
   overflow: hidden;
-  min-height: 200px;
   position: relative;
+  color: white;
+  min-height: 200px;
+  min-width: 1200px;
+}
+.section-tag {
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: #fff;
+  display: inline-block;
+  margin-bottom: 20px;
 }
 
+.section-tag i {
+  font-size: 0.8em;
+  color: #dc6339;
+  text-align: center;
+  padding: 5px;
+}
 .testimonial-content.purple {
   background: linear-gradient(135deg, #4a1548 0%, #2d1b69 100%);
 }
 
 .testimonial-image {
-  flex: 0 0 120px;
-  position: relative;
-  margin: 20px;
+  flex: 1 1 300px;
+  min-height: 100%;
 }
 
 .testimonial-image img {
-  width: 120px;
-  height: 120px;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  border-radius: 10px;
-  border: 4px solid rgba(255, 255, 255, 0.2);
+  display: block;
+}
+
+.testimonial-text {
+  flex: 2 1 400px;
+  padding: 40px 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .testimonial-text::after {
@@ -374,7 +394,7 @@ img {
   position: absolute;
   top: 20px;
   right: 30px;
-  color: rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.2);
   font-family: Georgia, serif;
   line-height: 1;
   font-weight: bold;
@@ -384,9 +404,9 @@ img {
 .testimonial-quote blockquote {
   font-size: 18px;
   font-style: normal;
-  margin-bottom: 20px;
   line-height: 1.5;
   font-weight: 400;
+  margin-bottom: 20px;
 }
 
 .testimonial-client-info h4 {
@@ -401,6 +421,7 @@ img {
   opacity: 0.9;
   margin: 0;
 }
+
 
 /* Technology Section - Updated to match the image */
 .technology-section {
@@ -636,8 +657,24 @@ img {
   .tech-image {
     display: none;
   }
-  .testimonial-quote blockquote {
-    font-size: 16px;
+  .testimonial-content {
+    min-width: auto;
+    flex-direction: column;
+  }
+
+  .testimonial-image,
+  .testimonial-text {
+    flex: 1 1 100%;
+  }
+
+  .testimonial-text {
+    padding: 30px 20px;
+  }
+
+  .testimonial-text::after {
+    font-size: 48px;
+    top: 10px;
+    right: 20px;
   }
 
   .features-grid-new {

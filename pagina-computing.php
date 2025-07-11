@@ -74,16 +74,32 @@ get_header();
   </section>
 
   <!-- Testimonial Section -->
-  <section class="testimonial">
-      <div class="container">
-          <div class="testimonial-header">
-              <div class="testimonial-bullet"></div>
-              <h3 class="testimonial-title">Testemunhos</h3>
-          </div>
-          <div class="testimonial-content-computing">
-              <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Testimonial%20Container-ckg61OQS2W08mG0LwyTiyHhYQ3RA9y.png" alt="Testemunho de Luís Almeida - Diretor de Operações" style="width: 100%; height: auto; border-radius: 20px;">
-          </div>
+ <section class="testimonial">
+    <div class="container">
+      <div class="testimonial-header">
+        <div class="testimonial-bullet"></div>
+        <div class="testimonial-title-wrapper">
+          <h3 class="testimonial-title">Testemunhos</h3>
+        </div>
       </div>
+      <div class="testimonial-content">
+        <div class="testimonial-image">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/testemunho.png" alt="Cliente satisfeito">
+        </div>
+        <div class="testimonial-text">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-computing/aspas.svg" alt="Quote" class="testimonial-quote-icon">
+          <div class="testimonial-quote">
+            <blockquote>
+              “Desde que adotámos as impressoras Sharp, aumentámos a produtividade em 50%. A flexibilidade de integração com os nossos sistemas foi um ponto-chave para o nosso crescimento.”
+            </blockquote>
+          </div>
+          <div class="testimonial-client-info">
+            <h4>Luís Almeida</h4>
+            <p>Diretor de Operações de uma empresa de logística.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- Equipment Categories Section -->

@@ -129,27 +129,26 @@ img {
   font-size: 16px;
   color: #555;
   line-height: 1.6;
-  padding-top: 10px; 
+  padding-top: 10px;
 }
 
 .features-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  column-gap: 80px; 
+  column-gap: 80px;
 }
 
 .feature-card {
   display: flex;
-  flex-direction: row; 
-  align-items: start; 
+  flex-direction: row;
+  align-items: start;
   padding: 40px 0;
-  border-bottom: 1px solid #DC6339; 
+  border-bottom: 1px solid #dc6339;
 }
-
 
 .feature-icon {
   margin-right: 25px;
-  flex-shrink: 0; 
+  flex-shrink: 0;
 }
 
 .feature-icon svg {
@@ -165,7 +164,7 @@ img {
 }
 
 .feature-content ul {
-  list-style-type: none; 
+  list-style-type: none;
 }
 
 .feature-content li,
@@ -183,7 +182,7 @@ img {
 
 .feature-content ul li::before {
   content: "•";
-  color: #DC6339; 
+  color: #dc6339;
   font-weight: bold;
   position: absolute;
   left: 0;
@@ -195,14 +194,13 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  
 }
 
 .cta-button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: #DC6339;
+  background-color: #dc6339;
   color: #ffffff;
   padding: 50px 40px;
   border-radius: 12px;
@@ -214,7 +212,7 @@ img {
 }
 
 .cta-button:hover {
-  background-color: #c7562f; 
+  background-color: #c7562f;
 }
 
 .cta-button svg {
@@ -542,6 +540,10 @@ img {
   .solar-hero-content {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+  .solar-hero-left h1 {
+    font-size: 30px;
+    font-weight: 700;
   }
 
   .solar-why-header {

@@ -4,7 +4,7 @@ get_header();
 ?>
 
 <main>
-    <!-- Unibind Hero Section -->
+  <!-- Unibind Hero Section -->
   <section class="unibind-hero">
     <div class="container">
       <div class="unibind-hero-content">
@@ -71,7 +71,7 @@ get_header();
         <!-- Cartão de Funcionalidade 3 -->
         <div class="feature-card">
           <div class="feature-icon">
-            <img src="v<?php echo get_template_directory_uri(); ?>/assets/img/img-unibind/icon_variedade.png" alt="">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-unibind/icon_variedade.png" alt="">
           </div>
           <div class="feature-content">
             <h3>Variedade de Consumíveis</h3>
@@ -120,10 +120,9 @@ get_header();
   <!-- Testimonial Section (keeping existing) -->
   <section class="testimonial">
     <div class="container">
-      <div class="testimonial-header">
-        <div class="testimonial-bullet"></div>
-        <h3 class="testimonial-title">Testemunhos</h3>
-      </div>
+      <span class="section-tag">
+        <i class="fa-solid fa-circle"></i>
+        Testemunhos</span>
       <div class="testimonial-content">
         <div class="testimonial-image">
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-unibind/testemunho.png" alt="Cliente satisfeito">
@@ -147,46 +146,46 @@ get_header();
   </section>
 
   <!-- Advanced Solutions Section -->
-   <section class="unibind-advanced-solutions">
-        <div class="container">
-            <div class="unibind-advanced-title">
-                <h2>Soluções Avançadas para Encadernação e Personalização</h2>
-                <p class="unibind-advanced-subtitle">As máquinas e consumíveis Unibind foram projetados para simplificar processos e oferecer acabamentos profissionais, garantindo eficiência e impacto visual nos seus documentos.</p>
-            </div>
+  <section class="unibind-advanced-solutions">
+    <div class="container">
+      <div class="unibind-advanced-title">
+        <h2>Soluções Avançadas para Encadernação e Personalização</h2>
+        <p class="unibind-advanced-subtitle">As máquinas e consumíveis Unibind foram projetados para simplificar processos e oferecer acabamentos profissionais, garantindo eficiência e impacto visual nos seus documentos.</p>
+      </div>
 
-            <div class="unibind-advanced-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-unibind/unibind2.png" alt="Tecnologia de alarmes Multimac" />
-            </div>
+      <div class="unibind-advanced-image">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-unibind/unibind2.png" alt="Tecnologia de alarmes Multimac" />
+      </div>
 
-            <div class="unibind-solutions-grid">
-                <div class="unibind-solution-item">
-                    <h3>Encadernação em Segundos</h3>
-                    <p>Processo rápido e intuitivo, com acabamento limpo e profissional.</p>
-                    <div class="solution-divider"></div>
-                </div>
-                <div class="unibind-solution-item">
-                    <h3>Capas Personalizáveis</h3>
-                    <p>Disponíveis em diferentes tamanhos, materiais e cores, incluindo opções com o logotipo da sua empresa.</p>
-                    <div class="solution-divider"></div>
-                </div>
-                <div class="unibind-solution-item">
-                    <h3>Consumíveis Diversificados</h3>
-                    <p>Encaderna documentos de 15 a 350 páginas, com acabamentos em transparente, mate, brilho e outros estilos.</p>
-                    <div class="solution-divider"></div>
-                </div>
-                <div class="unibind-solution-item">
-                    <h3>Durabilidade</h3>
-                    <p>Materiais resistentes que protegem os documentos contra desgaste e rasuras.</p>
-                    <div class="solution-divider"></div>
-                </div>
-                <div class="unibind-solution-item">
-                    <h3>Fácil Operação</h3>
-                    <p>Equipamentos compactos, com operação simples e sem necessidade de formação técnica.</p>
-                    <div class="solution-divider"></div>
-                </div>
-            </div>
+      <div class="unibind-solutions-grid">
+        <div class="unibind-solution-item">
+          <h3>Encadernação em Segundos</h3>
+          <p>Processo rápido e intuitivo, com acabamento limpo e profissional.</p>
+          <div class="solution-divider"></div>
         </div>
-    </section>
+        <div class="unibind-solution-item">
+          <h3>Capas Personalizáveis</h3>
+          <p>Disponíveis em diferentes tamanhos, materiais e cores, incluindo opções com o logotipo da sua empresa.</p>
+          <div class="solution-divider"></div>
+        </div>
+        <div class="unibind-solution-item">
+          <h3>Consumíveis Diversificados</h3>
+          <p>Encaderna documentos de 15 a 350 páginas, com acabamentos em transparente, mate, brilho e outros estilos.</p>
+          <div class="solution-divider"></div>
+        </div>
+        <div class="unibind-solution-item">
+          <h3>Durabilidade</h3>
+          <p>Materiais resistentes que protegem os documentos contra desgaste e rasuras.</p>
+          <div class="solution-divider"></div>
+        </div>
+        <div class="unibind-solution-item">
+          <h3>Fácil Operação</h3>
+          <p>Equipamentos compactos, com operação simples e sem necessidade de formação técnica.</p>
+          <div class="solution-divider"></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Solutions for Different Sectors -->
   <section class="unibind-sectors">
@@ -235,19 +234,19 @@ get_header();
       </div>
     </div>
   </section>
-  
-   <!-- Formulario -->
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Peça já o seu orçamento e dê vida aos seus documentos',
-        'texto1' => 'Fale connosco e descubra como as soluções de encadernação e personalização Unibind podem transformar os seus documentos. Preencha o formulário abaixo e receba uma proposta personalizada para as suas necessidades.
+
+  <!-- Formulario -->
+  <?php
+  get_template_part('template-parts/card-formulario', null, array(
+    'titulo' => 'Peça já o seu orçamento e dê vida aos seus documentos',
+    'texto1' => 'Fale connosco e descubra como as soluções de encadernação e personalização Unibind podem transformar os seus documentos. Preencha o formulário abaixo e receba uma proposta personalizada para as suas necessidades.
 ',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Enviar Solicitação',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
+    'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+    'botao' => 'Enviar Solicitação',
+    'select_label' => 'Setor da Empresa',
+    'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+  ));
+  ?>
 
   <!-- Final CTA Section -->
   <section class="unibind-final-cta">

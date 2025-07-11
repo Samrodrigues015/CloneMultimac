@@ -851,7 +851,6 @@ img {
 
 @media (max-width: 768px) {
   .header-container {
-    flex-direction: column;
     gap: 15px;
     height: auto;
     padding: 15px 20px;

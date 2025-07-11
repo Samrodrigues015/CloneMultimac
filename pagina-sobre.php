@@ -314,62 +314,67 @@ get_header();
   </section>
 
   <!-- FAQ Section -->
-  <section class="faq-section">
-    <div class="container">
-      <div class="faq-content">
-        <div class="faq-left">
-          <div class="section-header-wrapper">
-            <div class="section-header">
-              <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    FAQ</span>
+<section class="faq-section">
+  <div class="container">
+    <div class="faq-content">
+      <!-- Lado Esquerdo: Título + Imagem -->
+      <div class="faq-left">
+        <div class="section-header-wrapper">
+          <div class="section-header-tag">
+            <span class="section-tag">
+              FAQ
+            </span>
           </div>
           <h2 id="title-faq">Dúvidas? Nós temos as respostas</h2>
           <div class="faq-image">
             <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/image11.png" alt="Pessoa a trabalhar no computador">
           </div>
         </div>
+      </div>
 
-        <div class="faq-right">
-          <div class="faq-item">
-            <div class="faq-question">
-              <span>As impressoras Sharp são compatíveis com sistemas Mac e Windows?</span>
-              <div class="faq-toggle">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon12.png" alt="icon dropdown">
-              </div>
-            </div>
-            <div class="faq-answer">
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <!-- Lado Direito: Perguntas -->
+      <div class="faq-right">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>As impressoras Sharp são compatíveis com sistemas Mac e Windows?</span>
+            <div class="faq-toggle">
+              <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon12.png" alt="icon dropdown">
             </div>
           </div>
+          <div class="faq-answer">
+            <p>Sim, as impressoras Sharp funcionam tanto com sistemas Mac como Windows, oferecendo drivers dedicados e suporte técnico para ambos.</p>
+          </div>
+        </div>
 
-          <div class="faq-item">
-            <div class="faq-question">
-              <span>É possível digitalizar diretamente para a Cloud?</span>
-              <div class="faq-toggle">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon12.png" alt="icon dropdown">
-              </div>
-            </div>
-            <div class="faq-answer">
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>É possível digitalizar diretamente para a Cloud?</span>
+            <div class="faq-toggle">
+              <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon12.png" alt="icon dropdown">
             </div>
           </div>
+          <div class="faq-answer">
+            <p>Sim, é possível configurar digitalizações automáticas para plataformas como Google Drive, OneDrive, Dropbox, entre outras.</p>
+          </div>
+        </div>
 
-          <div class="faq-item">
-            <div class="faq-question">
-              <span>Qual o suporte técnico disponível?</span>
-              <div class="faq-toggle">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon12.png" alt="icon dropdown">
-              </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Qual o suporte técnico disponível?</span>
+            <div class="faq-toggle">
+              <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-sobre/icon12.png" alt="icon dropdown">
             </div>
-            <div class="faq-answer">
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </div>
+          </div>
+          <div class="faq-answer">
+            <p>Oferecemos suporte técnico remoto, assistência no local e formação personalizada para os utilizadores.</p>
           </div>
         </div>
       </div>
+
     </div>
-  </section>
+  </div>
+</section>
+ 
   <!-- Formulario Section -->
   <?php
 get_template_part('template-parts/card-formulario', null, array(
