@@ -320,9 +320,9 @@ get_header();
         <div class="faq-left">
           <div class="section-header-wrapper">
             <div class="section-header">
-              <div class="section-bullet"></div>
-              <span class="section-label">FAQ</span>
-            </div>
+              <span class="section-tag">
+                    <i class="fa-solid fa-circle"></i>
+                    FAQ</span>
           </div>
           <h2 id="title-faq">Dúvidas? Nós temos as respostas</h2>
           <div class="faq-image">

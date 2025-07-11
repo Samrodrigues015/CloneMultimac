@@ -338,79 +338,68 @@ body {
   line-height: 1.5;
 }
 
-/* Testimonials Section */
-.testimonials {
-  padding: 80px 0;
-}
-
-.testimonial-card {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 0;
-  margin-top: 40px;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
-}
-
-.testimonial-image {
-  height: 100%;
-}
-
-.testimonial-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+/* Testimonial Section - Depoimento com layout flexível */
+.testimonial-section {
+  padding: 20px 0;
 }
 
 .testimonial-content {
-  background: #dc6339;
-  color: white;
-  padding: 40px;
+  background-color: #dc6339;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  border-radius: 30px;
+  max-width: 1200px;
+  padding: 40px; /* Adicionei para dar espaço interno */
+  color: white; /* Garante letras brancas por padrão */
+}
+
+.testimonial-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* garante que cobre sem distorcer */
+  border-radius: 20px;
+}
+
+.testimonial-text {
+  flex: 1;
   position: relative;
 }
 
-/* Estilos comuns para ambas as partes das aspas */
-.testimonial-content::before,
-.testimonial-content::after {
-  content: "";
+.quote-mark {
   position: absolute;
-  top: 40px;
-  width: 35px;
-  height: 55px;
-  background-color: rgba(255, 255, 255, 0.25);
-
-  /* Os valores definem os vértices do polígono. Pode ajustá-los se necessário. */
-  clip-path: polygon(0 0, 100% 0, 100% 45%, 40% 45%, 40% 100%, 0 100%);
+  top: 20px;
+  left: 20px;
+  opacity: 0.3;
+  z-index: 0;
 }
 
-/* Posição da primeira aspa (a da esquerda) */
-.testimonial-content::before {
-  right: 85px; /* Distância da direita */
+.quote-mark img {
+  width: 60px;
+  height: auto;
+  right: 0;
+  filter: brightness(0) invert(1); 
+  opacity: 0.9; 
 }
 
-/* Posição da segunda aspa (a da direita) */
-.testimonial-content::after {
-  right: 40px; /* Mais perto da direita, criando o espaçamento */
-}
-
-.testimonial-content blockquote {
-  font-size: 16px;
-  line-height: 1.6;
-  margin-bottom: 30px;
+blockquote {
+  font-size: 20px;
+  font-style: italic;
+  margin-bottom: 20px;
   position: relative;
   z-index: 1;
+  color: white; /* Letras brancas no texto */
+  line-height: 1.5;
 }
 
-.testimonial-author h4 {
-  font-size: 20px;
+cite {
+  color: rgba(235, 226, 226, 0.7); /* Branco mais opaco */
+  font-style: normal;
+}
+
+cite strong {
+  color: #fff;
   font-weight: 600;
-  margin-bottom: 5px;
-}
-
-.testimonial-author p {
-  font-size: 16px;
-  opacity: 0.9;
 }
 
 /* Advanced Features Section */
@@ -800,14 +789,6 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .testimonial-card {
-    grid-template-columns: 1fr;
-  }
-
-  .testimonial-image {
-    height: 300px;
-  }
-
   .features-cards {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
@@ -902,24 +883,6 @@ body {
   .industry-cards {
     grid-template-columns: 1fr;
   }
-
-  .testimonial-card {
-    grid-template-columns: 1fr;
-  }
-
-  .testimonial-image {
-    height: 300px;
-    order: 1 !important;
-  }
-
-  .testimonial-content {
-    padding: 30px;
-  }
-
-  .testimonial-content blockquote {
-    font-size: 18px;
-  }
-
   .advanced-features {
     padding: 60px 0;
   }
@@ -1035,29 +998,6 @@ body {
 
   .industry-solutions {
     padding: 40px 0;
-  }
-
-  .testimonials {
-    padding: 40px 0;
-  }
-
-  .testimonial-image {
-    height: 250px;
-    order: 1;
-  }
-
-  .testimonial-content {
-    padding: 24px;
-  }
-
-  .testimonial-content blockquote {
-    font-size: 16px;
-  }
-
-  .quote-mark {
-    font-size: 60px;
-    top: 10px;
-    right: 20px;
   }
 
   .features-cards {

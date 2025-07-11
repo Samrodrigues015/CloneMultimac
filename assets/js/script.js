@@ -35,8 +35,10 @@ class ResponsiveNavigation {
   constructor() {
     this.menuToggle = document.querySelector(".menu-toggle");
     this.nav = document.querySelector(".nav");
-    this.dropdownItems = document.querySelectorAll(".nav__item:has(.mega-dropdown)");
-    
+    this.dropdownItems = document.querySelectorAll(
+      ".nav__item:has(.mega-dropdown)"
+    );
+
     if (this.menuToggle && this.nav) {
       this.isDesktop = window.innerWidth >= 1024;
       this.init();
@@ -56,7 +58,9 @@ class ResponsiveNavigation {
       const dropdown = item.querySelector(".mega-dropdown");
 
       if (link && dropdown) {
-        link.addEventListener("click", (e) => this.handleDropdownClick(e, item));
+        link.addEventListener("click", (e) =>
+          this.handleDropdownClick(e, item)
+        );
       }
     });
 
@@ -71,7 +75,9 @@ class ResponsiveNavigation {
   }
 
   toggleMobileMenu() {
-    this.nav.classList.contains("active") ? this.closeMobileMenu() : this.openMobileMenu();
+    this.nav.classList.contains("active")
+      ? this.closeMobileMenu()
+      : this.openMobileMenu();
   }
 
   openMobileMenu() {
@@ -97,7 +103,9 @@ class ResponsiveNavigation {
   }
 
   toggleDropdown(item) {
-    item.classList.contains("active") ? this.closeDropdown(item) : this.openDropdown(item);
+    item.classList.contains("active")
+      ? this.closeDropdown(item)
+      : this.openDropdown(item);
   }
 
   openDropdown(item) {
@@ -139,33 +147,36 @@ class ResponsiveNavigation {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  if (document.querySelector('.menu-toggle') && document.querySelector('.nav')) {
+  if (
+    document.querySelector(".menu-toggle") &&
+    document.querySelector(".nav")
+  ) {
     new ResponsiveNavigation();
   }
 });
 
 // ===== Carrossel de Logos =====
 if (window.innerWidth <= 640) {
-  const logosContainer = document.querySelector('.partners-logos');
+  const logosContainer = document.querySelector(".partners-logos");
   if (logosContainer) {
-    const images = Array.from(logosContainer.querySelectorAll('img'));
+    const images = Array.from(logosContainer.querySelectorAll("img"));
     if (images.length > 0) {
-      const carousel = document.createElement('div');
-      carousel.className = 'logos-carousel';
-      
-      images.forEach(img => carousel.appendChild(img));
+      const carousel = document.createElement("div");
+      carousel.className = "logos-carousel";
+
+      images.forEach((img) => carousel.appendChild(img));
       logosContainer.appendChild(carousel);
-      
-      carousel.style.overflowX = 'auto';
-      carousel.style.scrollSnapType = 'x mandatory';
-      carousel.style.display = 'flex';
-      carousel.style.gap = '15px';
-      carousel.style.paddingBottom = '15px';
-      
-      images.forEach(img => {
-        img.style.flex = '0 0 auto';
-        img.style.height = '60px';
-        img.style.scrollSnapAlign = 'start';
+
+      carousel.style.overflowX = "auto";
+      carousel.style.scrollSnapType = "x mandatory";
+      carousel.style.display = "flex";
+      carousel.style.gap = "15px";
+      carousel.style.paddingBottom = "15px";
+
+      images.forEach((img) => {
+        img.style.flex = "0 0 auto";
+        img.style.height = "60px";
+        img.style.scrollSnapAlign = "start";
       });
     }
   }
@@ -206,14 +217,16 @@ if (window.innerWidth <= 640) {
     });
 
     const links = menu.querySelectorAll("a");
-    const linksWithChildren = menu.querySelectorAll(".menu-item-has-children > a, .page_item_has_children > a");
+    const linksWithChildren = menu.querySelectorAll(
+      ".menu-item-has-children > a, .page_item_has_children > a"
+    );
 
-    links.forEach(link => {
+    links.forEach((link) => {
       link.addEventListener("focus", toggleFocus, true);
       link.addEventListener("blur", toggleFocus, true);
     });
 
-    linksWithChildren.forEach(link => {
+    linksWithChildren.forEach((link) => {
       link.addEventListener("touchstart", toggleFocus, false);
     });
 
@@ -232,7 +245,7 @@ if (window.innerWidth <= 640) {
         const menuItem = this.parentNode;
         event.preventDefault();
         if (menuItem && menuItem.parentNode) {
-          menuItem.parentNode.querySelectorAll("li").forEach(link => {
+          menuItem.parentNode.querySelectorAll("li").forEach((link) => {
             if (menuItem !== link) link.classList.remove("focus");
           });
           menuItem.classList.toggle("focus");
@@ -270,50 +283,88 @@ if (window.innerWidth <= 640) {
   });
 })();
 
- // ===== Soluções Documentais =====
- document.addEventListener('DOMContentLoaded', function () {
-  document.querySelectorAll('.tech-header').forEach(header => {
-    header.addEventListener('click', () => {
-      const item = header.closest('.tech-item');
-      item.classList.toggle('active');
+// ===== Soluções Documentais =====
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".tech-header").forEach((header) => {
+    header.addEventListener("click", () => {
+      const item = header.closest(".tech-item");
+      item.classList.toggle("active");
     });
   });
 });
 // ===== Cibersegurança =====
 function toggleFaq(element) {
-      const item = element.parentElement;
-      const answer = item.querySelector('.faq-answer');
-      const isOpen = item.classList.contains('open');
+  const item = element.parentElement;
+  const answer = item.querySelector(".faq-answer");
+  const isOpen = item.classList.contains("open");
 
-      // Fecha todos os itens
-      document.querySelectorAll('.faq-item').forEach(el => {
-        el.classList.remove('open');
-        el.querySelector('.faq-answer').classList.remove('active');
-      });
+  // Fecha todos os itens
+  document.querySelectorAll(".faq-item").forEach((el) => {
+    el.classList.remove("open");
+    el.querySelector(".faq-answer").classList.remove("active");
+  });
 
-      // Se o item clicado estava fechado, abre ele
-      if (!isOpen) {
-        item.classList.add('open');
-        answer.classList.add('active');
-      }
+  // Se o item clicado estava fechado, abre ele
+  if (!isOpen) {
+    item.classList.add("open");
+    answer.classList.add("active");
+  }
+}
+
+// ===== Cibersegurança =====
+// FAQ Toggle functionality
+document.querySelectorAll(".faq-question").forEach((question) => {
+  question.addEventListener("click", () => {
+    const faqItem = question.parentElement;
+    const answer = faqItem.querySelector(".faq-answer");
+    const toggle = question.querySelector(".faq-toggle svg");
+
+    faqItem.classList.toggle("active");
+
+    if (faqItem.classList.contains("active")) {
+      answer.style.maxHeight = answer.scrollHeight + "px";
+      toggle.style.transform = "rotate(45deg)";
+    } else {
+      answer.style.maxHeight = "0";
+      toggle.style.transform = "rotate(0deg)";
     }
+  });
+});
 
-    // ===== Cibersegurança =====
-     // FAQ Toggle functionality
-    document.querySelectorAll('.faq-question').forEach(question => {
-      question.addEventListener('click', () => {
-        const faqItem = question.parentElement;
-        const answer = faqItem.querySelector('.faq-answer');
-        const toggle = question.querySelector('.faq-toggle svg');
+document.addEventListener("DOMContentLoaded", function () {
+  // ===== Produtos home =====
+  const button = document.querySelector(".product-section .main-button-styles");
+  const hiddenProducts = document.querySelectorAll(".product-card.hidden-product");
+  let expanded = false;
 
-        faqItem.classList.toggle('active');
-
-        if (faqItem.classList.contains('active')) {
-          answer.style.maxHeight = answer.scrollHeight + 'px';
-          toggle.style.transform = 'rotate(45deg)';
-        } else {
-          answer.style.maxHeight = '0';
-          toggle.style.transform = 'rotate(0deg)';
-        }
+  if (button && hiddenProducts.length > 0) {
+    button.addEventListener("click", function () {
+      hiddenProducts.forEach((card) => {
+        card.style.display = expanded ? "none" : "flex";
       });
+
+      expanded = !expanded;
+      button.textContent = expanded
+        ? "Ver menos produtos"
+        : "Ver todos os produtos";
     });
+  }
+
+  // ===== Soluções home =====
+  const solutionButton = document.querySelector(".solution-container .main-button-styles");
+  const hiddenSolutions = document.querySelectorAll(".solution-card.hidden-solution");
+  let expandedSolutions = false;
+
+  if (solutionButton && hiddenSolutions.length > 0) {
+    solutionButton.addEventListener("click", function () {
+      hiddenSolutions.forEach((card) => {
+        card.style.display = expandedSolutions ? "none" : "flex";
+      });
+
+      expandedSolutions = !expandedSolutions;
+      solutionButton.textContent = expandedSolutions
+        ? "Ver menos soluções"
+        : "Conheça todas as soluções";
+    });
+  }
+});

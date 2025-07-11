@@ -36,10 +36,9 @@ get_header();
     <!-- Secção das Soluções -->
     <section class="solutions-section">
         <div class="container">
-            <div class="section-label">
-                <div class="orange-dot"></div>
-                <span>Soluções</span>
-            </div>
+             <span class="section-tag">
+                    <i class="fa-solid fa-circle"></i>
+                    Soluções</span>
 
             <h2 class="section-title">A sua satisfação é a nossa prioridade</h2>
 
@@ -268,11 +267,10 @@ get_header();
     <!-- Recursos -->
     <section class="resources-section">
         <div class="container">
+            <span class="section-tag">
+                    <i class="fa-solid fa-circle"></i>
+                    Drivers e Manuais</span>
             <div class="resources-header">
-                <div class="resources-label">
-                    <div class="orange-dot"></div>
-                    <span>Drivers e Manuais</span>
-                </div>
                 <h2 class="resources-title">Acesso fácil a drivers e manuais</h2>
                 <p class="resources-description">
                     Precisa de atualizar um driver ou consultar um manual? Encontre

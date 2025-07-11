@@ -189,30 +189,29 @@
      </section>
 
      <!-- Testimonials Section -->
-     <section class="testimonials">
-         <div class="container">
-             <div class="section-tag">
-                 <span>Testemunhos</span>
-             </div>
+    <section class="testimonial-section">
+        <div class="container">
+            <div>
+                <span class="section-tag">
+                    Testemunhos</span>
 
-             <div class="testimonial-card">
-                 <div class="testimonial-image">
-                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-produtos/testemunhos.png" alt="Luis Almeida" class="testimonial-photo">
-                 </div>
-                 <div class="testimonial-content">
-                     <!-- A div .quote-mark foi removida -->
-                     <blockquote>
-                         "Desde que adotámos as impressoras Sharp, aumentámos a produtividade em 50%. A flexibilidade de
-                         integração com os nossos sistemas foi um ponto-chave para o nosso crescimento."
-                     </blockquote>
-                     <div class="testimonial-author">
-                         <h4>Luis Almeida</h4>
-                         <p>Diretor de Operações de uma empresa de logística.</p>
-                     </div>
-                 </div>
-             </div>
-         </div>
-     </section>
+                <div class="testimonial-content">
+                    <div class="testimonial-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-produtos/testemunhos.png" alt="Cliente satisfeito">
+                    </div>
+                    <div class="testimonial-text">
+                        <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/aspas.svg" alt="icone-aspas"></div>
+                        <blockquote>
+                            “Desde que adotámos as impressoras Sharp, aumentámos a produtividade em 50%. A flexibilidade de integração com os nossos sistemas foi um ponto-chave para o nosso crescimento.”
+                        </blockquote>
+                        <cite>
+                            <strong>Luís Almeida</strong><br>
+                            Diretor de Operações de uma empresa de logística.
+                        </cite>
+                    </div>
+                </div>
+            </div>
+    </section>
      <!-- Advanced Features Section -->
      <section class="advanced-features">
          <div class="container">

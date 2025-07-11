@@ -310,6 +310,11 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-sobre-css', get_template_directory_uri() . '/assets/css/sobre.css', array('multimac-main-style'), $theme_version);
 		
 	}
+	// 26. Recursos específicos da página Rotulagem
+	if (is_page_template('pagina-rotulagem.php')) {
+		wp_enqueue_style('multimac-rotulagem-css', get_template_directory_uri() . '/assets/css/rotulagem.css', array('multimac-main-style'), $theme_version);
+		
+	}
 	// CSS do formulário — carregado globalmente
 wp_enqueue_style(
   'formulario-multimac-css',

@@ -750,20 +750,30 @@ img {
 }
 
 
-.section-bullet {
-  width: 12px;
-  height: 12px;
+/* ETIQUETA - Estilo de pílula branca */
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+  gap: 8px;
+}
+.section-tag::before {
+  content: "";
+  width: 8px;
+  height: 8px;
   background: #dc6339;
   border-radius: 50%;
-  margin-right: 8px;
-  flex-shrink: 0;
+}
+.section-tag span {
+  color: #1c1c1c;
+  font-weight: 500;
+  font-size: 14px;
 }
 
-.section-label {
-  font-size: 18px;
-  font-weight: 600;
-  white-space: nowrap; /* evita quebra do texto */
-}
 
 .faq-content {
   display: grid;

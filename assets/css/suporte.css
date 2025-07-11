@@ -132,25 +132,19 @@ img {
 .solutions-section {
   padding: 60px 0;
 }
-
-.section-label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 15px;
+.section-tag {
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: #fff;
+  display: inline-block;
+  margin-bottom: 20px;
 }
 
-.orange-dot {
-  width: 8px;
-  height: 8px;
-  background-color: #dc6339;
-  border-radius: 50%;
-}
-
-.section-label span {
-  font-size: 16px;
-  font-weight: 600;
-  color: #333;
+.section-tag i {
+  font-size: 0.8em;
+  color: #dc6339;
+  text-align: center;
+  padding: 5px;
 }
 
 .section-title {
@@ -162,6 +156,7 @@ img {
 }
 
 .team-image-container {
+  padding: 20px;
   margin: 30px 0;
   border-radius: 15px;
   overflow: hidden;
@@ -615,7 +610,7 @@ img {
 /* Final CTA Section */
 .final-cta {
   padding: 80px 0;
-  background-color: #f5f5f5;
+  background-color: #f2f2f2;
 }
 
 .cta-content {
@@ -672,13 +667,13 @@ img {
 }
 
 .cta-buttons .cta-button:hover {
-  background-color: #dc6339;
+  background-color: #e2e2e2;
+  color: #333;
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(232, 93, 36, 0.3);
 }
 
 .cta-buttons .cta-button-secondary {
-  background-color: #f0f0f0;
+  background-color: #e2e2e2;
   color: #666;
   padding: 15px 30px;
   border: none;
@@ -691,8 +686,8 @@ img {
 }
 
 .cta-buttons .cta-button-secondary:hover {
-  background-color: #e6e6e6;
-  color: #333;
+  background-color: #dc6339;
+  color: white;
   transform: translateY(-2px);
 }
 

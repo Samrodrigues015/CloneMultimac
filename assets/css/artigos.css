@@ -41,21 +41,24 @@ img {
 }
 
 .article-hero .container {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* <<< CENTRALIZA O CONTEÚDO */
   padding: 0;
-  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .hero-image-link {
+  width: 100%;
+  max-width: 1200px;
   display: block;
-  width: 1200px;
 }
 
-.article-hero-image {
+.hero-image-link img {
   width: 100%;
   height: 400px;
   object-fit: cover;
   object-position: center;
-  border-radius: 0;
   display: block;
 }
 

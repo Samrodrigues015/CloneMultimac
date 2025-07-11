@@ -94,7 +94,7 @@ get_header();
               </div>
             </div>
             <!-- Card 5 -->
-            <div class="product-card">
+            <div class="product-card hidden-product">
               <div class="card-image">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/energiarenovavel.png" alt="Gestão de Dados" />
               </div>
@@ -104,7 +104,7 @@ get_header();
               </div>
             </div>
             <!-- Card 6 -->
-            <div class="product-card">
+            <div class="product-card hidden-product">
               <div class="card-image">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/videovigilancia.png" alt="Gestão de Dados" />
               </div>
@@ -114,7 +114,7 @@ get_header();
               </div>
             </div>
             <!-- Card 7 -->
-            <div class="product-card">
+            <div class="product-card hidden-product">
               <div class="card-image">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/controlodeacesso.png" alt="Gestão de Dados" />
               </div>
@@ -124,7 +124,7 @@ get_header();
               </div>
             </div>
             <!-- Card 8 -->
-            <div class="product-card">
+            <div class="product-card hidden-product">
               <div class="card-image">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/encadernacao.png" alt="Gestão de Dados" />
               </div>
@@ -202,7 +202,7 @@ get_header();
           </div>
         </div>
         <!-- Card 3  -->
-        <div class="solution-card">
+        <div class="solution-card hidden-solution">
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/bilheteria.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Bilhética</h3>
@@ -216,7 +216,7 @@ get_header();
           </div>
         </div>
         <!-- Card 4  -->
-        <div class="solution-card">
+        <div class="solution-card hidden-solution">
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/solucoesdocumentais.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Soluções Documentais</h3>
@@ -230,7 +230,7 @@ get_header();
           </div>
         </div>
         <!-- Card 5  -->
-        <div class="solution-card">
+        <div class="solution-card hidden-solution">
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/design.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Design & Imagem Corporativa</h3>
@@ -244,7 +244,7 @@ get_header();
           </div>
         </div>
         <!-- Card 6  -->
-        <div class="solution-card">
+        <div class="solution-card hidden-solution">
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/consultoria.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Consultadoria</h3>
@@ -258,7 +258,7 @@ get_header();
           </div>
         </div>
         <!-- Card 7  -->
-        <div class="solution-card">
+        <div class="solution-card hidden-solution">
           <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/ciberseguranca.png" alt="Gestão de Atendimento" />
           <div class="solution-content">
             <h3>Cibersegurança</h3>

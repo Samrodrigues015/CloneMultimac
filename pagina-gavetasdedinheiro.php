@@ -14,8 +14,8 @@ get_header();
       <h1>Gavetas inteligentes de dinheiro: Segurança e eficiência para o seu negócio</h1>
       <p>Automatize a gestão de numerário no ponto de venda, elimine erros e desvios, e concentre-se no que realmente importa: os seus clientes.</p>
       <div class="hero-v2-buttons">
-        <a href="#" class="btn btn-primary">Solicite um Orçamento</a>
-        <a href="#" class="btn btn-secondary">Fale com um especialista</a>
+        <a href="#" class="btn btn-primary-gavetas">Solicite um Orçamento</a>
+        <a href="#" class="btn btn-secondary-gavetas">Fale com um especialista</a>
       </div>
     </div>
   </div>
@@ -199,7 +199,7 @@ get_header();
     </div>
   </div>
   <div class="modernize-btn-wrapper">
-    <a href="#" class="btn btn-primary">Peça um Orçamento</a>
+    <a href="#" class="btn btn-primary-gavetas">Peça um Orçamento</a>
   </div>
 
   
