@@ -199,13 +199,11 @@ function multimac_enqueue_assets()
 	// 5. Recursos específicos da página de serviços
 	if (is_page_template('pagina-servico.php')) {
 		wp_enqueue_style('multimac-servico-css', get_template_directory_uri() . '/assets/css/servico.css', array('multimac-main-style'), $theme_version);
-
 	}
 
 	// 6. Recursos específicos da página de notícias
 	if (is_page_template('pagina-noticias.php')) {
 		wp_enqueue_style('multimac-noticias-css', get_template_directory_uri() . '/assets/css/noticias.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 7. Recursos específicos da página de artigos
 	if (is_page_template('pagina-artigos.php')) {
@@ -220,107 +218,88 @@ function multimac_enqueue_assets()
 		wp_enqueue_style('multimac-suporte-css', get_template_directory_uri() . '/assets/css/suporte.css', array('multimac-main-style'), $theme_version);
 	}
 	// 10. Recursos específicos da página de erro
-	if (is_page_template('pagina-erro.php')) {
-		wp_enqueue_style('multimac-erro-css', get_template_directory_uri() . '/assets/css/erro.css', array('multimac-main-style'), $theme_version);
-		
+	if (is_404()) {
+		wp_enqueue_style('multimac-404-style', get_template_directory_uri() . '/assets/css/404.css', array(), $theme_version);
 	}
 	// 11. Recursos específicos da página gavetas de dinheiro
 	if (is_page_template('pagina-gavetasdedinheiro.php')) {
 		wp_enqueue_style('multimac-gavetasdedinheiro-css', get_template_directory_uri() . '/assets/css/gavetasdedinheiro.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 12. Recursos específicos da página design
 	if (is_page_template('pagina-design.php')) {
 		wp_enqueue_style('multimac-design-css', get_template_directory_uri() . '/assets/css/design.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 13. Recursos específicos da página controlo de acesso
 	if (is_page_template('pagina-controlo.php')) {
 		wp_enqueue_style('multimac-controlo-css', get_template_directory_uri() . '/assets/css/controlo.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 14. Recursos específicos da página soluções visuais
 	if (is_page_template('pagina-solucoes.php')) {
 		wp_enqueue_style('multimac-solucoes-css', get_template_directory_uri() . '/assets/css/solucoes.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 15. Recursos específicos da página TI & Computing
 	if (is_page_template('pagina-computing.php')) {
 		wp_enqueue_style('multimac-computing-css', get_template_directory_uri() . '/assets/css/computing.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 16. Recursos específicos da página Bilheteria
 	if (is_page_template('pagina-bilhetica.php')) {
 		wp_enqueue_style('multimac-bilhetica-css', get_template_directory_uri() . '/assets/css/bilhetica.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 17. Recursos específicos da página Pos Software
 	if (is_page_template('pagina-software.php')) {
 		wp_enqueue_style('multimac-software-css', get_template_directory_uri() . '/assets/css/software.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 17. Recursos específicos da página Produtos
 	if (is_page_template('pagina-produtos.php')) {
 		wp_enqueue_style('multimac-produtos-css', get_template_directory_uri() . '/assets/css/produtos.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 18. Recursos específicos da página gestão de atendimentos
 	if (is_page_template('pagina-gestao.php')) {
 		wp_enqueue_style('multimac-gestao-css', get_template_directory_uri() . '/assets/css/gestao.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 19. Recursos específicos da página gestão de atendimentos
 	if (is_page_template('pagina-paineis.php')) {
 		wp_enqueue_style('multimac-paineis-css', get_template_directory_uri() . '/assets/css/paineis.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 20. Recursos específicos da página Sistemas de Alarme
 	if (is_page_template('pagina-alarme.php')) {
 		wp_enqueue_style('multimac-alarme-css', get_template_directory_uri() . '/assets/css/alarme.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 21. Recursos específicos da página Video Vigilância
 	if (is_page_template('pagina-videovigilancia.php')) {
 		wp_enqueue_style('multimac-videovigilancia-css', get_template_directory_uri() . '/assets/css/videovigilancia.css', array('multimac-main-style'), $theme_version);
-		
 	}
 
 	// 22. Recursos específicos da página Unibind
 	if (is_page_template('pagina-unibind.php')) {
 		wp_enqueue_style('multimac-unibind-css', get_template_directory_uri() . '/assets/css/unibind.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 23. Recursos específicos da página Consultadoria
 	if (is_page_template('pagina-consultadoria.php')) {
 		wp_enqueue_style('multimac-consultadoria-css', get_template_directory_uri() . '/assets/css/consultadoria.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 24. Recursos específicos da página Soluções de Documentais
 	if (is_page_template('pagina-solucoesdocumentais.php')) {
 		wp_enqueue_style('multimac-solucoesdocumentais-css', get_template_directory_uri() . '/assets/css/solucoesdocumentais.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 25. Recursos específicos da página Cibersegurança
 	if (is_page_template('pagina-ciberseguranca.php')) {
 		wp_enqueue_style('multimac-ciberseguranca-css', get_template_directory_uri() . '/assets/css/ciberseguranca.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 25. Recursos específicos da página Sobre Nós
 	if (is_page_template('pagina-sobre.php')) {
 		wp_enqueue_style('multimac-sobre-css', get_template_directory_uri() . '/assets/css/sobre.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// 26. Recursos específicos da página Rotulagem
 	if (is_page_template('pagina-rotulagem.php')) {
 		wp_enqueue_style('multimac-rotulagem-css', get_template_directory_uri() . '/assets/css/rotulagem.css', array('multimac-main-style'), $theme_version);
-		
 	}
 	// CSS do formulário — carregado globalmente
-wp_enqueue_style(
-  'formulario-multimac-css',
-  get_template_directory_uri() . '/assets/css/formulario.css',
-  array(),
-  $theme_version
-);
+	wp_enqueue_style(
+		'formulario-multimac-css',
+		get_template_directory_uri() . '/assets/css/formulario.css',
+		array(),
+		$theme_version
+	);
 }
 add_action('wp_enqueue_scripts', 'multimac_enqueue_assets', 15);
