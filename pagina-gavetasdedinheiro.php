@@ -14,8 +14,8 @@ get_header();
       <h1>Gavetas inteligentes de dinheiro: Segurança e eficiência para o seu negócio</h1>
       <p>Automatize a gestão de numerário no ponto de venda, elimine erros e desvios, e concentre-se no que realmente importa: os seus clientes.</p>
       <div class="hero-v2-buttons">
-        <a href="#" class="btn btn-primary-gavetas">Solicite um Orçamento</a>
-        <a href="#" class="btn btn-secondary-gavetas">Fale com um especialista</a>
+        <a href="#formulariogavetas" class="btn btn-primary-gavetas">Solicite um Orçamento</a>
+        <a href="#formulariogavetas" class="btn btn-secondary-gavetas">Fale com um especialista</a>
       </div>
     </div>
   </div>
@@ -91,7 +91,7 @@ get_header();
         </div>
       </div>
       <div class="benefit-card only-button">
-        <a href="#" class="cta-big-btn">
+        <a href="#formulariogavetas" class="cta-big-btn">
   <svg class="cta-arrow" width="38" height="38" viewBox="0 0 38 38">
     <line x1="25" y1="13" x2="13" y2="25" stroke="#191919" stroke-width="2"/>
     <polyline points="13,13 25,13 25,25" fill="none" stroke="#191919" stroke-width="2"/>
@@ -163,6 +163,7 @@ get_header();
 </section>
   
  <!-- Contact Form Section -->
+  <section id="formulariogavetas">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça já o seu orçamento e diga adeus aos erros de caixa',
@@ -199,7 +200,7 @@ get_header();
     </div>
   </div>
   <div class="modernize-btn-wrapper">
-    <a href="#" class="btn btn-primary-gavetas">Peça um Orçamento</a>
+    <a href="#formulariogavetas" class="btn btn-primary-gavetas">Peça um Orçamento</a>
   </div>
 
   

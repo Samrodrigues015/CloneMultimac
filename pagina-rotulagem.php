@@ -27,8 +27,8 @@
                      <h1>Soluções de Rotulagem Epson powered by Multimac</h1>
                      <p>Desde pequenas produções a ambientes industriais de alta exigência, oferecemos soluções completas de impressão de etiquetas, com tecnologia Epson e integração total nos seus processos logísticos e produtivos.</p>
                      <div class="hero-buttons">
-                         <button class="hero-cta-primary">Solicite um Orçamento</button>
-                         <button class="hero-cta-secondary">Fale com um especialista</button>
+                         <a href="#formulariorotulagem" class="hero-cta-primary">Solicite um Orçamento</a>
+                         <a href="#formulariorotulagem" class="hero-cta-secondary">Fale com um especialista</a>
                      </div>
                  </div>
              </div>
@@ -292,6 +292,7 @@
      </section>
 
      <!-- Secção Formulario -->
+      <section id="formulariorotulagem">
      <?php
         get_template_part('template-parts/card-formulario', null, array(
             'titulo' => 'Peça já o seu orçamento personalizado',

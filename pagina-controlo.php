@@ -14,8 +14,8 @@ get_header();
                     <p>Automatiza e otimiza a gestão de entradas, saídas e horários com soluções tecnológicas avançadas.
                         Mais controlo, menos preocupações.</p>
                     <div class="hero-buttons">
-                        <button class="hero-cta-primary">Peça um Orçamento</button>
-                        <button class="hero-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formulariocontrolo" class="hero-cta-primary">Peça um Orçamento</a>
+                        <a href="#formulariocontrolo" class="hero-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
                 <div class="hero-image-controlo">
@@ -136,7 +136,7 @@ get_header();
 
                 <!-- Cartão do Call to Action -->
                 <div class="cta-card">
-                    <a href="#" class="cta-button">
+                    <a href="#formulariocontrolo" class="cta-button">
                         <span>Solicite o Seu Orçamento</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
                             <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465"
@@ -288,6 +288,7 @@ get_header();
     </section>
 
     <!-- Contact Form Section -->
+     <section id="formulariocontrolo">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça Já o seu orçamento personalizado',
@@ -312,8 +313,8 @@ get_header();
                         segurança máxima, eficiência operacional e tranquilidade no dia a dia. A tecnologia que protege
                         e organiza o seu negócio começa aqui.</p>
                     <div class="final-cta-buttons">
-                        <button class="final-cta-primary">Peça um Orçamento</button>
-                        <button class="final-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formulariocontrolo" class="final-cta-primary">Peça um Orçamento</a>
+                        <a href="#formulariocontrolo" class="final-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
             </div>

@@ -22,9 +22,7 @@ get_header();
         </div>
 
         <div class="hero-quote-button">
-          <button class="quote-btn">
-            Solicite um<br />Orçamento
-          </button>
+          <a href="#formularioconsultoria" class="quote-btn">Solicite um Orçamento</a>
         </div>
       </div>
     </div>
@@ -45,13 +43,13 @@ get_header();
         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-consultadoria/image1.png" alt="XOPVISION Digital Signage em shopping center" class="main-image">
       </div>
 
-      <button class="cta-button">
+      <a href="#formularioconsultoria" class="cta-button">
         Solicite um Orçamento
-      </button>
+      </a>
 
-      <button class="secondary-text">
+      <a href="#formularioconsultoria" class="secondary-text">
         Fale com um especialista
-      </button>
+      </a>
     </div>
   </div>
 
@@ -173,7 +171,7 @@ get_header();
 
                 <!-- Cartão do Call to Action -->
                 <div class="cta-card">
-                    <a href="#" class="cta-button-why">
+                    <a href="#formularioconsultoria" class="cta-button-why">
                         <span>Solicite o Seu Orçamento</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
                             <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465"
@@ -313,6 +311,7 @@ get_header();
   </section>
  
  <!-- Contact Form Section -->
+  <section id="formularioconsultoria">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça já a sua consultadoria personalizada',
@@ -394,8 +393,8 @@ get_header();
           <h2>Transforme o seu negócio com a consultadoria da Multimac</h2>
           <p>Identificamos os desafios do seu negócio e entregamos soluções que geram resultados. O próximo passo rumo ao crescimento sustentável começa connosco.</p>
           <div class="final-cta-buttons">
-            <button class="final-cta-primary">Solicitar Proposta</button>
-            <button class="final-cta-secondary">Fale com um Especialista</button>
+            <a href="#formularioconsultoria" class="final-cta-primary">Solicitar Proposta</a>
+            <a href="#formularioconsultoria" class="final-cta-secondary">Fale com um Especialista</a>
           </div>
         </div>
       </div>

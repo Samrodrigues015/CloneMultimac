@@ -35,9 +35,9 @@ get_header();
                 <div class="highlight-text">
                     <p>Juntos, impulsionamos a eficiência e a produtividade do seu negócio. Descubra como a parceria Sharp + Multimac está a liderar a transformação digital no setor empresarial.</p>
                 </div>
-                <button class="highlight-button">
+                <a href="pagina-solucoes" class="highlight-button">
                     Explorar Soluções Sharp com a Multimac
-                </button>
+                </a>
             </div>
         </div>
     </section>
@@ -139,7 +139,7 @@ get_header();
     </a>
 </div>
 
-<a href="/solucoes-sharp" class="solutions-button-link">
+<a href="pagina-solucoes" class="solutions-button-link">
     <button class="solutions-button">
         Explore as Soluções Sharp Disponíveis!
     </button>

@@ -21,9 +21,9 @@ get_header();
         </div>
 
         <div class="hero-quote-button">
-          <button class="quote-btn">
+          <a href="#formulariodocumentais" class="quote-btn">
             Solicite um<br />Orçamento
-          </button>
+          </a>
         </div>
       </div>
     </div>
@@ -43,13 +43,13 @@ get_header();
         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-documentais/image1.png" alt="Main Image Soluçoes Documentais" class="main-image">
       </div>
 
-      <button class="cta-button-mobile">
+      <a href="#formulariodocumentais" class="cta-button-mobile">
         Solicite um Orçamento
-      </button>
+      </a>
 
-      <button class="secondary-text">
+      <a href="#formulariodocumentais" class="secondary-text">
         Fale com um especialista
-      </button>
+      </a>
     </div>
   </div>
 
@@ -112,7 +112,7 @@ get_header();
           </div>
 
           <div class="cta-button">
-            <a href="#" class="btn-orange">Solicite o Seu Orçamento</a>
+            <a href="#formulariodocumentais" class="btn-orange">Solicite o Seu Orçamento</a>
           </div>
         </div>
       </div>
@@ -302,6 +302,7 @@ get_header();
     </div>
   </section>
 <!-- Formulario Section -->
+ <section id="formulariodocumentais">
 <?php
 get_template_part('template-parts/card-formulario', null, array(
   'titulo' => 'Peça já o seu orçamento e otimize a gestão documental do seu negócio',
@@ -324,8 +325,8 @@ get_template_part('template-parts/card-formulario', null, array(
           <h2>Pronto para modernizar a gestão documental do seu negócio?</h2>
           <p>Reduza custos, otimize processos e aumente a segurança dos seus documentos com as Soluções Documentais da Multimac. Entre em contacto e transforme o seu ambiente de trabalho hoje mesmo!</p>
           <div class="final-cta-buttons">
-            <button class="final-cta-primary">Peça um Orçamento</button>
-            <button class="final-cta-secondary">Fale com um Especialista</button>
+            <a href="#formulariodocumentais" class="final-cta-primary">Peça um Orçamento</a>
+            <a href="#formulariodocumentais" class="final-cta-secondary">Fale com um Especialista</a>
           </div>
         </div>
       </div>

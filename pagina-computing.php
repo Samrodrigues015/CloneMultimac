@@ -17,8 +17,8 @@ get_header();
               <h1>TI & Computing: equipamentos que transformam negócios e educação</h1>
               <p class="hero-description">A infraestrutura tecnológica certa é o alicerce para a produtividade e inovação. Os nossos laptops e soluções de TI foram criados para otimizar o seu negócio e capacitar o futuro da educação.</p>
               <div class="hero-cta">
-                  <a href="#contact-form" class="hero-cta-primary">Solicite um Orçamento</a>
-                  <a href="tel:+351218161360" class="hero-cta-secondary">Fale com um especialista</a>
+                  <a href="#formulariocomputing" class="hero-cta-primary">Solicite um Orçamento</a>
+                  <a href="#formulariocomputing" class="hero-cta-secondary">Fale com um especialista</a>
               </div>
           </div>
       </div>
@@ -264,6 +264,7 @@ get_header();
   </section>
 
    <!-- Contact Form Section -->
+    <section id="formulariocomputing">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça Já o Seu Orçamento e Modernize o Seu Negócio',

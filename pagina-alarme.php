@@ -25,8 +25,12 @@ get_header();
                     <p class="hero-description">Soluções avançadas de segurança para residências e empresas. Deteção de
                         intrusão em tempo real, tecnologia confiável e proteção 24 horas por dia.</p>
                     <div class="hero-cta">
-                        <button class="hero-cta-primary">Peça um Orçamento</button>
-                        <button class="hero-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formularioalarme" class="link-flutuante">
+                            <button class="hero-cta-primary">Peça um Orçamento</button>
+                        </a>
+                        <a href="#formularioalarme" class="link-flutuante">
+                            <button class="hero-cta-secondary">Fale com um Especialista</button>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -123,7 +127,7 @@ get_header();
 
                 <!-- Cartão do Call to Action -->
                 <div class="cta-card">
-                    <a href="#" class="cta-button">
+                    <a href="#formularioalarme" class="cta-button">
                         <span>Solicite o Seu Orçamento</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
                             <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465"
@@ -288,6 +292,7 @@ get_header();
         </div>
     </section>
      <!-- Formulario -->
+      <section id="formularioalarme">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça já o seu orçamento e garanta a sua segurança',
@@ -314,8 +319,8 @@ get_header();
                         em contacto connosco e descubra como podemos ajudá-lo a manter a sua casa ou empresa segura 24
                         horas por dia.</p>
                     <div class="final-cta-buttons">
-                        <button class="final-cta-primary">Peça um Orçamento</button>
-                        <button class="final-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formularioalarme" class="final-cta-primary">Peça um Orçamento</a>
+                        <a href="#formularioalarme" class="final-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
             </div>

@@ -19,7 +19,8 @@ get_header();
             <p>Transforme qualquer ecrã numa ferramenta poderosa de divulgação de conteúdos.</p>
             <p>Simples, intuitivo e totalmente gerido na Cloud.</p>
         </div>
-        <div class="floating-container-two">
+        <a href="#formularioservico" class="link-flutuante">
+            <div class="floating-container-two">
             <span>Solicite um Orçamento</span>
         </div>
     </div>
@@ -38,13 +39,13 @@ get_header();
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/backgroundmobile.png" alt="XOPVISION Digital Signage em shopping center" class="main-image">
             </div>
 
-            <button class="cta-button">
+            <a href="#formularioservico" class="cta-button">
                 Solicite um Orçamento
-            </button>
+            </a>
 
-            <button class="secondary-text">
+            <a href="#formularioservico" class="secondary-text">
                 Fale com um especialista
-            </button>
+            </a>
         </div>
     </div>
 
@@ -108,9 +109,9 @@ get_header();
             <!-- Card 6 -->
             <div class="cta-card">
                 <h3>Solicite o Seu Orçamento</h3>
-                <button class="button-primary">
+                <a href="#formularioservico" class="button-primary">
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/vector-seta.png" alt="vector-seta">
-                </button>
+                </a>
             </div>
 
         </div>
@@ -272,6 +273,7 @@ get_header();
         <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
     </div>
 
+    <section id="formularioservico">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça já o seu orçamento personalizado',

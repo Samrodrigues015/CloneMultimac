@@ -14,8 +14,8 @@ get_header();
             Transforme os seus relatórios, apresentações e documentos em peças profissionais e impactantes. Soluções Unibind para encadernação e personalização que valorizam o seu trabalho.
           </p>
           <div class="hero-cta">
-            <a href="#" class="hero-cta-primary">Peça um Orçamento</a>
-            <a href="#" class="hero-cta-secondary">Fale com um Especialista</a>
+            <a href="#formulariounibind" class="hero-cta-primary">Peça um Orçamento</a>
+            <a href="#formulariounibind" class="hero-cta-secondary">Fale com um Especialista</a>
           </div>
         </div>
         <div class="unibind-image-wrapper">
@@ -105,7 +105,7 @@ get_header();
 
         <!-- Cartão do Call to Action -->
         <div class="cta-card">
-          <a href="#" class="cta-button">
+          <a href="#formulariounibind" class="cta-button">
             <span>Solicite o Seu Orçamento</span>
             <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
               <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465" stroke="#1C1C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -236,6 +236,7 @@ get_header();
   </section>
 
   <!-- Formulario -->
+   <section id="formulariounibind">
   <?php
   get_template_part('template-parts/card-formulario', null, array(
     'titulo' => 'Peça já o seu orçamento e dê vida aos seus documentos',
@@ -259,8 +260,8 @@ get_header();
           <h2>Pronto para elevar a apresentação dos seus documentos?</h2>
           <p>Com as soluções Unibind da Multimac, pode transformar documentos comuns em materiais profissionais e impressionantes. Entre em contacto e descubra como podemos ajudá-lo a alcançar resultados impactantes.</p>
           <div class="final-cta-buttons">
-            <button class="final-cta-primary">Peça um Orçamento</button>
-            <button class="final-cta-secondary">Fale com um Especialista</button>
+            <a href="#formulariounibind" class="final-cta-primary">Peça um Orçamento</a>
+            <a href="#formulariounibind" class="final-cta-secondary">Fale com um Especialista</a>
           </div>
         </div>
       </div>

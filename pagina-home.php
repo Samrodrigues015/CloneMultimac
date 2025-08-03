@@ -4,52 +4,53 @@ get_header();
 ?>
 
 <main>
-    <!-- SEÇÃO HERO -->
-    <section class="hero-section">
-      <div class="home-main-container">
-        <div class="hero-content">
-          <h1>
-            Inovação em soluções tecnológicas para o sucesso do seu negócio
-          </h1>
-          <p>
-            Há mais de 45 anos a transformar empresas com produtos inovadores
-            e soluções personalizadas que aumentam a eficiência e maximizam a
-            produtividade.
-          </p>
-          <div class="hero-button-container">
-            <button class="main-button-styles primary-button">
-              Veja nossas soluções
-            </button>
-            <button class="main-button-styles secondary-button">
-              Fale com um especialista
-            </button>
-          </div>
-        </div>
-        <div class="hero-image">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/img1.png" alt="Soluções tecnológicas para empresas" />
-          <div class="floating-container">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/img2.png" alt="Soluções tecnológicas para empresas" />
-          </div>
+  <!-- SEÇÃO HERO -->
+  <section class="hero-section">
+    <div class="home-main-container">
+      <div class="hero-content">
+        <h1>
+          Inovação em soluções tecnológicas para o sucesso do seu negócio
+        </h1>
+        <p>
+          Há mais de 45 anos a transformar empresas com produtos inovadores
+          e soluções personalizadas que aumentam a eficiência e maximizam a
+          produtividade.
+        </p>
+        <div class="hero-button-container">
+          <a href="servico" class="main-button-styles primary-button">
+            Veja nossas soluções
+          </a>
+          <a href="<?php echo site_url('/produtos/#formularioprodutos'); ?>" class="main-button-styles secondary-button">
+            Fale com um especialista
+          </a>
+
         </div>
       </div>
+      <div class="hero-image">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/img1.png" alt="Soluções tecnológicas para empresas" />
+        <div class="floating-container">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/img2.png" alt="Soluções tecnológicas para empresas" />
+        </div>
+      </div>
+    </div>
     <!-- carrossel empresas -->
-<div class="carrossel-wrapper">
-  <div class="carrossel-container">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/inovinter.png" alt="inovinter" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/galp.png" alt="galp" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Natura.png" alt="natura" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Legrand.png" alt="legrandlogo" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Colegio_Prancheta.png" alt="prancheta" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/InterContinental-logo.png" alt="intercontinental" />
-    <!-- duplicar imagens para efeito infinito -->
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/inovinter.png" alt="inovinter" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/galp.png" alt="galp" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Natura.png" alt="natura" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Legrand.png" alt="legrandlogo" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Colegio_Prancheta.png" alt="prancheta" />
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/InterContinental-logo.png" alt="intercontinental" />
-  </div>
-</div>
+    <div class="carrossel-wrapper">
+      <div class="carrossel-container">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/inovinter.png" alt="inovinter" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/galp.png" alt="galp" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Natura.png" alt="natura" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Legrand.png" alt="legrandlogo" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Colegio_Prancheta.png" alt="prancheta" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/InterContinental-logo.png" alt="intercontinental" />
+        <!-- duplicar imagens para efeito infinito -->
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/inovinter.png" alt="inovinter" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/galp.png" alt="galp" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Natura.png" alt="natura" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Legrand.png" alt="legrandlogo" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/Colegio_Prancheta.png" alt="prancheta" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/InterContinental-logo.png" alt="intercontinental" />
+      </div>
+    </div>
 
 
     <!-- SEÇÃO DE PRODUTOS -->
@@ -65,7 +66,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Soluções Visuais (Digital Signage)</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="solucoes" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
 
@@ -76,7 +77,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Impressoras e Multifunções</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="parceriassharp" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
 
@@ -87,7 +88,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>P.O.S e Sistemas de Controlo</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="software" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
 
@@ -98,7 +99,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Gaveta Inteligente de Dinheiro</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="gavetasdedinheiro" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
             <!-- Card 5 -->
@@ -108,7 +109,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Energias Renováveis</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="paineis" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
             <!-- Card 6 -->
@@ -118,7 +119,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Videovigilância</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="videovigilancia" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
             <!-- Card 7 -->
@@ -128,7 +129,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Controlo de acessos</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="controlo" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
             <!-- Card 8 -->
@@ -138,7 +139,7 @@ get_header();
               </div>
               <div class="product-info">
                 <h3>Encadernação e Personalização</h3>
-                <span class="product-tag"><i class="fa-solid fa-arrow-right"></i></span>
+                <a href="unibind" class="product-tag"><i class="fa-solid fa-arrow-right"></i></a>
               </div>
             </div>
           </div>
@@ -189,8 +190,8 @@ get_header();
               Eleve a comunicação visual da sua marca, capte a atenção do
               público e impulsione o seu negócio.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+              <a href="solucoes">Descubra mais </a><i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -204,8 +205,8 @@ get_header();
               Melhore a experiência dos seus clientes com sistemas avançados
               de gestão de filas.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+              <a href="gestao">Descubra mais</a> <i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -218,8 +219,8 @@ get_header();
               Eleve a comunicação visual da sua marca, capte a atenção do
               público e impulsione o seu negócio.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+              <a href="bilhetica">Descubra mais</a> <i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -232,8 +233,8 @@ get_header();
               Melhore a experiência dos seus clientes com sistemas avançados
               de gestão de filas.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+              <a href="solucoesdocumentais">Descubra mais</a> <i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -246,8 +247,8 @@ get_header();
               Eleve a comunicação visual da sua marca, capte a atenção do
               público e impulsione o seu negócio.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+              <a href="design">Descubra mais </a><i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -260,8 +261,8 @@ get_header();
               Melhore a experiência dos seus clientes com sistemas avançados
               de gestão de filas.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+             <a href="consultoria"> Descubra mais </a><i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -274,8 +275,8 @@ get_header();
               Eleve a comunicação visual da sua marca, capte a atenção do
               público e impulsione o seu negócio.
             </p>
-            <button href="#" class="discover-button">
-              Descubra mais <i class="fa-solid fa-arrow-right"></i>
+            <button class="discover-button">
+              <a href="ciberseguranca">Descubra mais</a> <i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -309,9 +310,9 @@ get_header();
               combinando performance, durabilidade e segurança.
             </p>
           </div>
-          <div class="item-icon">
+          <a href="computing" class="item-icon">
             <i class="fa-solid fa-circle-arrow-right"></i>
-          </div>
+          </a>
         </div>
         <!-- Item 2 -->
         <div class="transform-item">
@@ -322,9 +323,9 @@ get_header();
               garantindo a máxima segurança.
             </p>
           </div>
-          <div class="item-icon">
+          <a href="videovigilancia" class="item-icon">
             <i class="fa-solid fa-circle-arrow-right"></i>
-          </div>
+          </a>
         </div>
 
         <!-- Item 3  -->
@@ -337,9 +338,9 @@ get_header();
               corporativa.
           </div>
           </p>
-          <div class="item-icon">
+          <a href="unibind" class="item-icon">
             <i class="fa-solid fa-circle-arrow-right"></i>
-          </div>
+          </a>
         </div>
 
         <!-- Item 4 -->
@@ -352,34 +353,34 @@ get_header();
               segurança.
           </div>
           </p>
-          <div class="item-icon">
+          <a href="videovigilancia" class="item-icon">
             <i class="fa-solid fa-circle-arrow-right"></i>
-          </div>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- SEÇÃO DE PARCEIROS -->
     <section class="home-main-container">
-      
-        <div class="hero-content">
-          <div class="partners-bg">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/edificio.png" alt="Edifício corporativo" />
-          </div>
+
+      <div class="hero-content">
+        <div class="partners-bg">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/edificio.png" alt="Edifício corporativo" />
         </div>
-        <div class="partners-logos">
-          <h2>
-            Trabalhamos com os melhores para oferecer o melhor
-          </h2>
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/sharp.png" alt="Sharp" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/lexmark.png" alt="Lexmark" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/docvault.png" alt="Docvault" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/philips.png" alt="Philips" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/samsung.png" alt="Samsung" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/traulux.png" alt="Traulux" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/xopvision.png" alt="Xopvision" />
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/dell.png" alt="Dell" />
-        
+      </div>
+      <div class="partners-logos">
+        <h2>
+          Trabalhamos com os melhores para oferecer o melhor
+        </h2>
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/sharp.png" alt="Sharp" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/lexmark.png" alt="Lexmark" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/docvault.png" alt="Docvault" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/philips.png" alt="Philips" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/samsung.png" alt="Samsung" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/traulux.png" alt="Traulux" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/xopvision.png" alt="Xopvision" />
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/dell.png" alt="Dell" />
+
       </div>
     </section>
 
@@ -475,12 +476,12 @@ get_header();
 
         <!-- Botão Ver mais -->
         <div class="news-button">
-          <button href="#" class="primary-button main-button-styles">
+          <a href="noticias" class="primary-button main-button-styles">
             Veja mais em notícias
-          </button>
+          </a>
         </div>
       </div>
     </section>
-  </main>
+</main>
 
 <?php get_footer(); ?>

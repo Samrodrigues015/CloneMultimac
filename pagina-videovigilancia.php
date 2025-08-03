@@ -23,8 +23,8 @@ get_header();
                     <h1>Videovigilância Multimac: Tecnologia de ponta para proteger o que importa</h1>
                     <p>Soluções de segurança eletrónica inovadoras para empresas, instituições e residências. Controle, monitore e proteja com sistemas avançados de videovigilância.</p>
                     <div class="hero-buttons">
-                        <button class="hero-cta-primary">Peça um Orçamento</button>
-                        <button class="hero-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formulariovideovigilancia" class="hero-cta-primary">Peça um Orçamento</a>
+                        <a href="#formulariovideovigilancia" class="hero-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
             </div>
@@ -255,6 +255,7 @@ get_header();
     </section>
     
     <!-- Contact Form Section -->
+     <section id="formulariovideovigilancia">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça já o seu orçamento e diga adeus aos erros de caixa',
@@ -274,8 +275,8 @@ get_header();
                     <h2>Pronto para Garantir a Segurança do Seu Espaço?</h2>
                     <p>Não arrisque a segurança do seu negócio, residência ou instituição. As soluções de videovigilância da Multimac são a resposta certa para monitorizar, proteger e prevenir com tecnologia de ponta.</p>
                     <div class="final-cta-buttons-video">
-                        <button class="final-cta-primary-video">Peça um Orçamento</button>
-                        <button class="final-cta-secondary-video">Fale com um Especialista</button>
+                        <a href="#formulariovideovigilancia" class="final-cta-primary-video">Peça um Orçamento</a>
+                        <a href="#formulariovideovigilancia" class="final-cta-secondary-video">Fale com um Especialista</a>
                     </div>
                 </div>
                 <div class="final-cta-image-video">

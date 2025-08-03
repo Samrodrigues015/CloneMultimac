@@ -11,7 +11,7 @@ get_header();
       <div class="hero-square hero-square--tl"></div>
       <div class="hero-square hero-square--br"></div>
       <div class="hero-overlay">
-        + <button type="button" class="hero-badge">Solicite um Orçamento</button>
+         <a href="#orcamento" class="hero-badge">Solicite um Orçamento</a>
 
         <div class="hero-text">
           <h1>Evita Perdas e Paragens<br>
@@ -41,13 +41,13 @@ get_header();
         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-ciberseguranca/cyber-hero-image.png" alt="Cybersecurity" class="main-image">
       </div>
 
-      <button class="cta-button-mobile">
+      <a href="#orcamento" class="cta-button-mobile">
         Solicite um Orçamento
-      </button>
+      </a>
 
-      <button class="secondary-text">
+      <a href="#orcamento" class="secondary-text">
         Fale com um especialista
-      </button>
+      </a>
     </div>
   </div>
 
@@ -392,6 +392,7 @@ get_header();
   </section>
 
    <!-- Contact Form Section -->
+    <section= id="orcamento">
    <?php
 get_template_part('template-parts/card-formulario', null, array(
   'titulo' => 'Peça já o teu diagnóstico de segurança',
@@ -412,8 +413,8 @@ get_template_part('template-parts/card-formulario', null, array(
           <h2>Protege o futuro da tua empresa com a Multimac</h2>
           <p>Com as soluções de cibersegurança da Multimac, com tecnologia Check Point, podes operar com confiança, sabendo que os teus dados e sistemas estão protegidos.</p>
           <div class="protect-future-buttons">
-            <button class="btn-primary">Solicitar Diagnóstico</button>
-            <button class="btn-secondary">Fale com um Especialista</button>
+            <a href="#orcamento" class="btn-primary">Solicitar Diagnóstico</a>
+            <a href="#orcamento" class="btn-secondary">Fale com um Especialista</a>
           </div>
         </div>
         <div class="protect-future-image">

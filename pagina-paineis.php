@@ -12,8 +12,8 @@ get_header();
                     <h1>Painéis Solares Multimac: Energia limpa, sustentável e económica para a sua casa ou empresa</h1>
                     <p class="hero-description">Produza a sua própria energia, reduza custos e contribua para um futuro mais sustentável com as nossas soluções de energias renováveis.</p>
                     <div class="hero-cta">
-                        <button class="hero-cta-primary">Peça um Orçamento</button>
-                        <button class="hero-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formulariopaineis" class="hero-cta-primary">Peça um Orçamento</a>
+                        <a href="#formulariopaineis" class="hero-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
                 <div class="solar-hero-right">
@@ -102,7 +102,7 @@ get_header();
 
                 <!-- Cartão do Call to Action -->
                 <div class="cta-card">
-                    <a href="#" class="cta-button">
+                    <a href="#formulariopaineis" class="cta-button">
                         <span>Solicite o Seu Orçamento</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
                             <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465" stroke="#1C1C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -232,6 +232,7 @@ get_header();
     </section>
 
    <!-- Contact Form Section -->
+    <section id="formulariopaineis">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça Já o Seu Orçamento e Transforme a Sua Energia',
@@ -253,8 +254,8 @@ get_header();
                     <h2>Pronto para reduzir custos e proteger o futuro?</h2>
                     <p>Produza a sua própria energia, poupe dinheiro e ajude a construir um mundo mais sustentável com as soluções solares da Multimac. O futuro da energia é agora.</p>
                     <div class="final-cta-buttons">
-                        <button class="final-cta-primary">Peça um Orçamento</button>
-                        <button class="final-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formulariopaineis" class="final-cta-primary">Peça um Orçamento</a>
+                        <a href="#formulariopaineis" class="final-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
             </div>

@@ -20,8 +20,8 @@
                  <p>Com tecnologia de ponta, segurança avançada e funcionalidades integradas, as nossas soluções
                      redefinem a forma como a sua empresa imprime, digitaliza e organiza documentos.</p>
                  <div class="hero-buttons">
-                     <a href="#" class="btn btn-primary">Solicite um Orçamento</a>
-                     <a href="#" class="btn btn-secondary">Fale com um especialista</a>
+                     <a href="#formularioprodutos" class="btn btn-primary">Solicite um Orçamento</a>
+                     <a href="#formularioprodutos" class="btn btn-secondary">Fale com um especialista</a>
                  </div>
              </div>
 
@@ -381,7 +381,7 @@
                          class="productivity-photo">
                      <div class="cta-overlay">
                          <h3>Dê o próximo passo agora.</h3>
-                         <a href="#" class="cta-link">
+                         <a href="#formularioprodutos" class="cta-link">
                              Solicite um Orçamento
                              <!-- Ícone como imagem para não usar SVG inline -->
                              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 8v8'%3E%3C/path%3E%3Cpath d='m8 12 4 4 4-4'%3E%3C/path%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3C/svg%3E"
@@ -393,6 +393,7 @@
          </div>
      </section>
      <!-- Secção Formulario -->
+      <section id="formularioprodutos">
      <?php
         get_template_part('template-parts/card-formulario', null, array(
             'titulo' => 'Peça já o seu orçamento personalizado',

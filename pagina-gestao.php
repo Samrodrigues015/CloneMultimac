@@ -20,6 +20,7 @@ get_header();
             <div class="floating-container">
                 <p>Transforme a experiência dos seus clientes com soluções de gestão de filas de espera e atendimento inteligentes, adaptadas às necessidades do seu negócio.</p>
             </div>
+            <a href="#formulariogestao" class="link-flutuante">
             <div class="floating-container-two">
                 <span>Solicite um Orçamento</span>
             </div>
@@ -39,13 +40,13 @@ get_header();
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-gestao-atendimento/gestao1.png" alt="mobile gestao" class="main-image">
                 </div>
 
-                <button class="cta-button-mobile">
+                <a href="#formulariogestao" class="cta-button-mobile">
                     Solicite um Orçamento
-                </button>
+                </a>
 
-                <button class="secondary-text">
+                <a href="#formulariogestao" class="secondary-text">
                     Fale com um especialista
-                </button>
+                </a>
             </div>
         </div>
 
@@ -89,7 +90,7 @@ get_header();
 
                     <!-- Botão como último item na grid -->
                     <div class="button-wrapper">
-                        <a href="#" class="cta-button">Solicite o Seu Orçamento </a>
+                        <a href="#formulariogestao" class="cta-button">Solicite o Seu Orçamento </a>
                     </div>
                 </div>
             </div>
@@ -247,6 +248,7 @@ get_header();
         </section>
 
         <!-- Formulario -->
+        <section id="formulariogestao">
         <?php
         get_template_part('template-parts/card-formulario', null, array(
             'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
@@ -266,8 +268,8 @@ get_header();
                         <h2>Pronto para modernizar o atendimento do seu negócio?</h2>
                         <p>Solicite a avaliação dos nossos especialistas e descubra como podemos ajudar a transformar a experiência de atendimento da sua empresa.</p>
                         <div class="final-cta-buttons">
-                            <a href="#" class="btn-primary">Peça um Orçamento</a>
-                            <a href="#" class="btn-secondary">Fale com um Especialista</a>
+                            <a href="#formulariogestao" class="btn-primary">Peça um Orçamento</a>
+                            <a href="#formulariogestao" class="btn-secondary">Fale com um Especialista</a>
                         </div>
                     </div>
                     <div class="final-cta-image">

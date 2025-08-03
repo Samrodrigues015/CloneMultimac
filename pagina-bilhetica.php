@@ -18,9 +18,11 @@ get_header();
         <div class="floating-container">
             <p>Venda, organize e controle entradas de forma eficiente em qualquer canal, online ou físico. A solução completa para eventos, espetáculos, serviços e muito mais.</p>
         </div>
-        <div class="floating-container-two">
-            <span>Solicite um Orçamento</span>
-        </div>
+        <a href="#formulariobilhetica" class="link-flutuante">
+            <div class="floating-container-two">
+                <span>Solicite um Orçamento</span>
+            </div>
+        </a>
     </div>
 
     <div class="mobile-container">
@@ -37,13 +39,13 @@ get_header();
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/background-bilheteria.png" alt="XOPVISION Digital Signage em shopping center" class="main-image">
             </div>
 
-            <button class="cta-button">
+            <a href="#formulariobilhetica" class="cta-button">
                 Solicite um Orçamento
-            </button>
+            </a>
 
-            <button class="secondary-text">
+            <a href="#formulariobilhetica" class="secondary-text">
                 Fale com um especialista
-            </button>
+            </a>
         </div>
     </div>
 
@@ -123,7 +125,7 @@ get_header();
 
                 <!-- Cartão do Call to Action -->
                 <div class="cta-card-cards">
-                    <a href="#" class="cta-button-cards">
+                    <a href="#formulariobilhetica" class="cta-button-cards">
                         <span>Solicite o Seu Orçamento</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
                             <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465" stroke="#1C1C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -327,6 +329,7 @@ get_header();
 
 
  <!-- Formulario -->
+  <section id="formulariobilhetica">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
@@ -347,8 +350,8 @@ get_header();
                     <h2>Pronto para simplificar e otimizar as vendas de bilhetes?</h2>
                     <p>Com a Plataforma de Bilhética Multimac, pode modernizar a gestão de bilhetes, melhorar a experiência do cliente e centralizar todas as operações num único sistema. Fale connosco e comece já!</p>
                     <div class="final-cta-buttons">
-                        <a href="#" class="btn-primary">Peça um Orçamento</a>
-                        <a href="#" class="btn-secondary">Fale com um Especialista</a>
+                        <a href="#formulariobilhetica" class="btn-primary">Peça um Orçamento</a>
+                        <a href="#formulariobilhetica" class="btn-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
                 <div class="final-cta-image">

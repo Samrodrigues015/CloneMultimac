@@ -19,6 +19,7 @@ get_header();
             <div class="floating-container">
                 <p>Transforme a imagem do seu negócio com soluções criativas e funcionais que comunicam a essência da sua marca em todos os dispositivos e plataformas.</p>
             </div>
+            <a href="#formulariodesign" class="link-flutuante">
             <div class="floating-container-two">
                 <span>Solicite um Orçamento</span>
             </div>
@@ -258,6 +259,7 @@ get_header();
     </div>
 
    <!-- Contact Form Section -->
+    <section id="formulariodesign">
     <?php
     get_template_part('template-parts/card-formulario', null, array(
         'titulo' => 'Dê um novo rosto ao seu negócio. Peça já o seu orçamento',
@@ -279,12 +281,12 @@ get_header();
       Com a Multimac, a criatividade e a estratégia andam de mãos dadas para criar soluções de design que impulsionam a sua marca e encantam os seus clientes. Vamos trabalhar juntos?
     </p>
     <div class="action-buttons">
-      <button class="btn-style primary-btn">
+      <a href="#formulariodesign" class="btn-style primary-btn">
         Peça um Orçamento
-      </button>
-      <button class="btn-style secondary-btn">
+      </a>
+      <a href="#formulariodesign" class="btn-style secondary-btn">
         Fale com um especialista
-      </button>
+      </a>
     </div>
   </div>
   <div class="visual-content">

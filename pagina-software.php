@@ -12,8 +12,8 @@ get_header();
                     <h1>POS - Software de Faturação Multimac: Eficiência, simplicidade e rentabilidade ao alcance do seu negócio</h1>
                     <p>Transforme o seu ponto de venda com soluções integradas e intuitivas. Simplifique operações, automatize processos e concentre-se no que realmente importa: os seus clientes.</p>
                     <div class="hero-buttons">
-                        <button class="hero-cta-primary">Peça um Orçamento</button>
-                        <button class="hero-cta-secondary">Fale com um Especialista</button>
+                        <a href="#formulariosoftware" class="hero-cta-primary">Peça um Orçamento</a>
+                        <a href="#formulariosoftware" class="hero-cta-secondary">Fale com um Especialista</a>
                     </div>
                 </div>
                 <div class="hero-image-software">
@@ -110,7 +110,7 @@ get_header();
 
                 <!-- Cartão do Call to Action -->
                 <div class="cta-card">
-                    <a href="#" class="cta-button">
+                    <a href="#formulariosoftware" class="cta-button">
                         <span>Solicite o Seu Orçamento</span>
                         <svg xmlns="http://www.w3.org/2000/svg" width="50" height="53" viewBox="0 0 50 53" fill="none">
                             <path d="M3.18356 1.29206L49 1.29199M49 1.29199L48.9999 51.292M49 1.29199L1 46.7465" stroke="#1C1C1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -243,7 +243,8 @@ get_header();
 
 
     <!-- Contact Form Section -->
-   <?php get_template_part('template-parts/card-formulario'); ?>
+    <section id="formulariosoftware">
+        <?php get_template_part('template-parts/card-formulario'); ?>
 
     <!-- Final CTA Section - Updated to match the image -->
     <section class="final-cta">

@@ -23,10 +23,10 @@ get_header();
                         desempenho e eficiência dos seus equipamentos e soluções.
                     </p>
                     <div class="hero-buttons">
-                        <button class="cta-button">Pedir Assistência Técnica</button>
-                        <button class="cta-button-secondary">
+                        <a href="#formulariosuporte" class="cta-button">Pedir Assistência Técnica</a>
+                        <a href="#recursos" class="cta-button-secondary">
                             Descarregar Drivers & Manuais
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -102,7 +102,7 @@ get_header();
                     <div class="service-divider"></div>
                 </div>
                 <div class="service-item cta-container">
-                    <a href="#" class="support-cta">
+                    <a href="#formulariosuporte" class="support-cta">
                         Solicite o Seu Suporte Técnico
                         <svg
                             width="24"
@@ -190,7 +190,7 @@ get_header();
     </section>
 
     <!-- Formulário para Assistência Técnica -->
-    <section>
+    <section id="formulariosuporte">>
         <div class="main-container">
             <div class="form-container">
                 <div class="form-header">
@@ -265,7 +265,7 @@ get_header();
     </section>
 
     <!-- Recursos -->
-    <section class="resources-section">
+    <section id="recursos" class="resources-section">
         <div class="container">
             <span class="section-tag">
                     <i class="fa-solid fa-circle"></i>
@@ -437,10 +437,10 @@ get_header();
                         especialistas para solucionar o problema.
                     </p>
                     <div class="cta-buttons">
-                        <button class="cta-button">Pedir Assistência Técnica</button>
-                        <button class="cta-button-secondary">
+                        <a href="#formulariosuporte" class="cta-button">Pedir Assistência Técnica</a>
+                        <a href="#recursos" class="cta-button-secondary">
                             Descarregar Drivers
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
