@@ -188,30 +188,15 @@
          </div>
      </section>
 
-     <!-- Testimonials Section -->
-    <section class="testimonial-section">
-        <div class="container">
-            <div>
-                <span class="section-tag">
-                    Testemunhos</span>
+     <?php
+        get_template_part('template-parts/testemunhos', null, array(
+            'show_title' => true,
+            'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+            'card_bg_color' => '#dc6339',
+        ));
 
-                <div class="testimonial-content">
-                    <div class="testimonial-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-produtos/testemunhos.png" alt="Cliente satisfeito">
-                    </div>
-                    <div class="testimonial-text">
-                        <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/aspas.svg" alt="icone-aspas"></div>
-                        <blockquote>
-                            “Desde que adotámos as impressoras Sharp, aumentámos a produtividade em 50%. A flexibilidade de integração com os nossos sistemas foi um ponto-chave para o nosso crescimento.”
-                        </blockquote>
-                        <cite>
-                            <strong>Luís Almeida</strong><br>
-                            Diretor de Operações de uma empresa de logística.
-                        </cite>
-                    </div>
-                </div>
-            </div>
-    </section>
+        ?>
+
      <!-- Advanced Features Section -->
      <section class="advanced-features">
          <div class="container">
@@ -393,90 +378,90 @@
          </div>
      </section>
      <!-- Secção Formulario -->
-      <section id="formularioprodutos">
-     <?php
-        get_template_part('template-parts/card-formulario', null, array(
-            'titulo' => 'Peça já o seu orçamento personalizado',
-            'texto1' => 'Quer saber como as impressoras e multifunções Sharp podem transformar o seu negócio?
+     <section id="formularioprodutos">
+         <?php
+            get_template_part('template-parts/card-formulario', null, array(
+                'titulo' => 'Peça já o seu orçamento personalizado',
+                'texto1' => 'Quer saber como as impressoras e multifunções Sharp podem transformar o seu negócio?
 Preencha o formulário e receba uma solução ajustada às necessidades da sua empresa.
 ',
-            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-            'botao' => 'Pedir Orçamento',
-            'select_label' => 'Setor da Empresa',
-            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-        ));
-        ?>
+                'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+                'botao' => 'Pedir Orçamento',
+                'select_label' => 'Setor da Empresa',
+                'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+            ));
+            ?>
 
 
-     <!-- Secção de FAQ -->
-     <section class="faq-section">
-         <div class="container">
-             <div class="section-tag">
-                 <span>FAQ</span>
-             </div>
-             <h2 class="section-title">Dúvidas? Nós temos as respostas</h2>
-
-             <div class="faq-container">
-                 <div class="faq-image">
-                     <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-produtos/faq.png" alt="Pessoa a utilizar uma impressora multifunções" class="faq-photo">
+         <!-- Secção de FAQ -->
+         <section class="faq-section">
+             <div class="container">
+                 <div class="section-tag">
+                     <span>FAQ</span>
                  </div>
+                 <h2 class="section-title">Dúvidas? Nós temos as respostas</h2>
 
-                 <div class="faq-list">
-                     <!-- Item 1 - Aberto -->
-                     <div class="faq-item open">
-                         <div class="faq-question">
-                             <h3>As impressoras Sharp são compatíveis com sistemas Mac e Windows?</h3>
-                             <div class="faq-icon">
-                                 <!-- Ícone de seta para baixo -->
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                     fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                     stroke-linejoin="round">
-                                     <circle cx="12" cy="12" r="10"></circle>
-                                     <polyline points="8 12 12 16 16 12"></polyline>
-                                 </svg>
-                             </div>
-                         </div>
-                         <div class="faq-answer">
-                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                                 ut labore et dolore magna aliqua.</p>
-                         </div>
+                 <div class="faq-container">
+                     <div class="faq-image">
+                         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-produtos/faq.png" alt="Pessoa a utilizar uma impressora multifunções" class="faq-photo">
                      </div>
 
-                     <!-- Item 2 - Fechado -->
-                     <div class="faq-item">
-                         <div class="faq-question">
-                             <h3>É possível digitalizar diretamente para a Cloud?</h3>
-                             <div class="faq-icon">
-                                 <!-- Ícone de seta para a direita -->
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                     fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                     stroke-linejoin="round">
-                                     <circle cx="12" cy="12" r="10"></circle>
-                                     <polyline points="12 8 16 12 12 16"></polyline>
-                                 </svg>
+                     <div class="faq-list">
+                         <!-- Item 1 - Aberto -->
+                         <div class="faq-item open">
+                             <div class="faq-question">
+                                 <h3>As impressoras Sharp são compatíveis com sistemas Mac e Windows?</h3>
+                                 <div class="faq-icon">
+                                     <!-- Ícone de seta para baixo -->
+                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                         fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                         <circle cx="12" cy="12" r="10"></circle>
+                                         <polyline points="8 12 12 16 16 12"></polyline>
+                                     </svg>
+                                 </div>
+                             </div>
+                             <div class="faq-answer">
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                     ut labore et dolore magna aliqua.</p>
                              </div>
                          </div>
-                     </div>
 
-                     <!-- Item 3 - Fechado -->
-                     <div class="faq-item">
-                         <div class="faq-question">
-                             <h3>Qual o suporte técnico disponível?</h3>
-                             <div class="faq-icon">
-                                 <!-- Ícone de seta para a direita -->
-                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                     fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                     stroke-linejoin="round">
-                                     <circle cx="12" cy="12" r="10"></circle>
-                                     <polyline points="12 8 16 12 12 16"></polyline>
-                                 </svg>
+                         <!-- Item 2 - Fechado -->
+                         <div class="faq-item">
+                             <div class="faq-question">
+                                 <h3>É possível digitalizar diretamente para a Cloud?</h3>
+                                 <div class="faq-icon">
+                                     <!-- Ícone de seta para a direita -->
+                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                         fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                         <circle cx="12" cy="12" r="10"></circle>
+                                         <polyline points="12 8 16 12 12 16"></polyline>
+                                     </svg>
+                                 </div>
+                             </div>
+                         </div>
+
+                         <!-- Item 3 - Fechado -->
+                         <div class="faq-item">
+                             <div class="faq-question">
+                                 <h3>Qual o suporte técnico disponível?</h3>
+                                 <div class="faq-icon">
+                                     <!-- Ícone de seta para a direita -->
+                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                         fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                         <circle cx="12" cy="12" r="10"></circle>
+                                         <polyline points="12 8 16 12 12 16"></polyline>
+                                     </svg>
+                                 </div>
                              </div>
                          </div>
                      </div>
                  </div>
              </div>
-         </div>
-     </section>
+         </section>
  </main>
 
  <?php get_footer(); ?>

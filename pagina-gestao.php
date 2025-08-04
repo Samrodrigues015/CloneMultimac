@@ -21,9 +21,9 @@ get_header();
                 <p>Transforme a experiência dos seus clientes com soluções de gestão de filas de espera e atendimento inteligentes, adaptadas às necessidades do seu negócio.</p>
             </div>
             <a href="#formulariogestao" class="link-flutuante">
-            <div class="floating-container-two">
-                <span>Solicite um Orçamento</span>
-            </div>
+                <div class="floating-container-two">
+                    <span>Solicite um Orçamento</span>
+                </div>
         </div>
 
         <div class="mobile-container">
@@ -97,30 +97,14 @@ get_header();
         </section>
 
         <!-- Testimonial Section - Updated to match the image -->
-        <section class="testimonial">
-            <div class="container">
-                <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhos</span>
-                <div class="testimonial-content purple">
-                    <div class="testimonial-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-gestao-atendimento/testemunho.png" alt="Cliente satisfeito">
-                    </div>
-                    <div class="testimonial-text">
-                        <div class="testimonial-quote">
-                            <blockquote>
-                                A solução de gestão de atendimento da Multimac simplificou o fluxo de clientes na nossa clínica e reduziu os tempos de espera. Os nossos pacientes notaram a diferença e a equipa agora trabalha com mais eficiência.
-                            </blockquote>
-                        </div>
-                        <div class="testimonial-client-info">
-                            <h4>Sandra Pereira</h4>
-                            <p>Administradora de Clínica Médica.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <?php
+        get_template_part('template-parts/testemunhos', null, array(
+            'show_title' => true,
+            'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+            'card_bg_color' => '#dc6339',
+        ));
 
+        ?>
         <!-- Technology Section - Updated to match the image -->
         <section class="technology-section">
             <div class="container">
@@ -249,35 +233,35 @@ get_header();
 
         <!-- Formulario -->
         <section id="formulariogestao">
-        <?php
-        get_template_part('template-parts/card-formulario', null, array(
-            'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
-            'texto1' => 'Quer saber como a Plataforma de Bilhética Multimac pode ajudar o seu negócio a vender bilhetes com mais eficiência? Preencha o formulário abaixo e a nossa equipa entrará em contacto com uma solução personalizada.',
-            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-            'botao' => 'Receber Orçamento',
-            'select_label' => 'Setor da Empresa',
-            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-        ));
-        ?>
+            <?php
+            get_template_part('template-parts/card-formulario', null, array(
+                'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
+                'texto1' => 'Quer saber como a Plataforma de Bilhética Multimac pode ajudar o seu negócio a vender bilhetes com mais eficiência? Preencha o formulário abaixo e a nossa equipa entrará em contacto com uma solução personalizada.',
+                'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+                'botao' => 'Receber Orçamento',
+                'select_label' => 'Setor da Empresa',
+                'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+            ));
+            ?>
 
-        <!-- Final CTA Section -->
-        <section class="final-cta">
-            <div class="container">
-                <div class="final-cta-content">
-                    <div class="final-cta-text">
-                        <h2>Pronto para modernizar o atendimento do seu negócio?</h2>
-                        <p>Solicite a avaliação dos nossos especialistas e descubra como podemos ajudar a transformar a experiência de atendimento da sua empresa.</p>
-                        <div class="final-cta-buttons">
-                            <a href="#formulariogestao" class="btn-primary">Peça um Orçamento</a>
-                            <a href="#formulariogestao" class="btn-secondary">Fale com um Especialista</a>
+            <!-- Final CTA Section -->
+            <section class="final-cta">
+                <div class="container">
+                    <div class="final-cta-content">
+                        <div class="final-cta-text">
+                            <h2>Pronto para modernizar o atendimento do seu negócio?</h2>
+                            <p>Solicite a avaliação dos nossos especialistas e descubra como podemos ajudar a transformar a experiência de atendimento da sua empresa.</p>
+                            <div class="final-cta-buttons">
+                                <a href="#formulariogestao" class="btn-primary">Peça um Orçamento</a>
+                                <a href="#formulariogestao" class="btn-secondary">Fale com um Especialista</a>
+                            </div>
+                        </div>
+                        <div class="final-cta-image">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-gestao-atendimento/gestao3.png" alt="Customer Service Management Solutions" class="cta-image">
                         </div>
                     </div>
-                    <div class="final-cta-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-gestao-atendimento/gestao3.png" alt="Customer Service Management Solutions" class="cta-image">
-                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
 </main>
 
 <?php get_footer(); ?>

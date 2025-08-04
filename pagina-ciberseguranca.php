@@ -4,14 +4,14 @@ get_header();
 ?>
 
 <main>
-   <!-- Hero Section -->
+  <!-- Hero Section -->
   <section class="cyber-hero">
     <div class="hero-wrapper">
       <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-ciberseguranca/cyber-hero-image.png" alt="Cybersecurity Shield" class="hero-bg-image">
       <div class="hero-square hero-square--tl"></div>
       <div class="hero-square hero-square--br"></div>
       <div class="hero-overlay">
-         <a href="#orcamento" class="hero-badge">Solicite um Orçamento</a>
+        <a href="#orcamento" class="hero-badge">Solicite um Orçamento</a>
 
         <div class="hero-text">
           <h1>Evita Perdas e Paragens<br>
@@ -300,34 +300,14 @@ get_header();
 
 
   <!-- Testimonial Section -->
-  <section class="testimonial">
-    <div class="container">
-      <div class="testimonial-header">
-        <div class="testimonial-bullet"></div>
-        <div class="testimonial-title-wrapper">
-          <h3 class="testimonial-title">Testemunhos</h3>
-        </div>
-      </div>
-      <div class="testimonial-content">
-        <div class="testimonial-image">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-ciberseguranca/cliente1.png" alt="Cliente satisfeito">
-        </div>
-        <div class="testimonial-text">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-ciberseguranca/quote.png" alt="Quote" class="testimonial-quote-icon">
-          <div class="testimonial-quote">
-            <blockquote>
-              "Com as soluções de cibersegurança fornecidas pela Multimac, conseguimos proteger completamente a nossa empresa contra ameaças digitais, garantindo a continuidade do nosso negócio."
-            </blockquote>
-          </div>
-          <div class="testimonial-client-info">
-            <h4>Pedro Oliveira</h4>
-            <p>Diretor de Operações, Empresa XYZ.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <?php
+  get_template_part('template-parts/testemunhos', null, array(
+    'show_title' => true,
+    'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+    'card_bg_color' => '#dc6339',
+  ));
 
+  ?>
 
   <!-- FAQ Section -->
   <section class="faq-section">
@@ -391,38 +371,38 @@ get_header();
     </div>
   </section>
 
-   <!-- Contact Form Section -->
-    <section= id="orcamento">
-   <?php
-get_template_part('template-parts/card-formulario', null, array(
-  'titulo' => 'Peça já o teu diagnóstico de segurança',
-  'texto1' => 'Queres saber como as soluções da Multimac podem proteger a tua empresa? Preenche o formulário abaixo e recebe uma análise personalizada.',
-  'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-  'botao' => 'Receber Orçamento',
-  'select_label' => 'Setor da Empresa',
-  'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-));
-?>
+  <!-- Contact Form Section -->
+  <section= id="orcamento">
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+      'titulo' => 'Peça já o teu diagnóstico de segurança',
+      'texto1' => 'Queres saber como as soluções da Multimac podem proteger a tua empresa? Preenche o formulário abaixo e recebe uma análise personalizada.',
+      'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+      'botao' => 'Receber Orçamento',
+      'select_label' => 'Setor da Empresa',
+      'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
 
-  <!-- Protect Future Section -->
-  <section class="protect-future">
-    <div class="container">
-      <div class="protect-future-content">
-        <div class="protect-future-text">
-          <h2>Protege o futuro da tua empresa com a Multimac</h2>
-          <p>Com as soluções de cibersegurança da Multimac, com tecnologia Check Point, podes operar com confiança, sabendo que os teus dados e sistemas estão protegidos.</p>
-          <div class="protect-future-buttons">
-            <a href="#orcamento" class="btn-primary">Solicitar Diagnóstico</a>
-            <a href="#orcamento" class="btn-secondary">Fale com um Especialista</a>
+    <!-- Protect Future Section -->
+    <section class="protect-future">
+      <div class="container">
+        <div class="protect-future-content">
+          <div class="protect-future-text">
+            <h2>Protege o futuro da tua empresa com a Multimac</h2>
+            <p>Com as soluções de cibersegurança da Multimac, com tecnologia Check Point, podes operar com confiança, sabendo que os teus dados e sistemas estão protegidos.</p>
+            <div class="protect-future-buttons">
+              <a href="#orcamento" class="btn-primary">Solicitar Diagnóstico</a>
+              <a href="#orcamento" class="btn-secondary">Fale com um Especialista</a>
+            </div>
+          </div>
+          <div class="protect-future-image">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-ciberseguranca/protege-futuro.png" alt="Cybersecurity Protection" class="future-image">
           </div>
         </div>
-        <div class="protect-future-image">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-ciberseguranca/protege-futuro.png" alt="Cybersecurity Protection" class="future-image">
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
 </main>
 

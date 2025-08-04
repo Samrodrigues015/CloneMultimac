@@ -4,7 +4,7 @@ get_header();
 ?>
 
 <main>
-   <!-- Hero Section -->
+    <!-- Hero Section -->
     <section class="access-control-hero">
         <div class="container">
             <div class="hero-content-software">
@@ -120,6 +120,16 @@ get_header();
             </div>
         </div>
     </section>
+
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#dc6339',
+    ));
+
+    ?>
+
     <!-- Technology Section -->
     <section class="solucoes-container">
         <div class="solucoes-header">
@@ -176,14 +186,14 @@ get_header();
             </div>
         </div>
     </section>
-      <!-- Business Solutions Section - Updated to match the image -->
-     <div class="xopvision-industries-container">
+    <!-- Business Solutions Section - Updated to match the image -->
+    <div class="xopvision-industries-container">
         <h1 class="xopvision-industries-title">
-           Como as Soluções P.O.S da Multimac Funcionam para Diferentes Negócios
+            Como as Soluções P.O.S da Multimac Funcionam para Diferentes Negócios
 
         </h1>
         <p>Seja em restaurantes, supermercados ou lojas de retalho, os nossos Terminais P.O.S oferecem ferramentas adaptáveis que aumentam a eficiência operacional e melhoram a experiência do cliente.</p>
-        
+
         <div class="xopvision-industries-grid" id="xopvisionIndustriesGrid">
             <div class="xopvision-industry-card">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-software/restauracao.png" alt="Retalho - Digital Signage em loja" class="xopvision-industry-image">
@@ -231,37 +241,37 @@ get_header();
             </div>
 
 
-        <div class="xopvision-scroll-indicator xopvision-mobile-only" id="xopvisionScrollIndicator">
-            <div class="xopvision-scroll-dot active"></div>
-            <div class="xopvision-scroll-dot"></div>
-            <div class="xopvision-scroll-dot"></div>
-            <div class="xopvision-scroll-dot"></div>
-        </div>
-
-        <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
-    </div>
-
-
-    <!-- Contact Form Section -->
-    <section id="formulariosoftware">
-        <?php get_template_part('template-parts/card-formulario'); ?>
-
-    <!-- Final CTA Section - Updated to match the image -->
-    <section class="final-cta">
-        <div class="container">
-            <div class="final-cta-content">
-                <div class="final-cta-text">
-                    <h2>Soluções garantidas com tecnologia de ponta
-</h2>
-                    <p>Na Multimac, trabalhamos com as melhores marcas do mercado para oferecer equipamentos confiáveis e inovadores. As nossas soluções POS combinam hardware robusto com software eficiente, criando uma experiência de venda que se adapta às necessidades do seu negócio.
-</p>
-                </div>
-                <div class="final-cta-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-software/predio.png" alt="Ticketing Platform Solutions" class="cta-image">
-                </div>
+            <div class="xopvision-scroll-indicator xopvision-mobile-only" id="xopvisionScrollIndicator">
+                <div class="xopvision-scroll-dot active"></div>
+                <div class="xopvision-scroll-dot"></div>
+                <div class="xopvision-scroll-dot"></div>
+                <div class="xopvision-scroll-dot"></div>
             </div>
+
+            <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
         </div>
-    </section>
+
+
+        <!-- Contact Form Section -->
+        <section id="formulariosoftware">
+            <?php get_template_part('template-parts/card-formulario'); ?>
+
+            <!-- Final CTA Section - Updated to match the image -->
+            <section class="final-cta">
+                <div class="container">
+                    <div class="final-cta-content">
+                        <div class="final-cta-text">
+                            <h2>Soluções garantidas com tecnologia de ponta
+                            </h2>
+                            <p>Na Multimac, trabalhamos com as melhores marcas do mercado para oferecer equipamentos confiáveis e inovadores. As nossas soluções POS combinam hardware robusto com software eficiente, criando uma experiência de venda que se adapta às necessidades do seu negócio.
+                            </p>
+                        </div>
+                        <div class="final-cta-image">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-software/predio.png" alt="Ticketing Platform Solutions" class="cta-image">
+                        </div>
+                    </div>
+                </div>
+            </section>
 </main>
 
 <?php get_footer(); ?>

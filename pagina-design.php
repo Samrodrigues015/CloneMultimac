@@ -20,9 +20,9 @@ get_header();
                 <p>Transforme a imagem do seu negócio com soluções criativas e funcionais que comunicam a essência da sua marca em todos os dispositivos e plataformas.</p>
             </div>
             <a href="#formulariodesign" class="link-flutuante">
-            <div class="floating-container-two">
-                <span>Solicite um Orçamento</span>
-            </div>
+                <div class="floating-container-two">
+                    <span>Solicite um Orçamento</span>
+                </div>
         </div>
     </section>
 
@@ -100,31 +100,14 @@ get_header();
 
     <!-- Testimonial Section - Depoimento de cliente -->
 
-    <section class="testimonial-section">
-        <div class="container">
-            <div>
-                <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhos</span>
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#dc6339',
+    ));
 
-                <div class="testimonial-content">
-                    <div class="testimonial-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-design/testemunha.png" alt="Cliente satisfeito">
-                    </div>
-                    <div class="testimonial-text">
-                        <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/aspas.svg" alt="icone-aspas"></div>
-                        <blockquote>
-                           A equipa de design da Multimac transformou a identidade visual da nossa empresa. O novo site e as peças gráficas refletem exatamente o que queremos transmitir aos nossos clientes. Estamos extremamente satisfeitos!
-                        </blockquote>
-                        <cite>
-                            <strong>João Carvalho</strong><br>
-                           Diretor de Marketing
-                        </cite>
-                    </div>
-                </div>
-            </div>
-    </section>
-
+    ?>
     <!-- Technology Section - Recursos tecnológicos -->
     <section class="technology-section">
 
@@ -138,50 +121,50 @@ get_header();
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-design/graficos.png" alt="">
             </div>
             <div class="benefits-grid">
-            <!-- Card 1  -->
-            <div class="benefit-card">
-                <h3>Identidade Visual</h3>
-                <p>Logotipos, manuais de identidade, tipografia e esquemas de cores.</p>
-            </div>
+                <!-- Card 1  -->
+                <div class="benefit-card">
+                    <h3>Identidade Visual</h3>
+                    <p>Logotipos, manuais de identidade, tipografia e esquemas de cores.</p>
+                </div>
 
-            <!-- Card 2 -->
-             <div class="benefit-card">
-                <h3>Design Digital</h3>
-                <p>Sites, landing pages, interfaces digitais e gestão de redes sociais.</p>
-            </div>
-             <!-- Card 3 -->
-            <div class="benefit-card">
-                <h3>Animação e Motion Graphics</h3>
-                <p>Criação de animações e vídeos que comunicam a sua mensagem de forma dinâmica e envolvente.</p>
-            </div>
+                <!-- Card 2 -->
+                <div class="benefit-card">
+                    <h3>Design Digital</h3>
+                    <p>Sites, landing pages, interfaces digitais e gestão de redes sociais.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="benefit-card">
+                    <h3>Animação e Motion Graphics</h3>
+                    <p>Criação de animações e vídeos que comunicam a sua mensagem de forma dinâmica e envolvente.</p>
+                </div>
 
-            <!-- Card 4 -->
-            <div class="benefit-card">
-                <h3>Materiais Gráficos</h3>
-                <p>Brochuras, catálogos, apresentações e outros materiais promocionais.</p>
-            </div>
+                <!-- Card 4 -->
+                <div class="benefit-card">
+                    <h3>Materiais Gráficos</h3>
+                    <p>Brochuras, catálogos, apresentações e outros materiais promocionais.</p>
+                </div>
 
-            <!-- Card 5 -->
-            <div class="benefit-card">
-                <h3>UX Design e Arquitetura de Informação</h3>
-                <p>Desenvolvimento de layouts e estruturas de navegação intuitivas para melhorar a experiência do utilizador.</p>
-            </div>
-             <!-- Card 6 -->
-            <div class="benefit-card">
-                <h3>Design para Publicidade Digital</h3>
-                <p>Banners, campanhas de redes sociais e anúncios digitais adaptados a diferentes plataformas.</p>
-            </div>
+                <!-- Card 5 -->
+                <div class="benefit-card">
+                    <h3>UX Design e Arquitetura de Informação</h3>
+                    <p>Desenvolvimento de layouts e estruturas de navegação intuitivas para melhorar a experiência do utilizador.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="benefit-card">
+                    <h3>Design para Publicidade Digital</h3>
+                    <p>Banners, campanhas de redes sociais e anúncios digitais adaptados a diferentes plataformas.</p>
+                </div>
 
-        </div>
+            </div>
     </section>
 
     <!-- Industries Section - Adaptação para diferentes indústrias -->
     <div class="xopvision-industries-container">
         <h1 class="xopvision-industries-title">
-           Como o design corporativo pode impulsionar o seu negócio
+            Como o design corporativo pode impulsionar o seu negócio
         </h1>
         <p>O design e a imagem corporativa são estratégicos para fortalecer sua marca e atrair seu público. Descubra como nossas soluções podem ajudar.</p>
-        
+
         <div class="xopvision-industries-grid" id="xopvisionIndustriesGrid">
             <div class="xopvision-industry-card">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-design/card1.png" alt="Retalho - Digital Signage em loja" class="xopvision-industry-image">
@@ -258,41 +241,41 @@ get_header();
         <button class="xopvision-desktop-button" style="display: none;" id="xopvisionDesktopButton">Ver todos os produtos</button>
     </div>
 
-   <!-- Contact Form Section -->
+    <!-- Contact Form Section -->
     <section id="formulariodesign">
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Dê um novo rosto ao seu negócio. Peça já o seu orçamento',
-        'texto1' => 'Fale connosco para criar ou modernizar a imagem da sua empresa. Desde o logotipo até campanhas digitais, a nossa equipa de designers está pronta para ajudá-lo a destacar-se no mercado.',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Receber Orçamento',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
+        <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Dê um novo rosto ao seu negócio. Peça já o seu orçamento',
+            'texto1' => 'Fale connosco para criar ou modernizar a imagem da sua empresa. Desde o logotipo até campanhas digitais, a nossa equipa de designers está pronta para ajudá-lo a destacar-se no mercado.',
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Receber Orçamento',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
 
-    <!-- FAQ Section --->
-    <section class="design-transformation-section">
-  <div class="content-block">
-    <h1 class="main-title">
-      Pronto para transformar a imagem da sua empresa?
-    </h1>
-    <p class="description-paragraph">
-      Com a Multimac, a criatividade e a estratégia andam de mãos dadas para criar soluções de design que impulsionam a sua marca e encantam os seus clientes. Vamos trabalhar juntos?
-    </p>
-    <div class="action-buttons">
-      <a href="#formulariodesign" class="btn-style primary-btn">
-        Peça um Orçamento
-      </a>
-      <a href="#formulariodesign" class="btn-style secondary-btn">
-        Fale com um especialista
-      </a>
-    </div>
-  </div>
-  <div class="visual-content">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-design/amigosdetrabalho.png" alt="Soluções de design para empresas" class="featured-image"/>
-  </div>
-</section>
+        <!-- FAQ Section --->
+        <section class="design-transformation-section">
+            <div class="content-block">
+                <h1 class="main-title">
+                    Pronto para transformar a imagem da sua empresa?
+                </h1>
+                <p class="description-paragraph">
+                    Com a Multimac, a criatividade e a estratégia andam de mãos dadas para criar soluções de design que impulsionam a sua marca e encantam os seus clientes. Vamos trabalhar juntos?
+                </p>
+                <div class="action-buttons">
+                    <a href="#formulariodesign" class="btn-style primary-btn">
+                        Peça um Orçamento
+                    </a>
+                    <a href="#formulariodesign" class="btn-style secondary-btn">
+                        Fale com um especialista
+                    </a>
+                </div>
+            </div>
+            <div class="visual-content">
+                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-design/amigosdetrabalho.png" alt="Soluções de design para empresas" class="featured-image" />
+            </div>
+        </section>
 
 </main>
 

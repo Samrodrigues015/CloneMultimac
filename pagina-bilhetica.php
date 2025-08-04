@@ -4,7 +4,7 @@ get_header();
 ?>
 
 <main>
-  <!-- Hero Section - Updated to match the image exactly -->
+    <!-- Hero Section - Updated to match the image exactly -->
     <div class="hero-image-bilheteria">
         <!-- Imagem de fundo -->
         <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/background-bilheteria.png" alt="Background XOPVision" class="main-img">
@@ -137,120 +137,104 @@ get_header();
     </section>
 
     <!-- Testimonial Section - Updated to match the image -->
-    <section class="testimonial-section">
-        <div class="container">
-            <div>
-                <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhos</span>
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#dc6339',
+    ));
 
-                <div class="testimonial-content">
-                    <div class="testimonial-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/testemunha.png" alt="Cliente satisfeito">
-                    </div>
-                    <div class="testimonial-text">
-                        <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/aspas.svg" alt="icone-aspas"></div>
-                        <blockquote>
-                            A plataforma de bilhética da Multimac revolucionou a gestão de vendas dos nossos bilhetes. Conseguimos centralizar tudo, otimizar os processos e oferecer uma experiência muito melhor aos nossos clientes.
-                        </blockquote>
-                        <cite>
-                            <strong>Ana Soares</strong><br>
-                            Diretora de Eventos.
-                        </cite>
-                    </div>
-                </div>
-            </div>
-    </section>
+    ?>
     <!-- Complete Solution Section - Updated to match the image -->
     <section class="technology-section">
-    <div class="container">
-        <span class="section-tag">
-            <i class="fa-solid fa-circle"></i>
-            Serviços</span>
-        <h2>A Solução completa e versátil para gestão de bilhetes</h2>
-        <p class="technology-subtitle">A Plataforma de Bilhética Multimac é ideal para empresas de eventos, cultura, lazer e muito mais. Veja como a nossa solução se adapta a diferentes necessidades:
-        </p>
+        <div class="container">
+            <span class="section-tag">
+                <i class="fa-solid fa-circle"></i>
+                Serviços</span>
+            <h2>A Solução completa e versátil para gestão de bilhetes</h2>
+            <p class="technology-subtitle">A Plataforma de Bilhética Multimac é ideal para empresas de eventos, cultura, lazer e muito mais. Veja como a nossa solução se adapta a diferentes necessidades:
+            </p>
 
-        <div class="technology-grid">
-            <div class="tech-item">
-                <div class="tech-content">
-                    <div class="tech-icon">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-mercado.svg" alt="icone mercado">
+            <div class="technology-grid">
+                <div class="tech-item">
+                    <div class="tech-content">
+                        <div class="tech-icon">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-mercado.svg" alt="icone mercado">
+                        </div>
+                        <h3>Ecommerce B2C (Lojas Online)</h3>
                     </div>
-                    <h3>Ecommerce B2C (Lojas Online)</h3>
+                    <div class="tech-dropdown">
+                        <ul>
+                            <li>Venda de bilhetes, serviços ou produtos.</li>
+                            <li>Gestão de lotação e reserva de hora.</li>
+                            <li>Pagamentos seguros e multilingue.</li>
+                            <li>Interface user-friendly para clientes.</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="tech-dropdown">
-                    <ul>
-                        <li>Venda de bilhetes, serviços ou produtos.</li>
-                        <li>Gestão de lotação e reserva de hora.</li>
-                        <li>Pagamentos seguros e multilingue.</li>
-                        <li>Interface user-friendly para clientes.</li>
-                    </ul>
-                </div>
-            </div>
 
-            <div class="tech-item">
-                <div class="tech-content">
-                    <div class="tech-icon">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-comprar.svg" alt="icone comprar">
+                <div class="tech-item">
+                    <div class="tech-content">
+                        <div class="tech-icon">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-comprar.svg" alt="icone comprar">
+                        </div>
+                        <h3>Quiosques de Venda Automática</h3>
                     </div>
-                    <h3>Quiosques de Venda Automática</h3>
+                    <div class="tech-dropdown">
+                        <ul>
+                            <li>Venda de bilhetes, serviços ou produtos.</li>
+                            <li>Gestão de lotação e reserva de hora.</li>
+                            <li>Pagamentos seguros e multilingue.</li>
+                            <li>Interface user-friendly para clientes.</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="tech-dropdown">
-                     <ul>
-                        <li>Venda de bilhetes, serviços ou produtos.</li>
-                        <li>Gestão de lotação e reserva de hora.</li>
-                        <li>Pagamentos seguros e multilingue.</li>
-                        <li>Interface user-friendly para clientes.</li>
-                    </ul>
-                </div>
-            </div>
 
-            <div class="tech-item">
-                <div class="tech-content">
-                    <div class="tech-icon">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-portal.svg" alt="icone portal">
+                <div class="tech-item">
+                    <div class="tech-content">
+                        <div class="tech-icon">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-portal.svg" alt="icone portal">
+                        </div>
+                        <h3>Portal B2B para Agentes</h3>
                     </div>
-                    <h3>Portal B2B para Agentes</h3>
+                    <div class="tech-dropdown">
+                        <ul>
+                            <li>Venda de bilhetes, serviços ou produtos.</li>
+                            <li>Gestão de lotação e reserva de hora.</li>
+                            <li>Pagamentos seguros e multilingue.</li>
+                            <li>Interface user-friendly para clientes.</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="tech-dropdown">
-                    <ul>
-                        <li>Venda de bilhetes, serviços ou produtos.</li>
-                        <li>Gestão de lotação e reserva de hora.</li>
-                        <li>Pagamentos seguros e multilingue.</li>
-                        <li>Interface user-friendly para clientes.</li>
-                    </ul>
-                </div>
-            </div>
 
-            <div class="tech-item">
-                <div class="tech-content">
-                    <div class="tech-icon">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-bilheteria.svg" alt="icone bilheteria">
+                <div class="tech-item">
+                    <div class="tech-content">
+                        <div class="tech-icon">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/icon-bilheteria.svg" alt="icone bilheteria">
+                        </div>
+                        <h3>Bilheteira Local e Online (Ponto de Venda)</h3>
                     </div>
-                    <h3>Bilheteira Local e Online (Ponto de Venda)</h3>
-                </div>
-                <div class="tech-dropdown">
-                    <ul>
-                        <li>Venda de bilhetes, serviços ou produtos.</li>
-                        <li>Gestão de lotação e reserva de hora.</li>
-                        <li>Pagamentos seguros e multilingue.</li>
-                        <li>Interface user-friendly para clientes.</li>
-                    </ul>
+                    <div class="tech-dropdown">
+                        <ul>
+                            <li>Venda de bilhetes, serviços ou produtos.</li>
+                            <li>Gestão de lotação e reserva de hora.</li>
+                            <li>Pagamentos seguros e multilingue.</li>
+                            <li>Interface user-friendly para clientes.</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
     <!-- Business Solutions Section - Updated to match the image -->
-     <div class="xopvision-industries-container">
+    <div class="xopvision-industries-container">
         <h1 class="xopvision-industries-title">
             Soluções Adaptadas a Diferentes Indústrias e Negócios
 
         </h1>
         <p>A Plataforma de Bilhética Multimac é ideal para empresas de eventos, cultura, lazer e muito mais. Veja como a nossa solução se adapta a diferentes necessidades:</p>
-        
+
         <div class="xopvision-industries-grid" id="xopvisionIndustriesGrid">
             <div class="xopvision-industry-card">
                 <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/eventos.png" alt="Retalho - Digital Signage em loja" class="xopvision-industry-image">
@@ -328,38 +312,38 @@ get_header();
     </div>
 
 
- <!-- Formulario -->
-  <section id="formulariobilhetica">
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
-        'texto1' => 'Quer saber como a Plataforma de Bilhética Multimac pode ajudar o seu negócio a vender bilhetes com mais eficiência? Preencha o formulário abaixo e a nossa equipa entrará em contacto com uma solução personalizada.
+    <!-- Formulario -->
+    <section id="formulariobilhetica">
+        <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Peça já o seu orçamento e otimize a gestão de bilhetes',
+            'texto1' => 'Quer saber como a Plataforma de Bilhética Multimac pode ajudar o seu negócio a vender bilhetes com mais eficiência? Preencha o formulário abaixo e a nossa equipa entrará em contacto com uma solução personalizada.
 ',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Receber Orçamento',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Receber Orçamento',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
 
-    <!-- Final CTA Section - Updated to match the image -->
-    <section class="final-cta">
-        <div class="container">
-            <div class="final-cta-content">
-                <div class="final-cta-text">
-                    <h2>Pronto para simplificar e otimizar as vendas de bilhetes?</h2>
-                    <p>Com a Plataforma de Bilhética Multimac, pode modernizar a gestão de bilhetes, melhorar a experiência do cliente e centralizar todas as operações num único sistema. Fale connosco e comece já!</p>
-                    <div class="final-cta-buttons">
-                        <a href="#formulariobilhetica" class="btn-primary">Peça um Orçamento</a>
-                        <a href="#formulariobilhetica" class="btn-secondary">Fale com um Especialista</a>
+        <!-- Final CTA Section - Updated to match the image -->
+        <section class="final-cta">
+            <div class="container">
+                <div class="final-cta-content">
+                    <div class="final-cta-text">
+                        <h2>Pronto para simplificar e otimizar as vendas de bilhetes?</h2>
+                        <p>Com a Plataforma de Bilhética Multimac, pode modernizar a gestão de bilhetes, melhorar a experiência do cliente e centralizar todas as operações num único sistema. Fale connosco e comece já!</p>
+                        <div class="final-cta-buttons">
+                            <a href="#formulariobilhetica" class="btn-primary">Peça um Orçamento</a>
+                            <a href="#formulariobilhetica" class="btn-secondary">Fale com um Especialista</a>
+                        </div>
+                    </div>
+                    <div class="final-cta-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/prontoparasimplificar.png" alt="Ticketing Platform Solutions" class="cta-image">
                     </div>
                 </div>
-                <div class="final-cta-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-bilheteria/prontoparasimplificar.png" alt="Ticketing Platform Solutions" class="cta-image">
-                </div>
             </div>
-        </div>
-    </section>
+        </section>
 </main>
 
 <?php get_footer(); ?>

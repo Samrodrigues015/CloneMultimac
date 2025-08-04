@@ -120,29 +120,14 @@ get_header();
   </section>
 
   <!-- Testimonial Section -->
-  <section class="testimonial">
-    <div class="container">
-      <span class="section-tag">
-                    Testemunhos</span>
+  <?php
+  get_template_part('template-parts/testemunhos', null, array(
+    'show_title' => true,
+    'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+    'card_bg_color' => '#dc6339',
+  ));
 
-      <div class="testimonial-content">
-        <div class="testimonial-image">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-documentais/image2.png" alt="Cliente satisfeito" />
-        </div>
-        <div class="testimonial-text">
-          <div class="testimonial-quote">
-            <p>
-              Desde que adotámos as soluções documentais da Multimac, reduzimos os custos de impressão em 30% e a nossa equipa tornou-se muito mais eficiente. A segurança dos documentos também foi uma enorme mais-valia.
-            </p>
-          </div>
-          <div class="testimonial-client-info">
-            <h4>Sofia Andrade</h4>
-            <p>Gerente Administrativa</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  ?>
 
   <!-- Technology Section -->
   <section class="technology-section">
@@ -301,37 +286,37 @@ get_header();
       </div>
     </div>
   </section>
-<!-- Formulario Section -->
- <section id="formulariodocumentais">
-<?php
-get_template_part('template-parts/card-formulario', null, array(
-  'titulo' => 'Peça já o seu orçamento e otimize a gestão documental do seu negócio',
-  'texto1' => 'Está na hora de modernizar o seu ambiente de impressão e gestão documental. Fale com os especialistas da Multimac e descubra como podemos ajudá-lo a reduzir custos, aumentar a produtividade e proteger os seus dados.',
-  'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-  'botao' => 'Receber Orçamento',
-  'select_label' => 'Setor da Empresa',
-  'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-));
-?>
+  <!-- Formulario Section -->
+  <section id="formulariodocumentais">
+    <?php
+    get_template_part('template-parts/card-formulario', null, array(
+      'titulo' => 'Peça já o seu orçamento e otimize a gestão documental do seu negócio',
+      'texto1' => 'Está na hora de modernizar o seu ambiente de impressão e gestão documental. Fale com os especialistas da Multimac e descubra como podemos ajudá-lo a reduzir custos, aumentar a produtividade e proteger os seus dados.',
+      'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+      'botao' => 'Receber Orçamento',
+      'select_label' => 'Setor da Empresa',
+      'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+    ));
+    ?>
 
-  <!-- Final CTA Section -->
-  <section class="final-cta">
-    <div class="container">
-      <div class="final-cta-content">
-        <div class="final-cta-image">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-documentais/image8.png" alt=" Final CTA Image">
-        </div>
-        <div class="final-cta-text">
-          <h2>Pronto para modernizar a gestão documental do seu negócio?</h2>
-          <p>Reduza custos, otimize processos e aumente a segurança dos seus documentos com as Soluções Documentais da Multimac. Entre em contacto e transforme o seu ambiente de trabalho hoje mesmo!</p>
-          <div class="final-cta-buttons">
-            <a href="#formulariodocumentais" class="final-cta-primary">Peça um Orçamento</a>
-            <a href="#formulariodocumentais" class="final-cta-secondary">Fale com um Especialista</a>
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta-content">
+          <div class="final-cta-image">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-documentais/image8.png" alt=" Final CTA Image">
+          </div>
+          <div class="final-cta-text">
+            <h2>Pronto para modernizar a gestão documental do seu negócio?</h2>
+            <p>Reduza custos, otimize processos e aumente a segurança dos seus documentos com as Soluções Documentais da Multimac. Entre em contacto e transforme o seu ambiente de trabalho hoje mesmo!</p>
+            <div class="final-cta-buttons">
+              <a href="#formulariodocumentais" class="final-cta-primary">Peça um Orçamento</a>
+              <a href="#formulariodocumentais" class="final-cta-secondary">Fale com um Especialista</a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 </main>
 
 <?php get_footer(); ?>

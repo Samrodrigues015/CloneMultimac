@@ -21,8 +21,8 @@ get_header();
         </div>
         <a href="#formularioservico" class="link-flutuante">
             <div class="floating-container-two">
-            <span>Solicite um Orçamento</span>
-        </div>
+                <span>Solicite um Orçamento</span>
+            </div>
     </div>
 
     <div class="mobile-container">
@@ -118,33 +118,14 @@ get_header();
     </section>
 
     <!-- Testimonial Section - Depoimento de cliente -->
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#ffffff',
+    ));
 
-    <section class="testimonial-section">
-        <div class="container">
-            <div>
-                <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhos</span>
-
-                <div class="testimonial-content">
-                    <div class="testimonial-image">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/testemunhoserviços.png" alt="Cliente satisfeito">
-                    </div>
-                    <div class="testimonial-text">
-                        <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/aspas.svg" alt="icone-aspas"></div>
-                        <blockquote>
-                            Com o XOPVISION Digital Signage, conseguimos transformar completamente a experiência dos
-                            nossos clientes. A solução é intuitiva, eficaz e trouxe resultados imediatos para o
-                            nosso negócio.
-                        </blockquote>
-                        <cite>
-                            <strong>João Pereira</strong><br>
-                            Proprietário de Loja de Moda.
-                        </cite>
-                    </div>
-                </div>
-            </div>
-    </section>
+    ?>
 
     <!-- Technology Section - Recursos tecnológicos -->
     <section class="technology-section">
@@ -274,51 +255,51 @@ get_header();
     </div>
 
     <section id="formularioservico">
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Peça já o seu orçamento personalizado',
-        'texto1' => 'Quer saber como a XOPVISION pode transformar o seu negócio?
+        <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Peça já o seu orçamento personalizado',
+            'texto1' => 'Quer saber como a XOPVISION pode transformar o seu negócio?
 Preencha o formulário e receba uma solução ajustada às necessidades da sua empresa.
 ',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Receber Orçamento',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
-    <!-- FAQ Section - Perguntas frequentes -->
-    <section class="faq-section">
-        <div class="faq-tag">
-            <span class="dot"></span>
-            <span>FAQ</span>
-        </div>
-
-        <h2 class="faq-title">Dúvidas? Nós temos as respostas</h2>
-
-        <div class="faq-content">
-            <div class="faq-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/img-faq.png" alt="Mulher com tablet">
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Receber Orçamento',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
+        <!-- FAQ Section - Perguntas frequentes -->
+        <section class="faq-section">
+            <div class="faq-tag">
+                <span class="dot"></span>
+                <span>FAQ</span>
             </div>
 
-            <div class="faq-questions">
-                <div class="faq-item active">
-                    <h3>As impressoras Sharp são compatíveis com sistemas Mac e Windows?</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    <img class="icon" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/icon-arrow-down.svg" alt="Seta para baixo">
+            <h2 class="faq-title">Dúvidas? Nós temos as respostas</h2>
+
+            <div class="faq-content">
+                <div class="faq-image">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/img-faq.png" alt="Mulher com tablet">
                 </div>
 
-                <div class="faq-item">
-                    <h3>É possível digitalizar diretamente para a Cloud?</h3>
-                    <img class="icon" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/icon-arrow-up-right.svg" alt="Seta para cima e direita">
-                </div>
+                <div class="faq-questions">
+                    <div class="faq-item active">
+                        <h3>As impressoras Sharp são compatíveis com sistemas Mac e Windows?</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <img class="icon" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/icon-arrow-down.svg" alt="Seta para baixo">
+                    </div>
 
-                <div class="faq-item">
-                    <h3>Qual o suporte técnico disponível?</h3>
-                    <img class="icon" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/icon-arrow-up-right.svg" alt="Seta para cima e direita">
+                    <div class="faq-item">
+                        <h3>É possível digitalizar diretamente para a Cloud?</h3>
+                        <img class="icon" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/icon-arrow-up-right.svg" alt="Seta para cima e direita">
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Qual o suporte técnico disponível?</h3>
+                        <img class="icon" src="<?php echo get_template_directory_uri(); ?>/assets/img/img-servico/icon-arrow-up-right.svg" alt="Seta para cima e direita">
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
 </main>
 

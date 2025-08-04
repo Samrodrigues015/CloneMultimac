@@ -141,36 +141,14 @@ get_header();
 
 
     <!-- Testimonial Section -->
-    <section class="testimonial">
-        <div class="container">
-            <span class="section-tag">
-                <i class="fa-solid fa-circle"></i>
-                Testemunhos</span>
-            <div class="testimonial-content">
-                <div class="testimonial-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/testemunhos.png" alt="Pedro Silva">
-                </div>
-                <div class="testimonial-text">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24"
-                        fill="currentColor" class="testimonial-quote-icon">
-                        <path
-                            d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
-                    </svg>
-                    <div class="testimonial-quote">
-                        <blockquote>
-                            "Graças às soluções de videovigilância da Multimac, conseguimos monitorizar todas as áreas
-                            da nossa fábrica em tempo real. Isso não só aumentou a segurança, como também melhorou a
-                            eficiência das operações."
-                        </blockquote>
-                    </div>
-                    <div class="testimonial-client-info">
-                        <h4>Pedro Silva</h4>
-                        <p>Gerente de Operações</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#dc6339',
+    ));
+
+    ?>
 
     <!-- Advanced Technology Section -->
     <section class="unibind-advanced-solutions">
@@ -291,41 +269,41 @@ get_header();
             </div>
         </div>
     </section>
-     <!-- Formulario -->
-      <section id="formularioalarme">
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Peça já o seu orçamento e garanta a sua segurança',
-        'texto1' => 'Proteja o que realmente importa com um sistema de alarme adaptado às suas necessidades. Preencha o formulário abaixo e receba uma proposta personalizada.
+    <!-- Formulario -->
+    <section id="formularioalarme">
+        <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Peça já o seu orçamento e garanta a sua segurança',
+            'texto1' => 'Proteja o que realmente importa com um sistema de alarme adaptado às suas necessidades. Preencha o formulário abaixo e receba uma proposta personalizada.
 ',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Enviar Solicitação',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Enviar Solicitação',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
 
 
-    <!-- Final CTA Section -->
-    <section class="unibind-final-cta">
-        <div class="container">
-            <div class="final-cta-content cta-invertido">
-                <div class="final-cta-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/ctasection.png" alt="Mulher usando sistema de alarme">
-                </div>
-                <div class="final-cta-text">
-                    <h2>Pronto para proteger o seu espaço com tecnologia de ponta?</h2>
-                    <p>Com os sistemas de alarme da Multimac, a proteção e a tranquilidade estão ao seu alcance. Entre
-                        em contacto connosco e descubra como podemos ajudá-lo a manter a sua casa ou empresa segura 24
-                        horas por dia.</p>
-                    <div class="final-cta-buttons">
-                        <a href="#formularioalarme" class="final-cta-primary">Peça um Orçamento</a>
-                        <a href="#formularioalarme" class="final-cta-secondary">Fale com um Especialista</a>
+        <!-- Final CTA Section -->
+        <section class="unibind-final-cta">
+            <div class="container">
+                <div class="final-cta-content cta-invertido">
+                    <div class="final-cta-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-alarme/ctasection.png" alt="Mulher usando sistema de alarme">
+                    </div>
+                    <div class="final-cta-text">
+                        <h2>Pronto para proteger o seu espaço com tecnologia de ponta?</h2>
+                        <p>Com os sistemas de alarme da Multimac, a proteção e a tranquilidade estão ao seu alcance. Entre
+                            em contacto connosco e descubra como podemos ajudá-lo a manter a sua casa ou empresa segura 24
+                            horas por dia.</p>
+                        <div class="final-cta-buttons">
+                            <a href="#formularioalarme" class="final-cta-primary">Peça um Orçamento</a>
+                            <a href="#formularioalarme" class="final-cta-secondary">Fale com um Especialista</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 </main>
 
 <?php get_footer(); ?>

@@ -262,7 +262,7 @@ get_header();
               de gestão de filas.
             </p>
             <button class="discover-button">
-             <a href="consultoria"> Descubra mais </a><i class="fa-solid fa-arrow-right"></i>
+              <a href="consultoria"> Descubra mais </a><i class="fa-solid fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -383,45 +383,14 @@ get_header();
 
       </div>
     </section>
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+      'show_title' => true,
+      'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+      'card_bg_color' => '#ffffff'
+    ));
 
-    <!-- SEÇÃO POR QUE ESCOLHER -->
-    <section class="why-choose">
-      <div class="home-main-container">
-        <div class="section-header">
-          <span class="section-tag">
-            <i class="fa-solid fa-circle"></i>
-            Testemunhos</span>
-          <h2>Por que Escolher a Multimac?</h2>
-          <p class="header-description">
-            Com mais de 45 anos de experiência, somos parceiros de confiança
-            para empresas que exigem qualidade, inovação e suporte contínuo.
-          </p>
-          <div class="bordered-icon">
-            <i class="fa-solid fa-less-than"></i>
-          </div>
-          <div class="orange-circle-icon">
-            <i class="fa-solid fa-greater-than"></i>
-          </div>
-        </div>
-        <div class="testimonial-content">
-          <div class="testimonial-image">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/testemunha1.png" alt="Cliente satisfeito">
-          </div>
-          <div class="testimonial-text">
-            <div class="quote-mark"><img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-home/aspas.svg" alt="icone-aspas"></div>
-            <blockquote>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
-              ea commodo consequat. 
-            </blockquote>
-            <cite>
-              <strong>James R</strong><br>
-               Owner, Bloom & Co.
-            </cite>
-          </div>
-        </div>
-      </div>
-    </section>
+    ?>
 
     <!-- SEÇÃO DE BLOG/DICAS -->
     <section class="blog-section">

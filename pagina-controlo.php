@@ -149,39 +149,14 @@ get_header();
     </section>
 
     <!-- Testimonial Section -->
-    <section class="testimonial">
-        <div class="container">
-            <div class="testimonial-header">
-                <span class="testimonial-bullet"></span>
-                <h3 class="testimonial-title">Testemunhos</h3>
-            </div>
-            <div class="testimonial-content-controlo">
-                <div class="testimonial-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-controlo/testemunhos.png" alt="Retrato de Ana Ribeiro">
-                </div>
-                <div class="testimonial-text">
-                    <div class="testimonial-quote-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="77" height="63" viewBox="0 0 77 63" fill="none">
-                            <path
-                                d="M42.9122 33.4225L42.9122 63L76.6475 63L76.6475 35.7887L60.5132 -9.89525e-07L42.9122 -2.06901e-06L56.4797 33.4225L42.9122 33.4225ZM0.00979198 33.4225L0.00978829 63L33.745 63L33.745 35.7887L17.6108 -3.62076e-06L0.00979614 -4.70025e-06L13.5772 33.4225L0.00979198 33.4225Z"
-                                fill="#FFF5F5" fill-opacity="0.5" />
-                        </svg>
-                    </div>
-                    <div class="testimonial-quote">
-                        <blockquote>
-                            Com o sistema de controlo de acessos da Multimac, conseguimos gerir a segurança do nosso
-                            escritório de forma eficiente, garantindo que apenas pessoas autorizadas têm acesso às áreas
-                            restritas. O processo de gestão de horários tornou-se muito mais prático!
-                        </blockquote>
-                    </div>
-                    <div class="testimonial-client-info">
-                        <h4>Ana Ribeiro</h4>
-                        <p>Gerente de Recursos Humanos</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#dc6339',
+    ));
+
+    ?>
 
     <!-- Technology Section -->
     <section class="technology-section">
@@ -288,38 +263,38 @@ get_header();
     </section>
 
     <!-- Contact Form Section -->
-     <section id="formulariocontrolo">
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Peça Já o seu orçamento personalizado',
-        'texto1' => 'Está na hora de modernizar a segurança e a gestão de horários da sua empresa. Fale com a nossa equipa e descubra como as nossas soluções podem transformar o seu negócio.',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Enviar Solicitação',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
+    <section id="formulariocontrolo">
+        <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Peça Já o seu orçamento personalizado',
+            'texto1' => 'Está na hora de modernizar a segurança e a gestão de horários da sua empresa. Fale com a nossa equipa e descubra como as nossas soluções podem transformar o seu negócio.',
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Enviar Solicitação',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
 
-    <!-- Final CTA Section -->
-    <section class="final-cta-section">
-        <div class="container">
-            <div class="final-cta-content">
-                <div class="final-cta-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-controlo/seguranca.png" alt="Controlo de acessos">
-                </div>
-                <div class="final-cta-text">
-                    <h2>Pronto para otimizar a segurança e a gestão da sua empresa?</h2>
-                    <p>Com as soluções de controlo de acessos e gestão de assiduidades da Multimac, pode garantir
-                        segurança máxima, eficiência operacional e tranquilidade no dia a dia. A tecnologia que protege
-                        e organiza o seu negócio começa aqui.</p>
-                    <div class="final-cta-buttons">
-                        <a href="#formulariocontrolo" class="final-cta-primary">Peça um Orçamento</a>
-                        <a href="#formulariocontrolo" class="final-cta-secondary">Fale com um Especialista</a>
+        <!-- Final CTA Section -->
+        <section class="final-cta-section">
+            <div class="container">
+                <div class="final-cta-content">
+                    <div class="final-cta-image">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-controlo/seguranca.png" alt="Controlo de acessos">
+                    </div>
+                    <div class="final-cta-text">
+                        <h2>Pronto para otimizar a segurança e a gestão da sua empresa?</h2>
+                        <p>Com as soluções de controlo de acessos e gestão de assiduidades da Multimac, pode garantir
+                            segurança máxima, eficiência operacional e tranquilidade no dia a dia. A tecnologia que protege
+                            e organiza o seu negócio começa aqui.</p>
+                        <div class="final-cta-buttons">
+                            <a href="#formulariocontrolo" class="final-cta-primary">Peça um Orçamento</a>
+                            <a href="#formulariocontrolo" class="final-cta-secondary">Fale com um Especialista</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 </main>
 
 <?php get_footer(); ?>

@@ -176,96 +176,78 @@ get_header();
     </section>
 
     <!-- Testimonial Section -->
-    <section class="testimonial">
-        <div class="container">
-            <span class="section-tag">
-                <i class="fa-solid fa-circle"></i>
-                Testemunhas</span>
-            <div class="testimonial-content-solucoes">
-                <div class="testimonial-image-solucoes">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/testemunhasolucoesvisuais.png" alt="Joana Martins - Cliente satisfeita">
-                </div>
-                <div class="testimonial-text-card">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="currentColor" class="testimonial-quote-icon">
-                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
-                    </svg>
-                    <div class="testimonial-quote">
-                        <blockquote>
-                            "Os nossos clientes notaram a diferença imediatamente. As promoções apresentadas nos ecrãs digitais aumentaram as vendas em 20% na primeira semana!"
-                        </blockquote>
-                    </div>
-                    <div class="testimonial-client-info">
-                        <h4>Joana Martins</h4>
-                        <p>Gerente de Loja</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <?php
+    get_template_part('template-parts/testemunhos', null, array(
+        'show_title' => true,
+        'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+        'card_bg_color' => '#dc6339',
+    ));
+
+    ?>
 
     <!-- Contact Form Section -->
     <section id="formulariosolucoes">
-    <?php
-    get_template_part('template-parts/card-formulario', null, array(
-        'titulo' => 'Peça já o seu orçamento e revolucione a comunicação visual do seu negócio',
-        'texto1' => 'Transforme a forma como comunica com os seus clientes. Preencha o formulário abaixo e receba uma proposta personalizada para o seu projeto.',
-        'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
-        'botao' => 'Enviar Solicitação',
-        'select_label' => 'Setor da Empresa',
-        'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
-    ));
-    ?>
-    <!-- Complementary Solutions Section -->
-    <section class="complementary-solutions">
-        <div class="container">
-            <div class="solutions-content">
-                <div class="solutions-text">
-                    <h2>Combine as Soluções Visuais com Estas Ferramentas</h2>
+        <?php
+        get_template_part('template-parts/card-formulario', null, array(
+            'titulo' => 'Peça já o seu orçamento e revolucione a comunicação visual do seu negócio',
+            'texto1' => 'Transforme a forma como comunica com os seus clientes. Preencha o formulário abaixo e receba uma proposta personalizada para o seu projeto.',
+            'texto2' => 'Garantimos total privacidade e uma resposta dentro de 24 horas úteis.',
+            'botao' => 'Enviar Solicitação',
+            'select_label' => 'Setor da Empresa',
+            'select_opcoes' => array('Selecione', 'Tecnologia', 'Indústria', 'Serviços')
+        ));
+        ?>
+        <!-- Complementary Solutions Section -->
+        <section class="complementary-solutions">
+            <div class="container">
+                <div class="solutions-content">
+                    <div class="solutions-text">
+                        <h2>Combine as Soluções Visuais com Estas Ferramentas</h2>
 
-                    <div class="solution-item">
-                        <div class="solution-content">
-                            <h3>Gaveta Inteligente de Dinheiro</h3>
-                            <p>Ideal para operações de retalho e restauração.</p>
+                        <div class="solution-item">
+                            <div class="solution-content">
+                                <h3>Gaveta Inteligente de Dinheiro</h3>
+                                <p>Ideal para operações de retalho e restauração.</p>
+                            </div>
+                            <div class="solution-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                                </svg>
+                            </div>
                         </div>
-                        <div class="solution-arrow">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-                            </svg>
+
+                        <div class="solution-item">
+                            <div class="solution-content">
+                                <h3>P.O.S Sistemas de Controlo</h3>
+                                <p>Agilidade e precisão para o seu negócio.</p>
+                            </div>
+                            <div class="solution-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="solution-item">
+                            <div class="solution-content">
+                                <h3>Videovigilância</h3>
+                                <p>Garanta a segurança do espaço onde os displays estão instalados.</p>
+                            </div>
+                            <div class="solution-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17l9.2-9.2M17 17V7H7"></path>
+                                </svg>
+                            </div>
                         </div>
                     </div>
-
-                    <div class="solution-item">
-                        <div class="solution-content">
-                            <h3>P.O.S Sistemas de Controlo</h3>
-                            <p>Agilidade e precisão para o seu negócio.</p>
+                    <div class="solutions-images">
+                        <div class="solution-image-large">
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/ferramentassolucoes.png" alt="Soluções Complementares - Ambiente de restauração com sistema POS">
                         </div>
-                        <div class="solution-arrow">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-                            </svg>
-                        </div>
-                    </div>
-
-                    <div class="solution-item">
-                        <div class="solution-content">
-                            <h3>Videovigilância</h3>
-                            <p>Garanta a segurança do espaço onde os displays estão instalados.</p>
-                        </div>
-                        <div class="solution-arrow">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17l9.2-9.2M17 17V7H7"></path>
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="solutions-images">
-                    <div class="solution-image-large">
-                        <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-solucoes-visuais/ferramentassolucoes.png" alt="Soluções Complementares - Ambiente de restauração com sistema POS">
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 </main>
 
 <?php get_footer(); ?>

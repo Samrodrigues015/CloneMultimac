@@ -113,32 +113,14 @@ get_header();
         </div>
     </section>
     <!-- Testimonial Section -->
-    <section class="testimonial">
-        <div class="container">
-            <span class="section-tag">
-                    <i class="fa-solid fa-circle"></i>
-                    Testemunhos</span>
-            <div class="testimonial-content">
-                <div class="testimonial-image">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/img/img-paineis/testemunha.png" alt="Luís Almeida">
-                </div>
-                <div class="testimonial-text">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="currentColor" class="testimonial-quote-icon">
-                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
-                    </svg>
-                    <div class="testimonial-quote">
-                        <blockquote>
-                            "Desde que adotámos as impressoras Sharp, aumentámos a produtividade em 50%. A flexibilidade de integração com os nossos sistemas foi um ponto-chave para o nosso crescimento."
-                        </blockquote>
-                    </div>
-                    <div class="testimonial-client-info">
-                        <h4>Luís Almeida</h4>
-                        <p>Diretor de Operações de uma empresa de logística</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <?php
+  get_template_part('template-parts/testemunhos', null, array(
+    'show_title' => true,
+    'paragraph' => 'Com mais de 45 anos de experiência, somos parceiros de confiança para empresas que exigem qualidade, inovação e suporte contínuo.',
+    'card_bg_color' => '#dc6339',
+  ));
+
+  ?>
 
     <!-- Advanced Technology Section -->
     <section class="solar-advanced-solutions">
